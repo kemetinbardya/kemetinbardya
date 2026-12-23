@@ -829,9 +829,9 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
 /* ---------- the reading sheet: real papyrus ---------- */
 .leaf--papyrus{
   background-image:url(../papyrus.jpg);
-  background-size:cover;
-  background-position:center;
-  background-repeat:no-repeat;
+  background-size:420px auto;
+  background-position:center top;
+  background-repeat:repeat;
   color:#241505;
 }
 .leaf--papyrus p,.leaf--papyrus .lede{color:#241505}
