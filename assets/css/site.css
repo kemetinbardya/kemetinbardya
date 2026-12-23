@@ -1082,3 +1082,23 @@ body[data-lang="en"] .ch-first,body[data-lang="en"] .ch-no{font-family:'EB Garam
   border-bottom:1px solid rgba(47,157,151,.45);
 }
 .tale-card-wrap .cta--en:hover{color:#7fd6cc}
+
+/* ---------- a plate inside its chapter: part of the sheet, not a picture on it ---------- */
+.sheet{
+  --sheet-pad-x:clamp(32px,7.2vw,52px);
+  padding-left:var(--sheet-pad-x);
+  padding-right:var(--sheet-pad-x);
+}
+.sheet .plate{
+  margin:1.7em calc(-1 * var(--sheet-pad-x)) 1.2em;
+  padding:0;
+}
+.sheet .plate img{
+  display:block;
+  width:100%;
+  height:auto;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  filter:none;
+}

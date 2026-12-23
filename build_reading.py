@@ -127,8 +127,12 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append('  <main class="reading">')
     out.append(sheet_open())
     out.append(f'    <h1 class="chapter-title">{esc(label)}<span class="chapter-count">{count}</span></h1>')
-    for p in paras:
+    plate = (rec.get("chapter_plates") or {}).get(str(n))
+    for i, p in enumerate(paras):
         out.append(f"    <p>{esc(p)}</p>")
+        if plate and i == len(paras) - 1:
+            out.append('    <figure class="plate"><img src="../%s" width="1000" height="1500" alt="%s" loading="lazy" decoding="async"></figure>'
+                       % (esc(plate), "لوحة الفصل" if lang == "ar" else "Plate for this chapter"))
     out.append("  </div>")
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:
@@ -212,16 +216,6 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
         out.append(f'      <li><a href="{slugpage}/{i:02d}.html"><span class="ch-no">{num}</span><span class="ch-body"><span class="ch-name">{esc(lab)}</span><span class="ch-first">{esc(teaser)}</span></span></a></li>')
     out.append("    </ol>")
     out.append("  </div>")
-    # plates
-    plates = rec.get("plates") or []
-    if plates:
-        out.append(sheet_open())
-        out.append(f'    <h2 class="sheet-head">{"Plates" if en else "اللوحات"}</h2>')
-        out.append('    <div class="plate-grid">')
-        for i, src in enumerate(plates, 1):
-            out.append(f'      <a href="{esc(src)}"><img src="{esc(src)}" width="1000" height="1500" alt="{"Plate" if en else "لوحة"} {i}" loading="lazy" decoding="async"></a>')
-        out.append("    </div>")
-        out.append("  </div>")
     # sources
     items = rec.get("sources_en" if en else "sources_ar") or []
     if items:
