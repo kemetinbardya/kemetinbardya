@@ -361,6 +361,10 @@ async function publish() {
   if (!slug) return setStatus(st, 'اكتبي المعرّف أولاً (حروف لاتينية).', true);
   if (!$('#f-title-ar').value.trim() && !$('#f-title-en').value.trim())
     return setStatus(st, 'الحكاية تحتاج عنواناً.', true);
+  if (!$('#f-body-ar').value.trim() || !$('#f-body-en').value.trim()) {
+    const missing = !$('#f-body-ar').value.trim() ? 'العربية' : 'الإنجليزية';
+    if (!confirm('النص ' + missing + ' فارغ. الحكاية تُنشر بنسختين، فهل تريدين النشر هكذا؟')) return;
+  }
 
   const lines = (v) => v.split('\n').map(s => s.trim()).filter(Boolean);
   const record = {
