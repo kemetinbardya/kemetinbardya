@@ -1,0 +1,300 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Builds the tale pages, the tale list on the home page and the sitemap
+from content/tales/*.json.
+
+This is the generator the publishing page relies on: she writes a record in
+/admin.html, the record lands in content/tales/, and this script turns it into
+pages. It runs in GitHub Actions on every push to main (see
+.github/workflows/build.yml) and can be run by hand:
+
+    python3 build_pages.py            # make what is missing, refresh list + sitemap
+    python3 build_pages.py --all      # rebuild every tale page, even the ones that exist
+    python3 build_pages.py --prune    # also delete pages whose record is gone
+
+Rules:
+  * content/tales/*.json is the only input. Nothing is read from outside the repo.
+  * A page that already exists is left alone unless --all, so a hand-finished
+    page (nun.html) is never overwritten by the generator.
+  * The list on index.html lives between <!-- TALES:START --> and <!-- TALES:END -->.
+"""
+import argparse, glob, html, json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TALES_DIR = os.path.join(HERE, "content", "tales")
+SITE = "https://kemetinbardya.github.io/kemetinbardya/"
+CSS = "assets/css/site.css?v=8"
+
+def esc(s):
+    return html.escape(str(s if s is not None else ""), quote=True)
+
+def load_tales():
+    out = []
+    for path in sorted(glob.glob(os.path.join(TALES_DIR, "*.json"))):
+        with open(path, encoding="utf-8") as fh:
+            rec = json.load(fh)
+        rec.setdefault("slug", os.path.splitext(os.path.basename(path))[0])
+        out.append(rec)
+    out.sort(key=lambda r: (r.get("order") or 999, r.get("slug") or ""))
+    return out
+
+def interleave(paras, plates, orn="✦ ✦ ✦"):
+    if not plates:
+        return "\n".join("      <p>%s</p>" % esc(p) for p in paras)
+    step = max(1, -(-len(paras) // len(plates)))
+    out, pi = [], 0
+    for i, p in enumerate(paras):
+        out.append("      <p>%s</p>" % esc(p))
+        if (i + 1) % step == 0 and pi < len(plates):
+            out.append('    <figure class="plate"><img src="%s" width="1000" height="1500" alt="" loading="lazy" decoding="async"></figure>' % esc(plates[pi]))
+            out.append('    <div class="orn" aria-hidden="true">%s</div>' % orn)
+            pi += 1
+    while pi < len(plates):
+        out.append('    <figure class="plate"><img src="%s" width="1000" height="1500" alt="" loading="lazy" decoding="async"></figure>' % esc(plates[pi]))
+        pi += 1
+    return "\n".join(out)
+
+def title_leaf(rec, lang):
+    if lang == "ar":
+        t, s, k, d = rec.get("title_ar", ""), rec.get("subtitle_ar", ""), rec.get("kicker_ar", ""), rec.get("date_ar", "")
+        line = "حكايات مصرية"
+    else:
+        t, s, k, d = rec.get("title_en", ""), rec.get("subtitle_en", ""), rec.get("kicker_en", ""), rec.get("date_en", "")
+        line = "Egyptian tales"
+    meta = " · ".join(x for x in (k, d) if x)
+    parts = ['  <header class="leaf leaf--title leaf--lang-%s">' % lang,
+             '    <img class="logo logo--sm" src="assets/logo.svg" width="200" height="200" alt="" aria-hidden="true">',
+             '    <p class="title-line">%s</p>' % line,
+             '    <h1 class="tale-name">%s</h1>' % esc(t),
+             '    <div class="rule"></div>']
+    if s:
+        parts.append('    <p class="tale-sub">%s</p>' % esc(s))
+    parts.append('    <p class="tale-meta">%s</p>' % esc(meta))
+    parts.append('  </header>')
+    return "\n".join(parts)
+
+def sources_leaf(rec, lang):
+    items = rec.get("sources_ar" if lang == "ar" else "sources_en") or []
+    if not items:
+        return ""
+    head = "المصادر" if lang == "ar" else "Sources"
+    body = "\n".join("      <li>%s</li>" % esc(x) for x in items)
+    return ('  <section class="leaf leaf--source leaf--lang-%s">\n'
+            '    <h2 class="source-head">%s</h2>\n'
+            '    <ul class="source-list">\n%s\n    </ul>\n  </section>') % (lang, head, body)
+
+def extra_leaf(rec, lang):
+    out = []
+    if rec.get("video"):
+        m = re.search(r"(?:v=|youtu\.be/|embed/)([A-Za-z0-9_-]{6,})", str(rec["video"]))
+        if m:
+            out.append('  <section class="leaf leaf--lang-%s">\n    <div class="video"><iframe src="https://www.youtube.com/embed/%s" title="" loading="lazy" allowfullscreen frameborder="0"></iframe></div>\n  </section>' % (lang, m.group(1)))
+    if rec.get("audio"):
+        label = "أغنية الحكاية" if lang == "ar" else "The song of the tale"
+        out.append('  <section class="leaf leaf--lang-%s">\n    <p class="tale-meta">%s</p>\n    <audio controls preload="none" src="%s"></audio>\n  </section>' % (lang, label, esc(rec["audio"])))
+    return "\n".join(out)
+
+def tale_page(rec, first):
+    ar = first == "ar"
+    slug = rec["slug"]
+    path = slug + (".html" if ar else "-en.html")
+    other = slug + ("-en.html" if ar else ".html")
+    title = (rec.get("title_ar") or rec.get("title_en")) if ar else (rec.get("title_en") or rec.get("title_ar"))
+    sub = rec.get("subtitle_ar" if ar else "subtitle_en") or ""
+    plates = rec.get("plates") or []
+    cover = plates[0] if plates else "assets/cover.jpg"
+    desc = ("%s: %s" % (title, sub)).strip(": ")[:180]
+    url = SITE + path
+
+    head = """<!doctype html>
+<html lang="%s" dir="%s">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#2b1d13">
+<title>%s — KEMET IN BARDYA</title>
+<meta name="description" content="%s">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="%s">
+<link rel="alternate" hreflang="%s" href="%s">
+<link rel="canonical" href="%s">
+<meta property="og:site_name" content="KEMET IN BARDYA">
+<meta property="og:title" content="%s">
+<meta property="og:description" content="%s">
+<meta property="og:type" content="article">
+<meta property="og:url" content="%s">
+<meta property="og:image" content="%s%s">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="%s">
+<meta name="twitter:image" content="%s%s">
+</head>
+<body class="warm" data-lang="%s">
+<div class="wrap">
+  <nav class="bar">
+    <a href="index.html" class="wordmark">KEMET IN BARDYA</a>
+    <span class="lang-switch" role="group" aria-label="اللغة / Language">
+      <button type="button" data-set-lang="ar"%s>العربية</button>
+      <button type="button" data-set-lang="en"%s>English</button>
+    </span>
+  </nav>
+
+  <figure class="cover leaf--lang-%s">
+    <img src="%s" width="1000" height="1500" alt="%s">
+  </figure>
+""" % (first, "rtl" if ar else "ltr", esc(title), esc(desc), CSS,
+       "en" if ar else "ar", other, url,
+       esc(title), esc(desc), url, SITE, cover,
+       esc(title), SITE, cover,
+       first,
+       ' class="is-on"' if ar else "", '' if ar else ' class="is-on"',
+       first, esc(cover), esc(title))
+
+    sheet_ar = '  <section class="tale-sheet leaf leaf--papyrus leaf--lang-ar">\n%s\n  </section>' % interleave(rec.get("body_ar") or [], plates)
+    sheet_en = '  <section class="tale-sheet leaf leaf--papyrus leaf--lang-en">\n%s\n  </section>' % interleave(rec.get("body_en") or [], plates)
+
+    foot = """  <footer class="foot">
+    <a href="index.html" class="wordmark">KEMET IN BARDYA</a> · %s
+    <span class="latin">KEMET IN BARDYA</span>
+  </footer>
+</div>
+<script>(function(){var b=document.body,btns=document.querySelectorAll("[data-set-lang]");
+function set(l){b.setAttribute("data-lang",l);b.setAttribute("dir",l==="ar"?"rtl":"ltr");b.setAttribute("lang",l);
+btns.forEach(function(x){x.classList.toggle("is-on",x.getAttribute("data-set-lang")===l);});window.scrollTo({top:0,behavior:"instant"});}
+btns.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-set-lang"));});});
+set(b.getAttribute("data-lang")||"ar");})();</script>
+</body>
+</html>
+""" % ("بقلم أمنية" if ar else "by Omnia")
+
+    return "\n".join([head, title_leaf(rec, "ar"), "", title_leaf(rec, "en"), "",
+                      sheet_ar, "", sheet_en, "",
+                      sources_leaf(rec, "ar"), sources_leaf(rec, "en"),
+                      extra_leaf(rec, "ar"), extra_leaf(rec, "en"),
+                      foot]).replace("\n\n\n", "\n\n")
+
+def card(rec):
+    plates = rec.get("plates") or []
+    cover = "assets/cover-thumb.jpg"
+    if plates:
+        first = plates[0]
+        thumb = first.replace(".jpg", "-thumb.jpg")
+        cover = thumb if os.path.exists(os.path.join(HERE, thumb)) else first
+    sub = rec.get("card_sub_ar") or rec.get("subtitle_ar") or rec.get("title_en") or ""
+    title = rec.get("card_ar") or ("بردية " + (rec.get("title_ar") or rec.get("title_en") or rec["slug"]))
+    alt = rec.get("card_alt_ar") or ("غلاف بردية " + (rec.get("title_ar") or ""))  # verbatim when the record sets one
+    return """    <a class="tale-card" href="%s.html">
+      <img src="%s" width="400" height="600" alt="%s" loading="lazy" decoding="async">
+      <div class="tale-body">
+        <span class="kicker">%s</span>
+        <h3>%s</h3>
+        <p class="tale-sub">%s</p>
+        <span class="cta">اقرأ البردية</span>
+      </div>
+    </a>""" % (rec["slug"], cover, esc(alt),
+               esc(rec.get("kicker_ar") or ""), esc(title), esc(sub))
+
+def update_index(tales):
+    path = os.path.join(HERE, "index.html")
+    with open(path, encoding="utf-8") as fh:
+        s = fh.read()
+    m = re.search(r"(<!-- TALES:START -->)(.*?)(<!-- TALES:END -->)", s, re.S)
+    if not m:
+        print("  index.html: no TALES markers, skipped")
+        return False
+    body = "\n".join(card(t) for t in tales)
+    new = s[:m.start(2)] + "\n" + body + "\n    " + s[m.start(3):]
+    if new != s:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(new)
+        return True
+    return False
+
+def update_sitemap(tales):
+    path = os.path.join(HERE, "sitemap.xml")
+    with open(path, encoding="utf-8") as fh:
+        s = fh.read()
+
+    def block(loc, prio, pair=None):
+        out = ["  <url>", "    <loc>%s</loc>" % loc,
+               "    <lastmod>%s</lastmod>" % TODAY,
+               "    <changefreq>weekly</changefreq>",
+               "    <priority>%s</priority>" % prio]
+        if pair:
+            out.append('    <xhtml:link rel="alternate" hreflang="ar" href="%s"/>' % pair[0])
+            out.append('    <xhtml:link rel="alternate" hreflang="en" href="%s"/>' % pair[1])
+        out.append("  </url>")
+        return "\n".join(out)
+
+    blocks = [block(SITE, "1.0", (SITE, SITE + "about-en.html"))]
+    blocks.append(block(SITE + "firsts.html", "0.7", (SITE + "firsts.html", SITE + "firsts-en.html")))
+    blocks.append(block(SITE + "firsts-en.html", "0.7", (SITE + "firsts.html", SITE + "firsts-en.html")))
+    blocks.append(block(SITE + "about.html", "0.6", (SITE + "about.html", SITE + "about-en.html")))
+    blocks.append(block(SITE + "about-en.html", "0.6", (SITE + "about.html", SITE + "about-en.html")))
+    for t in tales:
+        pair = (SITE + t["slug"] + ".html", SITE + t["slug"] + "-en.html")
+        blocks.append(block(pair[0], "0.9", pair))
+        blocks.append(block(pair[1], "0.9", pair))
+
+    new = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+           '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+           + "\n".join(blocks) + "\n</urlset>\n")
+    if new != s:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(new)
+        return True
+    return False
+
+TODAY = __import__("datetime").date.today().isoformat()
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--all", action="store_true", help="rebuild pages that already exist")
+    ap.add_argument("--prune", action="store_true", help="delete pages whose record is gone")
+    args = ap.parse_args()
+
+    tales = load_tales()
+    if not tales:
+        print("no records in content/tales — nothing to do")
+        return 0
+
+    written, kept = [], []
+    for rec in tales:
+        for first in ("ar", "en"):
+            name = rec["slug"] + (".html" if first == "ar" else "-en.html")
+            path = os.path.join(HERE, name)
+            if os.path.exists(path) and not args.all:
+                kept.append(name)
+                continue
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(tale_page(rec, first))
+            written.append(name)
+
+    if args.prune:
+        known = set()
+        for rec in tales:
+            known.add(rec["slug"] + ".html")
+            known.add(rec["slug"] + "-en.html")
+        for path in glob.glob(os.path.join(HERE, "*.html")):
+            name = os.path.basename(path)
+            if re.match(r"^[a-z0-9-]+(-en)?\.html$", name) and name not in known:
+                if name in ("index.html", "about.html", "about-en.html", "firsts.html",
+                            "firsts-en.html", "admin.html"):
+                    continue
+                os.remove(path)
+                print("  pruned", name)
+
+    changed_index = update_index(tales)
+    changed_map = update_sitemap(tales)
+
+    print("tales: %d" % len(tales))
+    print("  written: %s" % (", ".join(written) or "none"))
+    print("  kept:    %s" % (", ".join(kept) or "none"))
+    print("  index.html updated: %s" % changed_index)
+    print("  sitemap.xml updated: %s" % changed_map)
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())
