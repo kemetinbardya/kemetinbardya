@@ -2,14 +2,14 @@
    Papyrus leaves on a dark ground. Mobile first. */
 
 :root{
-  --ground:#0a0a09;
+  --ground:#DCCFB6;
   --ground-hi:#141210;
-  --ink:#241a12;
-  --ink-soft:#5c4a35;
-  --turq:#2f9d97;
-  --turq-dim:#1c6e6a;
+  --ink:#2B2118;
+  --ink-soft:#5A4A3A;
+  --turq:#2A9D8F;
+  --turq-dim:#1F7A70;
   --blue:#26558f;
-  --cream:#ece5d5;
+  --cream:#2B2118;
   --leaf-pad:clamp(26px,7.2vw,44px);
 }
 
@@ -20,10 +20,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{
   margin:0;
   background-color:var(--ground);
-  background-image:
-    radial-gradient(120% 50% at 50% -8%, #10201e 0%, rgba(16,32,30,0) 62%),
-    radial-gradient(90% 40% at 50% 108%, #0c1514 0%, rgba(12,21,20,0) 60%);
-  background-repeat:no-repeat;
+  background-image:url(../ground-paper.webp);
+  background-size:820px auto;
+  background-position:center top;
+  background-repeat:repeat;
   color:var(--cream);
   font-family:'Amiri',Georgia,'Times New Roman',serif;
   -webkit-font-smoothing:antialiased;
@@ -50,11 +50,11 @@ body{
 .bar a{
   color:var(--turq);
   text-decoration:none;
-  border-bottom:1px solid rgba(47,157,151,.32);
+  border-bottom:1px solid rgba(20,98,94,.32);
   padding-bottom:1px;
 }
 
-.bar a:hover,.bar a:focus-visible{color:#78d3cb;border-bottom-color:rgba(120,211,203,.6)}
+.bar a:hover,.bar a:focus-visible{color:#1F7A70;border-bottom-color:rgba(14,76,73,.6)}
 .bar a:focus-visible{outline:2px solid var(--turq-dim);outline-offset:4px;border-radius:2px}
 
 .bar .bar-en{font-family:'Playfair Display',Georgia,serif;letter-spacing:.04em}
@@ -76,7 +76,7 @@ body{
   mask-size:100% 100%;
   -webkit-mask-repeat:no-repeat;
   mask-repeat:no-repeat;
-  filter:drop-shadow(0 12px 20px rgba(0,0,0,.55));
+  filter:drop-shadow(0 12px 20px rgba(96,76,46,.24));
 }
 
 /* burnt, darkened rim like the book's page edge */
@@ -86,8 +86,8 @@ body{
   inset:0;
   pointer-events:none;
   box-shadow:
-    inset 0 0 30px rgba(88,62,36,.34),
-    inset 0 0 6px rgba(70,48,28,.42);
+    inset 0 0 30px rgba(43,33,24,.34),
+    inset 0 0 6px rgba(43,33,24,.42);
 }
 
 .leaf--tight{padding:clamp(20px,5.5vw,32px)}
@@ -139,7 +139,7 @@ body{
   font-weight:700;
   line-height:1.25;
   margin:0;
-  color:#1c140d;
+  color:#2B2118;
 }
 
 .rule{
@@ -152,7 +152,7 @@ body{
 .title-line{
   margin:0;
   font-size:clamp(16px,4.4vw,18px);
-  color:#5c4a35;
+  color:#5A4A3A;
 }
 
 .tale-name{
@@ -160,19 +160,19 @@ body{
   font-weight:700;
   line-height:1.3;
   margin:0 0 4px;
-  color:#1c140d;
+  color:#2B2118;
 }
 
 .tale-sub{
   margin:0;
   font-size:clamp(17px,4.7vw,20px);
-  color:#5c4a35;
+  color:#5A4A3A;
 }
 
 .tale-meta{
   margin:14px 0 0;
   font-size:clamp(14px,3.9vw,16px);
-  color:#6b5540;
+  color:#5A4A3A;
 }
 
 /* ---------- ornament ---------- */
@@ -180,7 +180,7 @@ body{
 .orn{
   margin:26px 0 2px;
   text-align:center;
-  color:#2f9d97;
+  color:#2A9D8F;
   font-size:13px;
   letter-spacing:.9em;
   opacity:.75;
@@ -216,14 +216,14 @@ body{
 .leaf--source p{
   font-size:clamp(16px,4.3vw,18px);
   line-height:1.95;
-  color:#33261a;
+  color:#2B2118;
 }
 
 .source-head{
   margin:0 0 14px;
   font-size:clamp(19px,5vw,22px);
   font-weight:700;
-  color:#1c140d;
+  color:#2B2118;
 }
 
 .source-list{
@@ -235,7 +235,7 @@ body{
   font-size:clamp(16px,4.3vw,18px);
   line-height:1.95;
   margin-bottom:.5em;
-  color:#33261a;
+  color:#2B2118;
 }
 
 /* ---------- tales list (home) ---------- */
@@ -244,7 +244,7 @@ body{
   margin:34px 6px 6px;
   font-size:clamp(16px,4.4vw,18px);
   font-weight:400;
-  color:#6fb9b2;
+  color:#2A9D8F;
   text-align:center;
 }
 
@@ -270,7 +270,7 @@ body{
 .kicker{
   display:block;
   font-size:clamp(13px,3.6vw,15px);
-  color:#6b5540;
+  color:#5A4A3A;
   margin-bottom:6px;
 }
 
@@ -279,7 +279,7 @@ body{
   font-size:clamp(23px,6.4vw,29px);
   font-weight:700;
   line-height:1.3;
-  color:#1c140d;
+  color:#2B2118;
 }
 
 .tale-card .sub{
@@ -292,12 +292,12 @@ body{
 .cta{
   display:inline-block;
   font-size:clamp(15px,4vw,17px);
-  color:#1c140d;
-  border-bottom:1px solid rgba(60,44,26,.5);
+  color:#2B2118;
+  border-bottom:1px solid rgba(43,33,24,.5);
   padding-bottom:2px;
 }
 
-.tale-card:hover .cta{border-bottom-color:#1c140d}
+.tale-card:hover .cta{border-bottom-color:#2B2118}
 
 
 /* ---------- maker's mark at the foot of a tale ---------- */
@@ -316,7 +316,7 @@ body{
   width:36px;
   height:1px;
   margin:0 auto 14px;
-  background:linear-gradient(90deg,rgba(47,157,151,0),rgba(47,157,151,.9),rgba(47,157,151,0));
+  background:linear-gradient(90deg,rgba(20,98,94,0),rgba(20,98,94,.9),rgba(20,98,94,0));
 }
 
 .leaf .mark--en{
@@ -334,7 +334,7 @@ body{
   text-align:center;
   font-size:14px;
   line-height:2;
-  color:#9a917f;
+  color:#6B5B4A;
 }
 
 .foot .latin{
@@ -346,7 +346,7 @@ body{
   margin-top:6px;
 }
 
-.foot a{color:#3f9f99;text-decoration:none;border-bottom:1px solid rgba(63,159,153,.3)}
+.foot a{color:#3f9f99;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.3)}
 
 /* ---------- english edition ---------- */
 
@@ -403,21 +403,22 @@ body{
 /* ---------- warm variant: deep brown ground instead of near-black ---------- */
 
 body.warm{
-  background-color:#2b1d13;
-  background-image:
-    radial-gradient(120% 50% at 50% -8%, #3d2a1a 0%, rgba(61,42,26,0) 62%),
-    radial-gradient(90% 40% at 50% 108%, #241811 0%, rgba(36,24,17,0) 60%);
-  color:#f1e9d9;
+  background-color:#DCCFB6;
+  background-image:url(../ground-paper.webp);
+  background-size:820px auto;
+  background-position:center top;
+  background-repeat:repeat;
+  color:#2B2118;
 }
 
-body.warm .bar a{color:#5cc0b7;border-bottom-color:rgba(92,192,183,.34)}
-body.warm .bar a:hover,body.warm .bar a:focus-visible{color:#8fd9d2;border-bottom-color:rgba(143,217,210,.6)}
-body.warm .list-head{color:#7fc9c2}
-body.warm .foot{color:#c0b19a}
+body.warm .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
+body.warm .bar a:hover,body.warm .bar a:focus-visible{color:#1F7A70;border-bottom-color:rgba(14,76,73,.7)}
+body.warm .list-head{color:#2A9D8F}
+body.warm .foot{color:#5A4A3A}
 body.warm .foot .latin{color:#7c9cc4}
-body.warm .foot a{color:#5cc0b7;border-bottom-color:rgba(92,192,183,.32)}
-body.warm .leaf{filter:drop-shadow(0 10px 18px rgba(26,14,6,.42))}
-body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
+body.warm .foot a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
+body.warm .leaf{filter:drop-shadow(0 10px 18px rgba(96,76,46,.22))}
+body.warm .cover{filter:drop-shadow(0 14px 22px rgba(96,76,46,.28))}
 
 /* ---------- blurb under the title ---------- */
 
@@ -427,7 +428,7 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   margin:0 0 18px;
   font-size:clamp(17px,4.5vw,19px);
   line-height:1.98;
-  color:#33261a;
+  color:#2B2118;
   text-align:start;
 }
 
@@ -435,9 +436,9 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
 
 .leaf--blurb .blurb-dl a{
   font-size:clamp(15px,4vw,17px);
-  color:#1c140d;
+  color:#2B2118;
   text-decoration:none;
-  border-bottom:1px solid rgba(47,157,151,.75);
+  border-bottom:1px solid rgba(20,98,94,.75);
   padding-bottom:3px;
 }
 
@@ -452,25 +453,25 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   margin:0 0 10px;
   font-size:clamp(19px,5vw,22px);
   font-weight:700;
-  color:#1c140d;
+  color:#2B2118;
 }
 
 .dl-note{
   margin:0 0 18px;
   font-size:clamp(16px,4.3vw,18px);
   line-height:1.95;
-  color:#33261a;
+  color:#2B2118;
 }
 
 .dl-list{list-style:none;margin:0;padding:0}
 
-.dl-list li+li{border-top:1px solid rgba(60,44,26,.16)}
+.dl-list li+li{border-top:1px solid rgba(43,33,24,.16)}
 
 .dl-list a{
   display:block;
   padding:12px 0;
   text-decoration:none;
-  color:#1c140d;
+  color:#2B2118;
 }
 
 .dl-title{display:block;font-size:clamp(18px,4.7vw,20px);font-weight:700;line-height:1.5}
@@ -479,7 +480,7 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   display:block;
   margin-top:4px;
   font-size:clamp(13px,3.7vw,15px);
-  color:#6b5540;
+  color:#5A4A3A;
 }
 
 .dl-list a:hover .dl-title,.dl-list a:focus-visible .dl-title{color:#1c4f7a}
@@ -490,7 +491,7 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   margin:0 0 12px;
   font-size:clamp(15px,4vw,17px);
   line-height:1.9;
-  color:#6b5540;
+  color:#5A4A3A;
   text-align:start;
 }
 
@@ -507,15 +508,15 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   display:block;
   padding:12px 10px;
   text-decoration:none;
-  color:#1c140d;
-  border:1px solid rgba(47,157,151,.5);
+  color:#2B2118;
+  border:1px solid rgba(20,98,94,.5);
   border-radius:2px;
   transition:border-color .15s ease,background-color .15s ease;
 }
 
 .pair a:hover,.pair a:focus-visible{
   border-color:#1e4a80;
-  background:rgba(47,157,151,.06);
+  background:rgba(20,98,94,.06);
 }
 
 .pair-label{display:block;font-size:clamp(15px,4vw,17px);font-weight:700;line-height:1.6}
@@ -524,7 +525,7 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   display:block;
   margin-top:3px;
   font-size:clamp(12px,3.4vw,13.5px);
-  color:#6b5540;
+  color:#5A4A3A;
 }
 
 /* ---------- the wordmark, Latin only ---------- */
@@ -574,7 +575,7 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
    a deeper one for anything that has to be read on papyrus. */
 
 :root{
-  --faience:#2f9d97;
+  --faience:#2A9D8F;
   --faience-deep:#12706b;
   --faience-ink:#0f5c58;
 }
@@ -583,7 +584,7 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
 .rule{
   width:112px;
   height:1.6px;
-  background:linear-gradient(90deg,rgba(47,157,151,0),#2f9d97 50%,rgba(47,157,151,0));
+  background:linear-gradient(90deg,rgba(20,98,94,0),#2A9D8F 50%,rgba(20,98,94,0));
   position:relative;
 }
 .rule::after{
@@ -592,7 +593,7 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   left:50%;top:50%;
   width:6px;height:6px;
   margin:-3px 0 0 -3px;
-  background:#2f9d97;
+  background:#2A9D8F;
   transform:rotate(45deg);
   box-shadow:0 0 0 3.5px rgba(246,239,220,.92);
 }
@@ -603,31 +604,31 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   position:absolute;
   left:16%;right:16%;top:10px;
   height:1.5px;
-  background:linear-gradient(90deg,rgba(47,157,151,0),rgba(47,157,151,.8) 16%,rgba(47,157,151,.8) 84%,rgba(47,157,151,0));
+  background:linear-gradient(90deg,rgba(20,98,94,0),rgba(20,98,94,.8) 16%,rgba(20,98,94,.8) 84%,rgba(20,98,94,0));
   pointer-events:none;
 }
 
 /* ornaments and section marks */
-.orn{color:#2f9d97;opacity:.95;letter-spacing:.72em}
-.orn::before,.orn::after{color:rgba(47,157,151,.45)}
+.orn{color:#2A9D8F;opacity:.95;letter-spacing:.72em}
+.orn::before,.orn::after{color:rgba(20,98,94,.45)}
 
 /* small labels on papyrus */
 .kicker{color:var(--faience-deep)}
 .tale-meta{color:var(--faience-deep)}
 .title-line{color:var(--faience-deep)}
 .pair-note{color:#4a3a28}
-.source-head{color:#1c140d}
+.source-head{color:#2B2118}
 
 /* links on papyrus read turquoise, deep enough to stay legible */
-.cta{color:var(--faience-deep);border-bottom:1.6px solid rgba(47,157,151,.85)}
+.cta{color:var(--faience-deep);border-bottom:1.6px solid rgba(20,98,94,.85)}
 .tale-card:hover .cta{color:var(--faience-ink);border-bottom-color:var(--faience-ink)}
-.blurb-dl a{color:var(--faience-deep);border-bottom-color:rgba(47,157,151,.85)}
+.blurb-dl a{color:var(--faience-deep);border-bottom-color:rgba(20,98,94,.85)}
 .blurb-dl a:hover,.blurb-dl a:focus-visible{color:var(--faience-ink);border-bottom-color:var(--faience-ink)}
 .dl-list a:hover .dl-title,.dl-list a:focus-visible .dl-title{color:var(--faience-ink)}
-.dl-list li+li{border-top:1px solid rgba(47,157,151,.28)}
-.pair a{border:1.5px solid rgba(47,157,151,.7);background:rgba(47,157,151,.045)}
-.pair a:hover,.pair a:focus-visible{border-color:var(--faience);background:rgba(47,157,151,.12)}
-.pair-size{color:#5c4a35}
+.dl-list li+li{border-top:1px solid rgba(20,98,94,.28)}
+.pair a{border:1.5px solid rgba(20,98,94,.7);background:rgba(20,98,94,.045)}
+.pair a:hover,.pair a:focus-visible{border-color:var(--faience);background:rgba(20,98,94,.12)}
+.pair-size{color:#5A4A3A}
 
 /* the heading above the list of tales */
 .list-head{color:var(--faience-deep)}
@@ -636,16 +637,16 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   display:block;
   width:52px;height:1.4px;
   margin:9px auto 0;
-  background:linear-gradient(90deg,rgba(47,157,151,0),#2f9d97,rgba(47,157,151,0));
+  background:linear-gradient(90deg,rgba(20,98,94,0),#2A9D8F,rgba(20,98,94,0));
 }
 
 /* on the dark ground, brighter turquoise */
-body.warm .bar a{color:#63ccc3;border-bottom-color:rgba(99,204,195,.42)}
-body.warm .bar a:hover,body.warm .bar a:focus-visible{color:#96e0d9}
-body.warm .list-head{color:#84d2cb}
-body.warm .foot a{color:#63ccc3}
-body.warm .foot .latin{color:#7fd3cb}
-body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
+body.warm .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.42)}
+body.warm .bar a:hover,body.warm .bar a:focus-visible{color:#1F7A70}
+body.warm .list-head{color:#2A9D8F}
+body.warm .foot a{color:#2A9D8F}
+body.warm .foot .latin{color:#2A9D8F}
+body.warm .foot{border-top:1px solid rgba(20,98,94,.22);padding-top:22px}
 
 /* =================  the house: hero, sections, editions  ================= */
 
@@ -662,7 +663,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   line-height:1.18;
   letter-spacing:.035em;
   margin:0;
-  color:#f4ecdc;
+  color:#2B2118;
 }
 .cartouche{
   display:block;
@@ -676,7 +677,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   max-width:26ch;
   font-size:clamp(21px,6.1vw,29px);
   line-height:1.85;
-  color:#efe6d4;
+  color:#5A4A3A;
   text-wrap:balance;
 }
 .hero-line--en{
@@ -687,7 +688,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   font-size:clamp(14.5px,4.1vw,17px);
   line-height:1.7;
   letter-spacing:.01em;
-  color:#bdb098;
+  color:#6B5B4A;
 }
 
 /* sections breathe, and only one paper leaf is ever in view */
@@ -701,14 +702,14 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   letter-spacing:.34em;
   text-transform:uppercase;
   text-align:center;
-  color:#8ad4cc;
+  color:#2A9D8F;
 }
 .section-head::after{
   content:"";
   display:block;
   width:44px;height:1px;
   margin:12px auto 0;
-  background:rgba(99,204,195,.55);
+  background:rgba(20,98,94,.55);
 }
 .section-note{
   margin:-8px auto clamp(20px,5vw,28px);
@@ -716,7 +717,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   text-align:center;
   font-size:clamp(14px,3.9vw,16px);
   line-height:1.9;
-  color:#b6a992;
+  color:#6B5B4A;
 }
 
 /* the tale, on the ground, not in a box */
@@ -726,7 +727,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   align-items:flex-start;
   text-decoration:none;
   color:inherit;
-  border-top:1px solid rgba(99,204,195,.28);
+  border-top:1px solid rgba(20,98,94,.28);
   padding-top:clamp(18px,4.6vw,24px);
 }
 .tale-card img{
@@ -741,29 +742,29 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   margin-bottom:6px;
   font-size:clamp(12px,3.3vw,13px);
   letter-spacing:.06em;
-  color:#7fc9c2;
+  color:#2A9D8F;
 }
 .tale-card h3{
   margin:0 0 8px;
   font-size:clamp(25px,7vw,34px);
   font-weight:700;
   line-height:1.25;
-  color:#f4ecdc;
+  color:#2B2118;
 }
 .tale-card .tale-sub{
   margin:0 0 14px;
   font-size:clamp(15px,4.1vw,17px);
   line-height:1.8;
-  color:#c3b6a0;
+  color:#6B5B4A;
 }
 .tale-card .cta{
   display:inline-block;
   font-size:clamp(14px,3.8vw,15.5px);
-  color:#8ad4cc;
+  color:#2A9D8F;
   border-bottom:1px solid rgba(138,212,204,.5);
   padding-bottom:2px;
 }
-.tale-card:hover .cta{color:#b6e6e0;border-bottom-color:#b6e6e0}
+.tale-card:hover .cta{color:#1F7A70;border-bottom-color:#1F7A70}
 
 /* the two editions: side by side on a wide screen, stacked on a phone */
 .editions{display:grid;gap:clamp(30px,7vw,40px)}
@@ -771,7 +772,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   .editions{grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,44px);align-items:start}
 }
 .edition{
-  border-top:1px solid rgba(99,204,195,.28);
+  border-top:1px solid rgba(20,98,94,.28);
   padding-top:clamp(18px,4.6vw,24px);
 }
 .edition-cover{
@@ -787,14 +788,14 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   font-size:clamp(11.5px,3.2vw,12.5px);
   letter-spacing:.24em;
   text-transform:uppercase;
-  color:#7fc9c2;
+  color:#2A9D8F;
   text-align:center;
 }
 .edition-blurb{
   margin:0 0 clamp(14px,4vw,18px);
   font-size:clamp(16px,4.4vw,18px);
   line-height:1.95;
-  color:#e2d8c5;
+  color:#5A4A3A;
 }
 .edition[lang="en"] .edition-blurb{
   font-family:'Playfair Display',Georgia,serif;
@@ -806,24 +807,24 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   flex-direction:column;
   gap:4px;
   text-decoration:none;
-  border-top:1px solid rgba(99,204,195,.4);
+  border-top:1px solid rgba(20,98,94,.4);
   padding-top:12px;
 }
 .edition-dl-label{
   font-size:clamp(15px,4.1vw,16.5px);
-  color:#8ad4cc;
+  color:#2A9D8F;
   border-bottom:1px solid transparent;
   align-self:flex-start;
   transition:color .15s ease,border-color .15s ease;
 }
 .edition-dl:hover .edition-dl-label,.edition-dl:focus-visible .edition-dl-label{
-  color:#b6e6e0;
-  border-bottom-color:#b6e6e0;
+  color:#1F7A70;
+  border-bottom-color:#1F7A70;
 }
 .edition-dl-meta{
   font-size:clamp(12px,3.3vw,13px);
   letter-spacing:.05em;
-  color:#9a8d78;
+  color:#6B5B4A;
 }
 
 /* ---------- the reading sheet: real papyrus ---------- */
@@ -832,18 +833,18 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   background-size:450px auto;
   background-position:center top;
   background-repeat:repeat;
-  color:#241505;
+  color:#2B2118;
 }
-.leaf--papyrus p,.leaf--papyrus .lede{color:#241505}
-.leaf--papyrus .orn{color:#7a4f22}
-.leaf--papyrus .mark{color:#4a2f14}
+.leaf--papyrus p,.leaf--papyrus .lede{color:#2B2118}
+.leaf--papyrus .orn{color:#2A9D8F}
+.leaf--papyrus .mark{color:#2B2118}
 .leaf--alt{border-top:0}
 .lang-head{
   font-family:'Playfair Display',Georgia,serif;
   font-size:clamp(12px,3.4vw,14px);
   letter-spacing:.16em;
   text-transform:uppercase;
-  color:#6b4318;
+  color:#2A9D8F;
   margin:0 0 1.1em;
   text-align:center;
 }
@@ -862,10 +863,10 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
 .lang-switch button{
   background:none;border:0;border-bottom:1px solid transparent;
   font:inherit;font-size:13px;letter-spacing:.05em;
-  color:#7fd6cc;padding:2px 1px 3px;cursor:pointer;
+  color:#2A9D8F;padding:2px 1px 3px;cursor:pointer;
 }
-.lang-switch button.is-on{color:#f4ecd9;border-bottom-color:#4b9c95}
-.lang-switch button:focus-visible{outline:2px solid #4b9c95;outline-offset:3px}
+.lang-switch button.is-on{color:#1F7A70;border-bottom-color:#1F7A70}
+.lang-switch button:focus-visible{outline:2px solid #1F7A70;outline-offset:3px}
 body[data-lang="ar"] .leaf--lang-en{display:none}
 body[data-lang="en"] .leaf--lang-ar{display:none}
 
@@ -875,7 +876,7 @@ body[data-lang="en"] .leaf--lang-ar{display:none}
   background-size:450px auto;
   background-position:center top;
   background-repeat:repeat;
-  color:#241505;
+  color:#2B2118;
   -webkit-mask-image:none;
   mask-image:none;
   overflow:visible;
@@ -883,7 +884,7 @@ body[data-lang="en"] .leaf--lang-ar{display:none}
   max-height:none;
   border-radius:3px;
 }
-.tale-sheet p,.tale-sheet .lede{color:#241505}
+.tale-sheet p,.tale-sheet .lede{color:#2B2118}
 .tale-sheet .plate{margin:1.6em 0;padding:0}
 .tale-sheet .plate img{display:block;width:100%;height:auto;border-radius:2px}
 
@@ -904,7 +905,7 @@ body.warm .tale-sheet.leaf{filter:none}
 }
 .litany li{
   padding:16px 0 18px;
-  border-top:1px solid rgba(47,157,151,.30);
+  border-top:1px solid rgba(20,98,94,.30);
 }
 .litany li:first-child{border-top:0;padding-top:2px}
 .litany li:last-child{padding-bottom:0}
@@ -917,7 +918,7 @@ body.warm .tale-sheet.leaf{filter:none}
 }
 .litany-lead{
   font-weight:700;
-  color:#1c140d;
+  color:#2B2118;
 }
 .litany-src{
   margin:0;
@@ -982,13 +983,13 @@ body.warm .tale-sheet.leaf{filter:none}
   position:relative;
   margin:24px 0 20px;
   padding:clamp(38px,9.5vw,62px) clamp(32px,7.2vw,52px) clamp(46px,11vw,70px);
-  background-color:#e6cc9b;
+  background-color:#EFE7D8;
   background-image:image-set(url(../papyrus-fibre.webp) type("image/webp"),
                              url(../papyrus-fibre.jpg) type("image/jpeg"));
   background-size:100% auto;
   background-position:center top;
   background-repeat:repeat-y;
-  color:#2b1a0a;
+  color:#2B2118;
 }
 /* the torn edge: the ground colour laid back over the sheet's rim, so the
    sheet has her own uneven silhouette and never a white margin around it */
@@ -1003,16 +1004,16 @@ body.warm .tale-sheet.leaf{filter:none}
   line-height:2.06;
   text-align:justify;
   text-justify:inter-word;
-  color:rgba(42,25,8,.93);
+  color:rgba(43,33,24,.95);
 }
 .sheet p:last-child{margin-bottom:0}
 .sheet a{color:#3a240e}
 .sheet .logo{display:block;margin:0 auto .6em}
 .sheet .title-line,.sheet .tale-name,.sheet .tale-sub,.sheet .tale-meta{text-align:center}
-.sheet .pair-note{color:rgba(58,36,14,.82);text-align:center}
-.sheet .pair a{color:#2b1a0a;border-bottom-color:rgba(74,47,20,.45)}
-.sheet .pair-label{color:#2b1a0a}
-.sheet .pair-size{color:rgba(58,36,14,.72)}
+.sheet .pair-note{color:rgba(43,33,24,.82);text-align:center}
+.sheet .pair a{color:#2B2118;border-bottom-color:rgba(43,33,24,.45)}
+.sheet .pair-label{color:#2B2118}
+.sheet .pair-size{color:rgba(43,33,24,.72)}
 .sheet .blurb{text-align:center;font-size:clamp(20px,5.4vw,22px);line-height:2}
 
 .chapter-title{
@@ -1022,7 +1023,7 @@ body.warm .tale-sheet.leaf{filter:none}
   line-height:1.6;
   text-align:center;
   margin:0 0 1.5em;
-  color:rgba(42,25,8,.92);
+  color:rgba(43,33,24,.94);
 }
 .chapter-count{
   display:block;
@@ -1030,7 +1031,7 @@ body.warm .tale-sheet.leaf{filter:none}
   font-size:clamp(12px,3.4vw,13px);
   font-weight:400;
   letter-spacing:.14em;
-  color:rgba(74,47,20,.72);
+  color:rgba(43,33,24,.72);
   margin-top:.45em;
 }
 .sheet-head{
@@ -1044,12 +1045,12 @@ body.warm .tale-sheet.leaf{filter:none}
 
 /* the chapter list on the tale's opening page */
 .chapter-list{list-style:none;margin:0;padding:0}
-.chapter-list li{border-top:1px solid rgba(74,47,20,.22)}
+.chapter-list li{border-top:1px solid rgba(43,33,24,.22)}
 .chapter-list li:first-child{border-top:0}
 .chapter-list a{display:flex;gap:14px;align-items:baseline;padding:14px 0;text-decoration:none}
-.ch-no{font-family:'Amiri',Georgia,serif;font-size:15px;min-width:1.7em;color:#6b4318}
-.ch-name{display:block;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(17px,4.7vw,19px);color:#2b1a0a;line-height:1.6}
-.ch-first{display:block;font-size:clamp(14px,3.9vw,15.5px);line-height:1.8;color:rgba(58,36,14,.74);margin-top:.3em}
+.ch-no{font-family:'Amiri',Georgia,serif;font-size:15px;min-width:1.7em;color:#2A9D8F}
+.ch-name{display:block;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(17px,4.7vw,19px);color:#2B2118;line-height:1.6}
+.ch-first{display:block;font-size:clamp(14px,3.9vw,15.5px);line-height:1.8;color:rgba(43,33,24,.74);margin-top:.3em}
 
 /* the plates, as a small gallery on the opening page */
 .plate-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -1058,15 +1059,15 @@ body.warm .tale-sheet.leaf{filter:none}
 /* pager, on the dark ground between sheets */
 .pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 2px 30px;font-size:15px}
 .pager a{color:var(--turq);text-decoration:none;padding:12px 2px;letter-spacing:.03em}
-.pager a:hover{color:#7fd6cc}
+.pager a:hover{color:#2A9D8F}
 .pager a:focus-visible{outline:2px solid var(--turq-dim);outline-offset:3px}
 
 /* the language switch is a link now */
-.bar .lang-switch-link{color:#7fd6cc;text-decoration:none;border-bottom:1px solid transparent}
-.bar .lang-switch-link:hover{border-bottom-color:#4b9c95}
+.bar .lang-switch-link{color:#2A9D8F;text-decoration:none;border-bottom:1px solid transparent}
+.bar .lang-switch-link:hover{border-bottom-color:#1F7A70}
 
 /* English sheets read in the Latin serif */
-body[data-lang="en"] .sheet p{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(19px,5vw,21px);line-height:2.05;text-align:left;hyphens:none;color:rgba(42,25,8,.93);letter-spacing:.002em;font-feature-settings:"liga" 1,"kern" 1}
+body[data-lang="en"] .sheet p{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(19px,5vw,21px);line-height:2.05;text-align:left;hyphens:none;color:rgba(43,33,24,.95);letter-spacing:.002em;font-feature-settings:"liga" 1,"kern" 1}
 body[data-lang="en"] .chapter-title,body[data-lang="en"] .sheet-head,body[data-lang="en"] .ch-name{font-family:'Playfair Display',Georgia,serif;font-weight:600;letter-spacing:.005em}
 body[data-lang="en"] .ch-first,body[data-lang="en"] .ch-no{font-family:'Playfair Display',Georgia,serif}
 body[data-lang="en"] .tale-name,body[data-lang="en"] .tale-sub,body[data-lang="en"] .tale-meta,body[data-lang="en"] .title-line{font-family:'Playfair Display',Georgia,serif}
@@ -1083,9 +1084,9 @@ body[data-lang="en"] .sheet .tale-sub{font-size:clamp(16px,4.4vw,18px)}
   letter-spacing:.04em;
   color:var(--turq);
   text-decoration:none;
-  border-bottom:1px solid rgba(47,157,151,.45);
+  border-bottom:1px solid rgba(20,98,94,.45);
 }
-.tale-card-wrap .cta--en:hover{color:#7fd6cc}
+.tale-card-wrap .cta--en:hover{color:#2A9D8F}
 
 /* ---------- a plate inside its chapter: part of the sheet, not a picture on it ---------- */
 .sheet{
