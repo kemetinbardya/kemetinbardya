@@ -888,3 +888,43 @@ body[data-lang="en"] .leaf--lang-ar{display:none}
 .tale-sheet .plate img{display:block;width:100%;height:auto;border-radius:2px}
 
 .tale-sheet{filter:none}
+/* the reading sheet is far taller than any filter layer Safari can hold:
+   drop the drop-shadow on it so images are never dropped on a phone */
+body.warm .tale-sheet.leaf{filter:none}
+
+
+/* ---------- litany of firsts (about) ---------- */
+
+.leaf--litany{padding-top:clamp(52px,12vw,64px)}
+.litany{
+  list-style:none;
+  margin:0;
+  padding:0;
+  counter-reset:none;
+}
+.litany li{
+  padding:16px 0 18px;
+  border-top:1px solid rgba(47,157,151,.30);
+}
+.litany li:first-child{border-top:0;padding-top:2px}
+.litany li:last-child{padding-bottom:0}
+.litany-line{
+  margin:0 0 .30em;
+  font-size:clamp(19px,5.15vw,21.5px);
+  line-height:1.98;
+  text-align:justify;
+  color:#1f160f;
+}
+.litany-lead{
+  font-weight:700;
+  color:#1c140d;
+}
+.litany-src{
+  margin:0;
+  font-size:clamp(13px,3.7vw,15px);
+  line-height:1.8;
+  color:#2f6f6b;
+  text-align:start;
+}
+.source-list li{overflow-wrap:anywhere}
+.source-list a{overflow-wrap:anywhere;word-break:break-word}
