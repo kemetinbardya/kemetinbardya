@@ -54,7 +54,7 @@ def interleave(paras, plates, orn="✦ ✦ ✦"):
         pi += 1
     return "\n".join(out)
 
-def title_leaf(rec, lang):
+def title_leaf(rec, lang, active=True):
     if lang == "ar":
         t, s, k, d = rec.get("title_ar", ""), rec.get("subtitle_ar", ""), rec.get("kicker_ar", ""), rec.get("date_ar", "")
         line = "حكايات مصرية"
@@ -62,10 +62,11 @@ def title_leaf(rec, lang):
         t, s, k, d = rec.get("title_en", ""), rec.get("subtitle_en", ""), rec.get("kicker_en", ""), rec.get("date_en", "")
         line = "Egyptian tales"
     meta = " · ".join(x for x in (k, d) if x)
-    parts = ['  <header class="leaf leaf--title leaf--lang-%s">' % lang,
+    tag = "h1" if active else "p"
+    parts = ['  <header class="leaf leaf--title leaf--lang-%s"%s>' % (lang, "" if active else ' aria-hidden="true"'),
              '    <img class="logo logo--sm" src="assets/logo.svg" width="200" height="200" alt="" aria-hidden="true">',
              '    <p class="title-line">%s</p>' % line,
-             '    <h1 class="tale-name">%s</h1>' % esc(t),
+             '    <%s class="tale-name">%s</%s>' % (tag, esc(t), tag),
              '    <div class="rule"></div>']
     if s:
         parts.append('    <p class="tale-sub">%s</p>' % esc(s))
@@ -168,7 +169,7 @@ set(b.getAttribute("data-lang")||"ar");})();</script>
 </html>
 """ % ("بقلم أمنية" if ar else "by Omnia")
 
-    return "\n".join([head, title_leaf(rec, "ar"), "", title_leaf(rec, "en"), "",
+    return "\n".join([head, title_leaf(rec, "ar", ar), "", title_leaf(rec, "en", not ar), "",
                       sheet_ar, "", sheet_en, "",
                       sources_leaf(rec, "ar"), sources_leaf(rec, "en"),
                       extra_leaf(rec, "ar"), extra_leaf(rec, "en"),
