@@ -9,9 +9,19 @@
   --turq:#2A9D8F;
   --turq-dim:#1F7A70;
   --blue:#26558f;
-  --cream:#2B2118;
+  --cream:#F1E9D9;
   --leaf-pad:clamp(26px,7.2vw,44px);
+  --tear-t:url(../tear-top-brown.png);
+  --tear-b:url(../tear-bottom-brown.png);
+  --tear-l:url(../tear-left-brown.png);
+  --tear-r:url(../tear-right-brown.png);
 }
+
+
+/* ---------- every link, on both papers ---------- */
+
+a{color:#2A9D8F}
+a:hover,a:focus-visible{color:#1F7A70}
 
 *{box-sizing:border-box}
 
@@ -19,8 +29,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 body{
   margin:0;
-  background-color:var(--ground);
-  background-image:url(../ground-paper.webp);
+  background-color:#2b1d13;
+  background-image:url(../ground-brown.webp);
   background-size:820px auto;
   background-position:center top;
   background-repeat:repeat;
@@ -402,7 +412,7 @@ body{
 
 /* ---------- warm variant: deep brown ground instead of near-black ---------- */
 
-body.warm{
+html[data-theme="paper"] body{
   background-color:#DCCFB6;
   background-image:url(../ground-paper.webp);
   background-size:820px auto;
@@ -411,14 +421,28 @@ body.warm{
   color:#2B2118;
 }
 
-body.warm .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
-body.warm .bar a:hover,body.warm .bar a:focus-visible{color:#1F7A70;border-bottom-color:rgba(14,76,73,.7)}
-body.warm .list-head{color:#2A9D8F}
-body.warm .foot{color:#5A4A3A}
-body.warm .foot .latin{color:#7c9cc4}
-body.warm .foot a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
-body.warm .leaf{filter:drop-shadow(0 10px 18px rgba(96,76,46,.22))}
-body.warm .cover{filter:drop-shadow(0 14px 22px rgba(96,76,46,.28))}
+html[data-theme="paper"] body .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
+html[data-theme="paper"] body .bar a:hover,html[data-theme="paper"] body .bar a:focus-visible{color:#1F7A70;border-bottom-color:rgba(14,76,73,.7)}
+html[data-theme="paper"] body .list-head{color:#2A9D8F}
+html[data-theme="paper"] body .foot{color:#5A4A3A}
+html[data-theme="paper"] body .foot .latin{color:#7c9cc4}
+html[data-theme="paper"] body .foot a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
+html[data-theme="paper"] body .leaf{filter:drop-shadow(0 10px 18px rgba(96,76,46,.22))}
+html[data-theme="paper"] body .cover{filter:drop-shadow(0 14px 22px rgba(96,76,46,.28))}
+
+html[data-theme="paper"]{
+  --cream:#2B2118;
+  --tear-t:url(../tear-top.png);
+  --tear-b:url(../tear-bottom.png);
+  --tear-l:url(../tear-left.png);
+  --tear-r:url(../tear-right.png);
+}
+
+/* text that sits straight on the brown ground */
+body .foot{color:#c0b19a}
+body .foot .latin{color:#7c9cc4}
+body .foot a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.32)}
+body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
 
 /* ---------- blurb under the title ---------- */
 
@@ -641,12 +665,12 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(96,76,46,.28))}
 }
 
 /* on the dark ground, brighter turquoise */
-body.warm .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.42)}
-body.warm .bar a:hover,body.warm .bar a:focus-visible{color:#1F7A70}
-body.warm .list-head{color:#2A9D8F}
-body.warm .foot a{color:#2A9D8F}
-body.warm .foot .latin{color:#2A9D8F}
-body.warm .foot{border-top:1px solid rgba(20,98,94,.22);padding-top:22px}
+html[data-theme="paper"] body .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.42)}
+html[data-theme="paper"] body .bar a:hover,html[data-theme="paper"] body .bar a:focus-visible{color:#1F7A70}
+html[data-theme="paper"] body .list-head{color:#2A9D8F}
+html[data-theme="paper"] body .foot a{color:#2A9D8F}
+html[data-theme="paper"] body .foot .latin{color:#2A9D8F}
+html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padding-top:22px}
 
 /* =================  the house: hero, sections, editions  ================= */
 
@@ -891,7 +915,7 @@ body[data-lang="en"] .leaf--lang-ar{display:none}
 .tale-sheet{filter:none}
 /* the reading sheet is far taller than any filter layer Safari can hold:
    drop the drop-shadow on it so images are never dropped on a phone */
-body.warm .tale-sheet.leaf{filter:none}
+html[data-theme="paper"] body .tale-sheet.leaf{filter:none}
 
 
 /* ---------- litany of firsts (about) ---------- */
@@ -954,8 +978,8 @@ body.warm .tale-sheet.leaf{filter:none}
     mask-image:none !important;
     filter:none !important;
   }
-  body.warm .leaf--litany, body.warm .leaf--source, body.warm .leaf--papyrus,
-  body.warm .tale-sheet, body.warm .section--tales .leaf, body.warm .section--about .leaf{
+  html[data-theme="paper"] body .leaf--litany, html[data-theme="paper"] body .leaf--source, html[data-theme="paper"] body .leaf--papyrus,
+  html[data-theme="paper"] body .tale-sheet, html[data-theme="paper"] body .section--tales .leaf, html[data-theme="paper"] body .section--about .leaf{
     filter:none !important;
   }
   /* without the mask the corners need a small radius so the sheet still reads as paper */
@@ -994,10 +1018,10 @@ body.warm .tale-sheet.leaf{filter:none}
 /* the torn edge: the ground colour laid back over the sheet's rim, so the
    sheet has her own uneven silhouette and never a white margin around it */
 .sheet .tear{position:absolute;pointer-events:none;background-repeat:no-repeat;display:block}
-.sheet .tear-t{left:0;right:0;top:-1px;height:26px;background-image:url(../tear-top.png);background-size:100% 26px}
-.sheet .tear-b{left:0;right:0;bottom:-1px;height:26px;background-image:url(../tear-bottom.png);background-size:100% 26px}
-.sheet .tear-l{top:0;bottom:0;left:-1px;width:22px;background-image:url(../tear-left.png);background-size:22px 100%}
-.sheet .tear-r{top:0;bottom:0;right:-1px;width:22px;background-image:url(../tear-right.png);background-size:22px 100%}
+.sheet .tear-t{left:0;right:0;top:-1px;height:26px;background-image:var(--tear-t);background-size:100% 26px}
+.sheet .tear-b{left:0;right:0;bottom:-1px;height:26px;background-image:var(--tear-b);background-size:100% 26px}
+.sheet .tear-l{top:0;bottom:0;left:-1px;width:22px;background-image:var(--tear-l);background-size:22px 100%}
+.sheet .tear-r{top:0;bottom:0;right:-1px;width:22px;background-image:var(--tear-r);background-size:22px 100%}
 .sheet p{
   margin:0 0 1.05em;
   font-size:clamp(20px,5.55vw,22px);
@@ -1107,3 +1131,51 @@ body[data-lang="en"] .sheet .tale-sub{font-size:clamp(16px,4.4vw,18px)}
   box-shadow:none;
   filter:none;
 }
+
+
+/* ---------- brown ground: text that sits on the paper ground ---------- */
+
+html:not([data-theme="paper"]) .bar a:hover,
+html:not([data-theme="paper"]) .bar a:focus-visible{color:#78d3cb;border-bottom-color:rgba(120,211,203,.6)}
+html:not([data-theme="paper"]) .hero .site-name{color:#f4ecdc}
+html:not([data-theme="paper"]) .hero-line{color:#efe6d4}
+html:not([data-theme="paper"]) .hero-line--en{color:#bdb098}
+html:not([data-theme="paper"]) .section-note{color:#b6a992}
+html:not([data-theme="paper"]) .tale-card h3{color:#f4ecdc}
+html:not([data-theme="paper"]) .tale-card .tale-sub{color:#c3b6a0}
+html:not([data-theme="paper"]) .tale-card:hover .cta{color:#b6e6e0;border-bottom-color:#b6e6e0}
+html:not([data-theme="paper"]) .edition-blurb{color:#e2d8c5}
+html:not([data-theme="paper"]) .edition-dl-meta{color:#9a8d78}
+html:not([data-theme="paper"]) .edition-dl:hover .edition-dl-label,
+html:not([data-theme="paper"]) .edition-dl:focus-visible .edition-dl-label{color:#b6e6e0}
+html:not([data-theme="paper"]) .lang-switch button.is-on{color:#f4ecd9}
+
+/* ---------- paper colour switch ---------- */
+
+.theme-row{
+  display:flex;
+  justify-content:flex-end;
+  padding:12px 6px 0;
+}
+.theme-switch{
+  display:inline-flex;
+  border:1px solid rgba(42,157,143,.55);
+  border-radius:999px;
+  overflow:hidden;
+  background:rgba(0,0,0,.06);
+}
+.theme-switch button{
+  font:inherit;
+  font-size:13px;
+  line-height:1;
+  padding:7px 12px;
+  margin:0;
+  border:0;
+  background:transparent;
+  color:#2A9D8F;
+  cursor:pointer;
+  -webkit-appearance:none;
+  appearance:none;
+}
+.theme-switch button[aria-pressed="true"]{background:#2A9D8F;color:#12211f}
+.theme-switch button:focus-visible{outline:2px solid #1F7A70;outline-offset:-3px}

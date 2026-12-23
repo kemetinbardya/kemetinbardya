@@ -10,7 +10,7 @@
 <meta name="google-site-verification" content="P0jHH57S64cgmowU4u0wP2FPr7b0w88oAkpFJqj-gDs">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/css/site.css?v=8">
+<link rel="stylesheet" href="assets/css/site.css?v=12">
 
 <link rel="canonical" href="https://kemetinbardya.github.io/kemetinbardya/">
 <meta property="og:site_name" content="KEMET IN BARDYA">
@@ -26,9 +26,12 @@
 <meta name="twitter:description" content="KEMET IN BARDYA: حكايات مصر القديمة تُعاد سردها من نصوصها الأولى. بردية نون، الحكاية الأولى.">
 <meta name="twitter:image" content="https://kemetinbardya.github.io/kemetinbardya/assets/cover.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BookSeries","name":"KEMET IN BARDYA","alternateName":"كيميت إن بردية","url":"https://kemetinbardya.github.io/kemetinbardya/","inLanguage":["ar","en"],"author":{"@type":"Person","name":"Omnia Hassan"},"hasPart":[{"@type":"Book","name":"نون في الماء","alternateName":"Nun in the Water","bookFormat":"https://schema.org/EBook","inLanguage":"ar","url":"https://kemetinbardya.github.io/kemetinbardya/nun.html","image":"https://kemetinbardya.github.io/kemetinbardya/assets/cover.jpg"},{"@type":"Book","name":"Nun in the Water","bookFormat":"https://schema.org/EBook","inLanguage":"en","url":"https://kemetinbardya.github.io/kemetinbardya/nun-en.html","image":"https://kemetinbardya.github.io/kemetinbardya/assets/cover-en.jpg"}]}</script>
+<script>(function(){var t="brown";try{t=localStorage.getItem("kemet-theme")==="paper"?"paper":"brown"}catch(e){}document.documentElement.setAttribute("data-theme",t);})();</script>
 </head>
 <body class="warm" data-lang="ar">
 <div class="wrap">
+<div class="theme-row"><div class="theme-switch" role="group" aria-label="لون الورق"><button type="button" data-set="brown" aria-pressed="true">بني</button><button type="button" data-set="paper" aria-pressed="false">بيج</button></div></div>
+
   <nav class="bar">
     <a href="about.html">عن الموقع</a>
     <a href="firsts.html">The First Time in History</a>
@@ -108,5 +111,6 @@
     <span class="latin">KEMET IN BARDYA</span>
   </footer>
 </div>
+<script>(function(){var s=document.querySelector(".theme-switch");if(!s)return;s.addEventListener("click",function(e){var b=e.target.closest("button[data-set]");if(!b)return;var t=b.getAttribute("data-set");document.documentElement.setAttribute("data-theme",t);try{localStorage.setItem("kemet-theme",t)}catch(err){}var bs=s.querySelectorAll("button");for(var i=0;i<bs.length;i++){bs[i].setAttribute("aria-pressed",bs[i]===b?"true":"false");}});})();</script>
 </body>
 </html>
