@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://kemetinbardya.github.io/kemetinbardya/assets/cover.jpg">
 
 </head>
-<body class="warm">
+<body class="warm" data-lang="ar">
 <div class="wrap">
   <nav class="bar">
     <a href="index.html" class="wordmark">KEMET IN BARDYA</a>
@@ -62,9 +62,7 @@
     window.scrollTo({top:0,behavior:'instant'});
   }
   btns.forEach(function(x){ x.addEventListener('click', function(){ set(x.getAttribute('data-set-lang')); }); });
-  var saved=null; try{ saved=localStorage.getItem('kib-lang'); }catch(e){}
-  var initial = b.getAttribute('data-lang') || (b.classList.contains('en')?'en':'ar');
-  set(saved || initial);
+  set(b.getAttribute('data-lang') || 'ar');
 })();
 </script>
   <footer class="foot">
