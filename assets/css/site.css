@@ -526,3 +526,123 @@ body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
   font-size:clamp(12px,3.4vw,13.5px);
   color:#6b5540;
 }
+
+/* ---------- the wordmark, Latin only ---------- */
+
+.site-name--latin{
+  font-family:'Cinzel',Georgia,serif;
+  font-weight:700;
+  letter-spacing:.02em;
+  font-size:clamp(20px,6.1vw,34px);
+  line-height:1.45;
+  white-space:nowrap;
+}
+
+.leaf .lede{
+  text-align:center;
+  text-wrap:balance;
+  font-size:clamp(18px,4.7vw,20px);
+  line-height:1.95;
+}
+
+.wordmark{
+  font-family:'Cinzel',Georgia,serif;
+  letter-spacing:.06em;
+}
+
+.bar a.wordmark{letter-spacing:.06em}
+
+/* the site name inside running text */
+.wm{font-family:'Cinzel',Georgia,serif;font-size:.86em;letter-spacing:.03em;white-space:nowrap;unicode-bidi:isolate;direction:ltr}
+
+/* ================= the eye, above the name ================= */
+
+.logo{
+  display:block;
+  margin:0 auto clamp(12px,3vw,16px);
+  width:clamp(76px,20vw,96px);
+  height:auto;
+}
+
+.logo--sm{
+  width:clamp(54px,15vw,68px);
+  margin-bottom:clamp(10px,2.6vw,14px);
+}
+
+/* ================= turquoise, pushed further =================
+   Faience, not cyan: one strong turquoise for marks and edges,
+   a deeper one for anything that has to be read on papyrus. */
+
+:root{
+  --faience:#2f9d97;
+  --faience-deep:#12706b;
+  --faience-ink:#0f5c58;
+}
+
+/* the rule under a name: a faience thread with a small bead */
+.rule{
+  width:112px;
+  height:1.6px;
+  background:linear-gradient(90deg,rgba(47,157,151,0),#2f9d97 50%,rgba(47,157,151,0));
+  position:relative;
+}
+.rule::after{
+  content:"";
+  position:absolute;
+  left:50%;top:50%;
+  width:6px;height:6px;
+  margin:-3px 0 0 -3px;
+  background:#2f9d97;
+  transform:rotate(45deg);
+  box-shadow:0 0 0 3.5px rgba(246,239,220,.92);
+}
+
+/* a turquoise edge just inside the torn deckle of every leaf */
+.leaf:not(.leaf--plate)::before{
+  content:"";
+  position:absolute;
+  left:16%;right:16%;top:10px;
+  height:1.5px;
+  background:linear-gradient(90deg,rgba(47,157,151,0),rgba(47,157,151,.8) 16%,rgba(47,157,151,.8) 84%,rgba(47,157,151,0));
+  pointer-events:none;
+}
+
+/* ornaments and section marks */
+.orn{color:#2f9d97;opacity:.95;letter-spacing:.72em}
+.orn::before,.orn::after{color:rgba(47,157,151,.45)}
+
+/* small labels on papyrus */
+.kicker{color:var(--faience-deep)}
+.tale-meta{color:var(--faience-deep)}
+.title-line{color:var(--faience-deep)}
+.pair-note{color:#4a3a28}
+.source-head{color:#1c140d}
+
+/* links on papyrus read turquoise, deep enough to stay legible */
+.cta{color:var(--faience-deep);border-bottom:1.6px solid rgba(47,157,151,.85)}
+.tale-card:hover .cta{color:var(--faience-ink);border-bottom-color:var(--faience-ink)}
+.blurb-dl a{color:var(--faience-deep);border-bottom-color:rgba(47,157,151,.85)}
+.blurb-dl a:hover,.blurb-dl a:focus-visible{color:var(--faience-ink);border-bottom-color:var(--faience-ink)}
+.dl-list a:hover .dl-title,.dl-list a:focus-visible .dl-title{color:var(--faience-ink)}
+.dl-list li+li{border-top:1px solid rgba(47,157,151,.28)}
+.pair a{border:1.5px solid rgba(47,157,151,.7);background:rgba(47,157,151,.045)}
+.pair a:hover,.pair a:focus-visible{border-color:var(--faience);background:rgba(47,157,151,.12)}
+.pair-size{color:#5c4a35}
+
+/* the heading above the list of tales */
+.list-head{color:var(--faience-deep)}
+.list-head::after{
+  content:"";
+  display:block;
+  width:52px;height:1.4px;
+  margin:9px auto 0;
+  background:linear-gradient(90deg,rgba(47,157,151,0),#2f9d97,rgba(47,157,151,0));
+}
+
+/* on the dark ground, brighter turquoise */
+body.warm .bar a{color:#63ccc3;border-bottom-color:rgba(99,204,195,.42)}
+body.warm .bar a:hover,body.warm .bar a:focus-visible{color:#96e0d9}
+body.warm .list-head{color:#84d2cb}
+body.warm .foot a{color:#63ccc3}
+body.warm .foot .latin{color:#7fd3cb}
+body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
