@@ -940,3 +940,35 @@ body.warm .tale-sheet.leaf{filter:none}
   .bar a{letter-spacing:0}
   .bar a.wordmark{letter-spacing:.04em}
 }
+
+/* ---------- tall leaves on a phone: no masked or filtered layer ----------
+   iOS drops or truncates a mask/filter layer that grows past its limit, which
+   is what cut the reading page and the litany on her phone. Anything that can
+   grow tall gives up the torn mask and the shadow at phone width; the turquoise
+   hairline and the papyrus texture keep the edge. */
+@media (max-width:560px){
+  .leaf--litany, .leaf--source, .leaf--papyrus, .tale-sheet, .section--tales .leaf,
+  .section--about .leaf{
+    -webkit-mask-image:none !important;
+    mask-image:none !important;
+    filter:none !important;
+  }
+  body.warm .leaf--litany, body.warm .leaf--source, body.warm .leaf--papyrus,
+  body.warm .tale-sheet, body.warm .section--tales .leaf, body.warm .section--about .leaf{
+    filter:none !important;
+  }
+  /* without the mask the corners need a small radius so the sheet still reads as paper */
+  .leaf--litany, .leaf--source, .leaf--papyrus, .tale-sheet{border-radius:3px}
+}
+
+/* the litany and the sources are the two leaves that grow tall: they take no
+   torn mask at all, and their last line always clears the edge */
+.leaf--litany, .leaf--source{
+  -webkit-mask-image:none !important;
+  mask-image:none !important;
+  filter:none !important;
+  padding-bottom:clamp(40px,9.5vw,56px);
+}
+
+/* the reading sheet's last line clears the edge too */
+.tale-sheet{padding-bottom:clamp(34px,8vw,48px)}
