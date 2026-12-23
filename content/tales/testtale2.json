@@ -1,0 +1,22 @@
+{
+ "slug": "testtale2",
+ "order": 2,
+ "kicker_ar": "حكاية تجربة",
+ "kicker_en": "",
+ "title_ar": "تجربة النشر",
+ "title_en": "",
+ "subtitle_ar": "من صفحة النشر",
+ "subtitle_en": "",
+ "date_ar": "",
+ "date_en": "",
+ "body_ar": [
+  "الفقرة الأولى من التجربة.",
+  "الفقرة الثانية من التجربة.A Publishing TestFirst paragraph of the test.",
+  "Second paragraph of the test."
+ ],
+ "body_en": [],
+ "sources_ar": [],
+ "sources_en": [],
+ "video": "",
+ "plates": []
+}
