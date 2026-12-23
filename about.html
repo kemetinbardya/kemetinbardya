@@ -11,10 +11,19 @@
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/css/site.css">
 
+<link rel="canonical" href="https://kemetinbardya.github.io/kemetinbardya/">
+<meta property="og:site_name" content="KEMET IN BARDYA">
 <meta property="og:title" content="عن الموقع — KEMET IN BARDYA">
 <meta property="og:description" content="عن KEMET IN BARDYA: إعادة سرد الأساطير المصرية القديمة، والكتابة عن الحضارة المصرية، ومصادر كل حكاية.">
 <meta property="og:type" content="book">
-<meta property="og:image" content="assets/cover.jpg">
+<meta property="og:url" content="https://kemetinbardya.github.io/kemetinbardya/">
+<meta property="og:image" content="https://kemetinbardya.github.io/kemetinbardya/assets/cover.jpg">
+<meta property="og:image:alt" content="KEMET IN BARDYA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="عن الموقع — KEMET IN BARDYA">
+<meta name="twitter:description" content="عن KEMET IN BARDYA: إعادة سرد الأساطير المصرية القديمة، والكتابة عن الحضارة المصرية، ومصادر كل حكاية.">
+<meta name="twitter:image" content="https://kemetinbardya.github.io/kemetinbardya/assets/cover.jpg">
+
 </head>
 <body class="warm">
 <div class="wrap">
@@ -23,7 +32,7 @@
     <a class="bar-en" href="about-en.html" lang="en" dir="ltr">English</a>
   </nav>
 
-  <header class="leaf leaf--title">
+  <header class="leaf leaf--title leaf--main-lang">
     <img class="logo" src="assets/logo.svg" width="200" height="200" alt="" aria-hidden="true">
     <h1 class="site-name">عن الموقع</h1>
     <div class="rule"></div>
@@ -41,6 +50,23 @@
     <p><span class="wm">KEMET IN BARDYA</span>. حكايات مصرية، من قبل الذاكرة.</p>
   </section>
 
+<script>
+(function(){
+  var b=document.body, btns=document.querySelectorAll('[data-set-lang]');
+  function set(l){
+    b.setAttribute('data-lang', l);
+    b.setAttribute('dir', l==='ar'?'rtl':'ltr');
+    b.setAttribute('lang', l);
+    btns.forEach(function(x){ x.classList.toggle('is-on', x.getAttribute('data-set-lang')===l); });
+    try{ localStorage.setItem('kib-lang', l); }catch(e){}
+    window.scrollTo({top:0,behavior:'instant'});
+  }
+  btns.forEach(function(x){ x.addEventListener('click', function(){ set(x.getAttribute('data-set-lang')); }); });
+  var saved=null; try{ saved=localStorage.getItem('kib-lang'); }catch(e){}
+  var initial = b.getAttribute('data-lang') || (b.classList.contains('en')?'en':'ar');
+  set(saved || initial);
+})();
+</script>
   <footer class="foot">
     <a href="index.html" class="wordmark">KEMET IN BARDYA</a> · بقلم أمنية
     <span class="latin">KEMET IN BARDYA</span>

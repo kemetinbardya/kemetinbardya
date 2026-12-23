@@ -847,3 +847,24 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   margin:0 0 1.1em;
   text-align:center;
 }
+
+/* ---------- reading sheets: no torn mask on text, plain papyrus ---------- */
+.leaf--papyrus{
+  -webkit-mask-image:none;
+  mask-image:none;
+  border-radius:3px;
+  padding:clamp(26px,7vw,42px);
+}
+.leaf--papyrus p:first-child{margin-top:0}
+
+/* ---------- the language switch ---------- */
+.lang-switch{display:inline-flex;gap:14px;align-items:center}
+.lang-switch button{
+  background:none;border:0;border-bottom:1px solid transparent;
+  font:inherit;font-size:13px;letter-spacing:.05em;
+  color:#7fd6cc;padding:2px 1px 3px;cursor:pointer;
+}
+.lang-switch button.is-on{color:#f4ecd9;border-bottom-color:#4b9c95}
+.lang-switch button:focus-visible{outline:2px solid #4b9c95;outline-offset:3px}
+body[data-lang="ar"] .leaf--alt{display:none}
+body[data-lang="en"] .leaf--main-lang{display:none}
