@@ -928,3 +928,15 @@ body.warm .tale-sheet.leaf{filter:none}
 }
 .source-list li{overflow-wrap:anywhere}
 .source-list a{overflow-wrap:anywhere;word-break:break-word}
+
+/* ---------- nav: the firsts page ---------- */
+.bar{gap:10px;flex-wrap:wrap}
+.bar a{white-space:nowrap}
+.bar .is-here{color:var(--faience-deep);font-weight:700}
+
+/* three items in the bar, on a phone: keep them on one line */
+@media (max-width:480px){
+  .bar{font-size:12.5px;gap:8px;flex-wrap:nowrap;padding:14px 2px 9px}
+  .bar a{letter-spacing:0}
+  .bar a.wordmark{letter-spacing:.04em}
+}
