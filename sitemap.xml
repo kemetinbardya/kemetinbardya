@@ -57,20 +57,4 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en.html"/>
   </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/testtale2.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/testtale2.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/testtale2-en.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/testtale2-en.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/testtale2.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/testtale2-en.html"/>
-  </url>
 </urlset>
