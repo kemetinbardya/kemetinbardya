@@ -408,17 +408,7 @@ async function publish() {
       existing ? existing.sha : null
     );
 
-    setStatus(st, 'جارٍ بناء الصفحتين…');
-    for (const [path, first] of [[`${slug}.html`, 'ar'], [`${slug}-en.html`, 'en']]) {
-      const prev = await getFile(path);
-      await putFile(path, b64(taleHtml(record, first)), `Build ${path}`, prev ? prev.sha : null);
-    }
-
-    setStatus(st, 'جارٍ تحديث خريطة الموقع…');
-    const list = tales.filter(t => t.slug !== slug).concat([record]);
-    const prevMap = await getFile('sitemap.xml');
-    await putFile('sitemap.xml', b64(sitemapXml(list)), 'Update sitemap', prevMap ? prevMap.sha : null);
-    setStatus(st, 'نُشرت. الموقع يتحدّث في خلال دقيقة.');
+    setStatus(st, 'نُشرت. الموقع يبني الصفحة الآن ويحدّث في خلال دقيقة.');
     editing = null; newPlates = []; newAudio = null;
     setTimeout(() => { $('#editor').hidden = true; loadTales(); }, 1600);
   } catch (e) {
