@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#2b1d13">
+<meta name="robots" content="noindex, nofollow">
+<title>النشر — KEMET IN BARDYA</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css?v=6">
+<style>
+  body.admin{background:#241811;min-height:100vh}
+  .adm{max-width:640px;margin:0 auto;padding:18px 14px 60px}
+  .adm-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 2px 16px}
+  .adm-top .wordmark{font-family:'Cinzel',Georgia,serif;letter-spacing:.06em;font-size:14px;color:#f0e6d2;text-decoration:none}
+  .adm-top .who{font-size:12px;color:#8fb9b3}
+  .sheet{background:#f6efdc;color:#241505;border-radius:3px;padding:18px 16px;margin:0 0 16px;
+         box-shadow:0 10px 18px rgba(26,14,6,.42)}
+  .sheet h1,.sheet h2{margin:0 0 10px;font-size:19px;line-height:1.4;color:#1c140d}
+  .sheet p{margin:0 0 12px;font-size:16px;line-height:1.8;color:#33261a}
+  .sheet .hint{font-size:13px;line-height:1.7;color:#5d4a34}
+  label{display:block;margin:12px 0 4px;font-size:13px;color:#4a3a28;font-weight:700}
+  input[type=text],input[type=url],textarea,select{
+    width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid rgba(47,157,151,.45);
+    border-radius:3px;background:#fffaf0;color:#241505;font:inherit;font-size:16px;line-height:1.7}
+  textarea{min-height:180px;resize:vertical}
+  textarea.en,directed.en{font-family:'EB Garamond',Georgia,serif;direction:ltr;text-align:left}
+  .btn{display:inline-block;padding:12px 18px;border-radius:3px;border:1px solid transparent;
+       background:#1e4a80;color:#f6efdc;font:inherit;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none}
+  .btn:active{transform:translateY(1px)}
+  .btn--ghost{background:transparent;color:#1e4a80;border-color:rgba(30,74,128,.45)}
+  .btn--quiet{background:transparent;color:#8a2f22;border-color:rgba(138,47,34,.4)}
+  .btn--wide{display:block;width:100%;text-align:center;box-sizing:border-box}
+  .btn[disabled]{opacity:.5}
+  .code{font-family:'EB Garamond',Georgia,serif;font-size:40px;letter-spacing:.18em;direction:ltr;
+        text-align:center;color:#1e4a80;margin:14px 0;user-select:all}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  .row>*{flex:1 1 140px}
+  .tabs{display:flex;gap:0;margin:14px 0 0;border-bottom:1px solid rgba(47,157,151,.4)}
+  .tabs button{flex:1;padding:10px;background:transparent;border:0;border-bottom:2px solid transparent;
+               font:inherit;font-size:15px;color:#6b5540;cursor:pointer}
+  .tabs button[aria-selected=true]{color:#1c140d;font-weight:700;border-bottom-color:#2f9d97}
+  .pane[hidden]{display:none}
+  .list{list-style:none;margin:0;padding:0}
+  .list li{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid rgba(47,157,151,.28)}
+  .list li:first-child{border-top:0}
+  .list .t{flex:1;min-width:0}
+  .list .t b{display:block;font-size:16px;color:#1c140d}
+  .list .t span{font-size:12.5px;color:#6b5540}
+  .thumbs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+  .thumbs img{width:64px;height:96px;object-fit:cover;border-radius:2px;border:1px solid rgba(47,157,151,.4)}
+  .status{margin:12px 0 0;font-size:14px;line-height:1.7;color:#2f6f6b;min-height:1.4em}
+  .status.err{color:#8a2f22}
+  .signed{display:none}
+  body.is-signed .signed{display:block}
+  body.is-signed .gate{display:none}
+  .foot-adm{margin:26px 0 0;text-align:center;font-size:12px;color:#8a7a63}
+  .foot-adm a{color:#8fb9b3}
+</style>
+</head>
+<body class="admin warm" data-lang="ar">
+
+<div class="adm">
+  <div class="adm-top">
+    <a class="wordmark" href="index.html">KEMET IN BARDYA</a>
+    <span class="who" id="who"></span>
+  </div>
+
+  <!-- sign-in -->
+  <section class="sheet gate" id="gate">
+    <h1>النشر</h1>
+    <p>هذه صفحتك. من هنا تكتبين الحكاية وتنشرينها، وتضيفين الصور والفيديو والأغنية، بلا أوامر ولا حاسوب.</p>
+    <div id="signin-step1">
+      <p>خطوتان، مرة واحدة على هذا الهاتف:</p>
+      <p><a class="btn btn--wide btn--ghost" href="https://github.com/settings/tokens/new?scopes=repo&amp;description=kemet%20admin" target="_blank" rel="noopener">١. افتحي صفحة المفتاح في GitHub</a></p>
+      <p class="hint">في الصفحة التي تُفتح: انزلي إلى آخرها واضغطي «Generate token»، ثم انسخي المفتاح الذي يظهر (يظهر مرة واحدة فقط).</p>
+      <label for="f-token">٢. الصقي المفتاح هنا</label>
+      <input type="text" id="f-token" dir="ltr" inputmode="latin" autocomplete="off" spellcheck="false" placeholder="ghp_…">
+      <p style="margin-top:12px"><button class="btn btn--wide" id="btn-start">دخول</button></p>
+      <p class="status" id="signin-status"></p>
+    </div>
+  </section>
+
+  <!-- signed in -->
+  <section class="signed" id="app">
+    <div class="sheet">
+      <h2>حكاياتك</h2>
+      <ul class="list" id="tale-list"><li><span class="t"><span>جارٍ التحميل…</span></span></li></ul>
+      <p style="margin-top:14px"><button class="btn btn--ghost btn--wide" id="btn-new">حكاية جديدة</button></p>
+    </div>
+
+    <div class="sheet" id="editor" hidden>
+      <h2 id="ed-title">حكاية جديدة</h2>
+
+      <label for="f-slug">المعرّف (حروف لاتينية، بلا مسافات)</label>
+      <input type="text" id="f-slug" inputmode="latin" placeholder="nun" dir="ltr">
+
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-pane="ar">العربية</button>
+        <button role="tab" aria-selected="false" data-pane="en">English</button>
+      </div>
+
+      <div class="pane" data-pane="ar">
+        <label for="f-kicker-ar">السطر الصغير</label>
+        <input type="text" id="f-kicker-ar" placeholder="الحكاية الأولى">
+        <label for="f-title-ar">العنوان</label>
+        <input type="text" id="f-title-ar" placeholder="نون في الماء">
+        <label for="f-sub-ar">العنوان الفرعي</label>
+        <input type="text" id="f-sub-ar" placeholder="المياه الأولى، قبل كل شيء">
+        <label for="f-date-ar">التاريخ</label>
+        <input type="text" id="f-date-ar" placeholder="ديسمبر ٢٠٢٦">
+        <label for="f-body-ar">النص — فقرة في كل سطر</label>
+        <textarea id="f-body-ar" dir="rtl"></textarea>
+        <label for="f-src-ar">المصادر — سطر لكل مصدر</label>
+        <textarea id="f-src-ar" dir="rtl" style="min-height:90px"></textarea>
+      </div>
+
+      <div class="pane" data-pane="en" hidden>
+        <label for="f-kicker-en">Kicker</label>
+        <input type="text" id="f-kicker-en" placeholder="Tale One" dir="ltr">
+        <label for="f-title-en">Title</label>
+        <input type="text" id="f-title-en" placeholder="Nun in the Water" dir="ltr">
+        <label for="f-sub-en">Subtitle</label>
+        <input type="text" id="f-sub-en" placeholder="The First Waters, Before All Things" dir="ltr">
+        <label for="f-date-en">Date</label>
+        <input type="text" id="f-date-en" placeholder="December 2026" dir="ltr">
+        <label for="f-body-en">Text — one paragraph per line</label>
+        <textarea id="f-body-en" class="en" dir="ltr"></textarea>
+        <label for="f-src-en">Sources — one per line</label>
+        <textarea id="f-src-en" class="en" dir="ltr" style="min-height:90px"></textarea>
+      </div>
+
+      <label for="f-plates">اللوحات</label>
+      <input type="file" id="f-plates" accept="image/*" multiple>
+      <div class="thumbs" id="thumbs"></div>
+      <p class="hint">الصور تُصغَّر تلقائياً قبل الرفع. أول صورة هي الغلاف.</p>
+
+      <label for="f-video">فيديو (رابط يوتيوب)</label>
+      <input type="url" id="f-video" placeholder="https://www.youtube.com/watch?v=…" dir="ltr">
+      <label for="f-audio">أغنية (ملف صوتي)</label>
+      <input type="file" id="f-audio" accept="audio/*">
+
+      <p class="status" id="ed-status"></p>
+      <p class="row" style="margin-top:8px">
+        <button class="btn" id="btn-publish">انشر</button>
+        <button class="btn btn--ghost" id="btn-cancel">إلغاء</button>
+      </p>
+      <p style="margin-top:10px"><button class="btn btn--quiet btn--wide" id="btn-delete">احذف هذه الحكاية</button></p>
+    </div>
+  </section>
+
+  <p class="foot-adm"><a href="index.html">الموقع</a> · <a href="#" id="btn-signout">خروج</a></p>
+</div>
+
+<script>
+/* ------------------------------------------------------------------ *
+ *  KEMET IN BARDYA — the publishing page.
+ *  Sign-in: GitHub device flow. Publish: GitHub contents API.
+ *  Nothing here talks to any server of ours; there is no ours.
+ * ------------------------------------------------------------------ */
+
+const OWNER = 'kemetinbardya';
+const REPO  = 'kemetinbardya';
+const BRANCH = 'main';
+const API = 'https://api.github.com';
+const TOKEN_KEY = 'kib-gh-token';
+
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, attrs = {}, text) => {
+  const n = document.createElement(tag);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (text != null) n.textContent = text;
+  return n;
+};
+const setStatus = (node, msg, isErr) => {
+  node.textContent = msg || '';
+  node.classList.toggle('err', !!isErr);
+};
+
+/* ---------------- auth ---------------- */
+
+let token = null;
+
+async function api(path, opts = {}) {
+  const res = await fetch(API + path, {
+    ...opts,
+    headers: {
+      Accept: 'application/vnd.github+json',
+      Authorization: 'Bearer ' + token,
+      'X-GitHub-Api-Version': '2022-11-28',
+      ...(opts.headers || {})
+    }
+  });
+  if (!res.ok) {
+    const body = await res.text();
+    throw new Error(res.status + ' ' + (body || res.statusText));
+  }
+  return res.status === 204 ? null : res.json();
+}
+
+async function whoami() {
+  const me = await api('/user');
+  $('#who').textContent = '@' + me.login;
+  document.body.classList.add('is-signed');
+  loadTales();
+}
+
+function signOut() {
+  token = null;
+  localStorage.removeItem(TOKEN_KEY);
+  document.body.classList.remove('is-signed');
+  $('#who').textContent = '';
+  $('#editor').hidden = true;
+}
+
+async function signInWithToken(raw) {
+  const t = (raw || '').trim();
+  if (!t) return setStatus($('#signin-status'), 'الصقي المفتاح أولاً.', true);
+  token = t;
+  try {
+    const me = await api('/user');
+    if (!me || !me.login) throw new Error('no user');
+    localStorage.setItem(TOKEN_KEY, token);
+    setStatus($('#signin-status'), '');
+    $('#f-token').value = '';
+    await whoami();
+  } catch (e) {
+    token = null;
+    setStatus($('#signin-status'), 'المفتاح غير صالح: ' + e.message, true);
+  }
+}
+
+/* ---------------- content ---------------- */
+
+const TALES_DIR = 'content/tales';
+let tales = [];
+
+async function getFile(path) {
+  try {
+    const d = await api(`/repos/${OWNER}/${REPO}/contents/${encodeURI(path)}?ref=${BRANCH}`);
+    return { sha: d.sha, text: d.content ? atob(d.content.replace(/\n/g, '')) : '' , data: d };
+  } catch (e) {
+    if (String(e.message).startsWith('404')) return null;
+    throw e;
+  }
+}
+
+async function putFile(path, base64, message, sha) {
+  return api(`/repos/${OWNER}/${REPO}/contents/${encodeURI(path)}`, {
+    method: 'PUT',
+    body: JSON.stringify({ message, content: base64, branch: BRANCH, ...(sha ? { sha } : {}) })
+  });
+}
+
+const b64 = (str) => {
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  bytes.forEach(b => bin += String.fromCharCode(b));
+  return btoa(bin);
+};
+
+async function loadTales() {
+  const list = $('#tale-list');
+  list.innerHTML = '';
+  try {
+    const dir = await api(`/repos/${OWNER}/${REPO}/contents/${TALES_DIR}?ref=${BRANCH}`);
+    const files = dir.filter(f => f.name.endsWith('.json'));
+    tales = [];
+    for (const f of files) {
+      const d = await api(`/repos/${OWNER}/${REPO}/contents/${f.path}?ref=${BRANCH}`);
+      const json = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(d.content.replace(/\n/g, '')), c => c.charCodeAt(0))));
+      tales.push({ ...json, _sha: d.sha, _path: f.path });
+    }
+    tales.sort((a, b) => (a.order || 0) - (b.order || 0));
+    if (!tales.length) list.append(el('li', {}, 'لا حكايات بعد.'));
+    for (const t of tales) {
+      const li = el('li');
+      const box = el('div', { class: 't' });
+      box.append(el('b', {}, t.title_ar || t.slug), el('span', {}, t.title_en || ''));
+      const edit = el('button', { class: 'btn btn--ghost' }, 'تحرير');
+      edit.addEventListener('click', () => openEditor(t));
+      li.append(box, edit);
+      list.append(li);
+    }
+  } catch (e) {
+    list.innerHTML = '';
+    list.append(el('li', {}, 'تعذّر التحميل: ' + e.message));
+  }
+}
+
+/* ---------------- editor ---------------- */
+
+let editing = null;   // tale object being edited, or null for a new one
+let newPlates = [];   // {name, blob}
+let newAudio = null;
+
+function openEditor(t) {
+  editing = t || null;
+  $('#editor').hidden = false;
+  $('#ed-title').textContent = t ? (t.title_ar || t.slug) : 'حكاية جديدة';
+  const g = (id) => $('#' + id);
+  g('f-slug').value = t ? t.slug : '';
+  g('f-kicker-ar').value = t ? (t.kicker_ar || '') : '';
+  g('f-title-ar').value = t ? (t.title_ar || '') : '';
+  g('f-sub-ar').value = t ? (t.subtitle_ar || '') : '';
+  g('f-date-ar').value = t ? (t.date_ar || '') : '';
+  g('f-body-ar').value = t && t.body_ar ? t.body_ar.join('\n') : '';
+  g('f-src-ar').value = t && t.sources_ar ? t.sources_ar.join('\n') : '';
+  g('f-kicker-en').value = t ? (t.kicker_en || '') : '';
+  g('f-title-en').value = t ? (t.title_en || '') : '';
+  g('f-sub-en').value = t ? (t.subtitle_en || '') : '';
+  g('f-date-en').value = t ? (t.date_en || '') : '';
+  g('f-body-en').value = t && t.body_en ? t.body_en.join('\n') : '';
+  g('f-src-en').value = t && t.sources_en ? t.sources_en.join('\n') : '';
+  g('f-video').value = t ? (t.video || '') : '';
+  newPlates = []; newAudio = null;
+  renderThumbs(t);
+  setStatus($('#ed-status'), '');
+  $('#editor').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function renderThumbs(t) {
+  const box = $('#thumbs');
+  box.innerHTML = '';
+  (t && t.plates ? t.plates : []).forEach(src => {
+    box.append(el('img', { src: src, alt: '' }));
+  });
+  newPlates.forEach(p => {
+    const img = el('img', { alt: '' });
+    img.src = URL.createObjectURL(p.blob);
+    box.append(img);
+  });
+}
+
+/* shrink a picture on the phone before it ever reaches GitHub */
+async function shrink(file, maxW = 1000, maxH = 1500) {
+  const bitmap = await createImageBitmap(file);
+  const scale = Math.min(1, maxW / bitmap.width, maxH / bitmap.height);
+  const w = Math.round(bitmap.width * scale), h = Math.round(bitmap.height * scale);
+  const canvas = document.createElement('canvas');
+  canvas.width = w; canvas.height = h;
+  canvas.getContext('2d').drawImage(bitmap, 0, 0, w, h);
+  const blob = await new Promise(r => canvas.toBlob(r, 'image/jpeg', 0.86));
+  return blob;
+}
+
+function blobToB64(blob) {
+  return new Promise((resolve, reject) => {
+    const fr = new FileReader();
+    fr.onload = () => resolve(String(fr.result).split(',')[1]);
+    fr.onerror = reject;
+    fr.readAsDataURL(blob);
+  });
+}
+
+async function publish() {
+  const st = $('#ed-status');
+  const slug = ($('#f-slug').value || '').trim().toLowerCase().replace(/[^a-z0-9-]/g, '');
+  if (!slug) return setStatus(st, 'اكتبي المعرّف أولاً (حروف لاتينية).', true);
+  if (!$('#f-title-ar').value.trim() && !$('#f-title-en').value.trim())
+    return setStatus(st, 'الحكاية تحتاج عنواناً.', true);
+
+  const lines = (v) => v.split('\n').map(s => s.trim()).filter(Boolean);
+  const record = {
+    slug,
+    order: editing && editing.order ? editing.order : tales.length + 1,
+    kicker_ar: $('#f-kicker-ar').value.trim(),
+    kicker_en: $('#f-kicker-en').value.trim(),
+    title_ar: $('#f-title-ar').value.trim(),
+    title_en: $('#f-title-en').value.trim(),
+    subtitle_ar: $('#f-sub-ar').value.trim(),
+    subtitle_en: $('#f-sub-en').value.trim(),
+    date_ar: $('#f-date-ar').value.trim(),
+    date_en: $('#f-date-en').value.trim(),
+    body_ar: lines($('#f-body-ar').value),
+    body_en: lines($('#f-body-en').value),
+    sources_ar: lines($('#f-src-ar').value),
+    sources_en: lines($('#f-src-en').value),
+    video: $('#f-video').value.trim(),
+    plates: (editing && editing.plates ? editing.plates.slice() : [])
+  };
+
+  const btn = $('#btn-publish');
+  btn.disabled = true;
+  try {
+    let n = record.plates.length;
+    for (const p of newPlates) {
+      n += 1;
+      const path = `assets/plates/${slug}-${n}.jpg`;
+      setStatus(st, `جارٍ رفع الصورة ${n}…`);
+      await putFile(path, await blobToB64(p.blob), `Add plate ${n} for ${slug}`, null);
+      record.plates.push(path);
+    }
+    if (newAudio) {
+      const path = `assets/audio/${slug}.mp3`;
+      setStatus(st, 'جارٍ رفع الأغنية…');
+      await putFile(path, await blobToB64(newAudio), `Add audio for ${slug}`, null);
+      record.audio = path;
+    }
+    setStatus(st, 'جارٍ حفظ الحكاية…');
+    const existing = editing ? await getFile(`${TALES_DIR}/${slug}.json`) : null;
+    await putFile(
+      `${TALES_DIR}/${slug}.json`,
+      b64(JSON.stringify(record, null, 1)),
+      `${editing ? 'Update' : 'Add'} tale: ${slug}`,
+      existing ? existing.sha : null
+    );
+
+    setStatus(st, 'جارٍ بناء الصفحتين…');
+    for (const [path, first] of [[`${slug}.html`, 'ar'], [`${slug}-en.html`, 'en']]) {
+      const prev = await getFile(path);
+      await putFile(path, b64(taleHtml(record, first)), `Build ${path}`, prev ? prev.sha : null);
+    }
+
+    setStatus(st, 'جارٍ تحديث خريطة الموقع…');
+    const list = tales.filter(t => t.slug !== slug).concat([record]);
+    const prevMap = await getFile('sitemap.xml');
+    await putFile('sitemap.xml', b64(sitemapXml(list)), 'Update sitemap', prevMap ? prevMap.sha : null);
+    setStatus(st, 'نُشرت. الموقع يتحدّث في خلال دقيقة.');
+    editing = null; newPlates = []; newAudio = null;
+    setTimeout(() => { $('#editor').hidden = true; loadTales(); }, 1600);
+  } catch (e) {
+    setStatus(st, 'تعذّر النشر: ' + e.message, true);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+async function removeTale() {
+  if (!editing) return;
+  const st = $('#ed-status');
+  if (!confirm('حذف «' + (editing.title_ar || editing.slug) + '»؟ لا يمكن الرجوع.')) return;
+  try {
+    setStatus(st, 'جارٍ الحذف…');
+    await api(`/repos/${OWNER}/${REPO}/contents/${encodeURI(editing._path)}`, {
+      method: 'DELETE',
+      body: JSON.stringify({ message: `Delete tale: ${editing.slug}`, sha: editing._sha, branch: BRANCH })
+    });
+    setStatus(st, 'حُذفت.');
+    editing = null;
+    setTimeout(() => { $('#editor').hidden = true; loadTales(); }, 1200);
+  } catch (e) {
+    setStatus(st, 'تعذّر الحذف: ' + e.message, true);
+  }
+}
+
+/* ---------------- the page builder ---------------- *
+ *  One record in, two pages out (Arabic-first and English-first), the same
+ *  shape as the tale pages already live: cover, title leaf, blurb, one
+ *  continuous sheet with the plates set inside it, sources, footer.
+ */
+
+const esc = (s) => String(s == null ? '' : s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+const SITE = 'https://kemetinbardya.github.io/kemetinbardya/';
+
+function interleave(paras, plates, orn) {
+  if (!plates.length) return paras.map(p => '      <p>' + esc(p) + '</p>').join('\n');
+  const step = Math.max(1, Math.ceil(paras.length / plates.length));
+  const out = [];
+  let pi = 0;
+  paras.forEach((p, i) => {
+    out.push('      <p>' + esc(p) + '</p>');
+    if ((i + 1) % step === 0 && pi < plates.length) {
+      out.push('    <figure class="plate"><img src="' + plates[pi] + '" width="1000" height="1500" alt="" loading="lazy" decoding="async"></figure>');
+      out.push('    <div class="orn" aria-hidden="true">' + orn + '</div>');
+      pi += 1;
+    }
+  });
+  while (pi < plates.length) {
+    out.push('    <figure class="plate"><img src="' + plates[pi] + '" width="1000" height="1500" alt="" loading="lazy" decoding="async"></figure>');
+    pi += 1;
+  }
+  return out.join('\n');
+}
+
+function taleHtml(r, first) {
+  const arFirst = first === 'ar';
+  const url = SITE + r.slug + (arFirst ? '.html' : '-en.html');
+  const title = arFirst ? (r.title_ar || r.title_en) : (r.title_en || r.title_ar);
+  const sub = arFirst ? (r.subtitle_ar || '') : (r.subtitle_en || '');
+  const kicker = arFirst ? (r.kicker_ar || '') : (r.kicker_en || '');
+  const date = arFirst ? (r.date_ar || '') : (r.date_en || '');
+  const plates = r.plates || [];
+  const cover = plates[0] || 'assets/cover.jpg';
+  const desc = (arFirst ? (r.title_ar + ': ' + (r.subtitle_ar || '')) : (r.title_en + ': ' + (r.subtitle_en || ''))).slice(0, 180);
+
+  const sheet = (lang) => {
+    const body = lang === 'ar' ? (r.body_ar || []) : (r.body_en || []);
+    const langPlates = plates;
+    return '  <section class="tale-sheet leaf leaf--papyrus leaf--lang-' + lang + '">\n'
+      + interleave(body, langPlates, '✦ ✦ ✦')
+      + '\n  </section>';
+  };
+
+  const titleLeaf = (lang) => {
+    const t = lang === 'ar' ? (r.title_ar || '') : (r.title_en || '');
+    const s = lang === 'ar' ? (r.subtitle_ar || '') : (r.subtitle_en || '');
+    const k = lang === 'ar' ? (r.kicker_ar || '') : (r.kicker_en || '');
+    const d = lang === 'ar' ? (r.date_ar || '') : (r.date_en || '');
+    return '  <header class="leaf leaf--title leaf--lang-' + lang + '">\n'
+      + '    <img class="logo logo--sm" src="assets/logo.svg" width="200" height="200" alt="" aria-hidden="true">\n'
+      + '    <p class="title-line">' + (lang === 'ar' ? 'حكايات مصرية' : 'Egyptian tales') + '</p>\n'
+      + '    <h1 class="tale-name">' + esc(t) + '</h1>\n'
+      + '    <div class="rule"></div>\n'
+      + (s ? '    <p class="tale-sub">' + esc(s) + '</p>\n' : '')
+      + '    <p class="tale-meta">' + esc([k, d].filter(Boolean).join(' · ')) + '</p>\n'
+      + '  </header>';
+  };
+
+  const sources = (lang) => {
+    const items = lang === 'ar' ? (r.sources_ar || []) : (r.sources_en || []);
+    if (!items.length) return '';
+    return '  <section class="leaf leaf--source leaf--lang-' + lang + '">\n'
+      + '    <h2 class="source-head">' + (lang === 'ar' ? 'المصادر' : 'Sources') + '</h2>\n'
+      + '    <ul class="source-list">\n'
+      + items.map(x => '      <li>' + esc(x) + '</li>').join('\n')
+      + '\n    </ul>\n  </section>';
+  };
+
+  const video = (lang) => {
+    if (!r.video) return '';
+    const id = (String(r.video).match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{6,})/) || [])[1];
+    if (!id) return '';
+    return '  <section class="leaf leaf--lang-' + lang + '">\n'
+      + '    <div class="video"><iframe src="https://www.youtube.com/embed/' + id + '" title="" loading="lazy" allowfullscreen frameborder="0"></iframe></div>\n  </section>';
+  };
+
+  const audio = (lang) => {
+    if (!r.audio) return '';
+    return '  <section class="leaf leaf--lang-' + lang + '">\n'
+      + '    <p class="tale-meta">' + (lang === 'ar' ? 'أغنية الحكاية' : 'The song of the tale') + '</p>\n'
+      + '    <audio controls preload="none" src="' + r.audio + '"></audio>\n  </section>';
+  };
+
+  return '<!doctype html>\n<html lang="' + first + '" dir="' + (arFirst ? 'rtl' : 'ltr') + '">\n<head>\n'
+    + '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+    + '<meta name="color-scheme" content="dark">\n<meta name="theme-color" content="#2b1d13">\n'
+    + '<title>' + esc(title) + ' — KEMET IN BARDYA</title>\n'
+    + '<meta name="description" content="' + esc(desc) + '">\n'
+    + '<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">\n'
+    + '<link rel="stylesheet" href="assets/fonts.css">\n<link rel="stylesheet" href="assets/css/site.css?v=6">\n'
+    + '<link rel="alternate" hreflang="' + (arFirst ? 'en' : 'ar') + '" href="' + r.slug + (arFirst ? '-en.html' : '.html') + '">\n'
+    + '<link rel="canonical" href="' + url + '">\n'
+    + '<meta property="og:site_name" content="KEMET IN BARDYA">\n'
+    + '<meta property="og:title" content="' + esc(title) + '">\n'
+    + '<meta property="og:description" content="' + esc(desc) + '">\n'
+    + '<meta property="og:type" content="article">\n<meta property="og:url" content="' + url + '">\n'
+    + '<meta property="og:image" content="' + SITE + cover + '">\n'
+    + '<meta name="twitter:card" content="summary_large_image">\n'
+    + '<meta name="twitter:title" content="' + esc(title) + '">\n'
+    + '<meta name="twitter:image" content="' + SITE + cover + '">\n'
+    + '</head>\n<body class="warm" data-lang="' + first + '">\n<div class="wrap">\n'
+    + '  <nav class="bar">\n    <a href="index.html" class="wordmark">KEMET IN BARDYA</a>\n'
+    + '    <span class="lang-switch" role="group" aria-label="اللغة / Language">\n'
+    + '      <button type="button" data-set-lang="ar"' + (arFirst ? ' class="is-on"' : '') + '>العربية</button>\n'
+    + '      <button type="button" data-set-lang="en"' + (arFirst ? '' : ' class="is-on"') + '>English</button>\n'
+    + '    </span>\n  </nav>\n\n'
+    + '  <figure class="cover leaf--lang-' + first + '">\n    <img src="' + cover + '" width="1000" height="1500" alt="' + esc(title) + '">\n  </figure>\n\n'
+    + titleLeaf('ar') + '\n\n' + titleLeaf('en') + '\n\n'
+    + sheet('ar') + '\n\n' + sheet('en') + '\n\n'
+    + sources('ar') + '\n' + sources('en') + '\n'
+    + video('ar') + '\n' + audio('ar') + '\n'
+    + '  <footer class="foot">\n    <a href="index.html" class="wordmark">KEMET IN BARDYA</a> · ' + (arFirst ? 'بقلم أمنية' : 'by Omnia') + '\n'
+    + '    <span class="latin">KEMET IN BARDYA</span>\n  </footer>\n</div>\n'
+    + '<script>(function(){var b=document.body,btns=document.querySelectorAll("[data-set-lang]");'
+    + 'function set(l){b.setAttribute("data-lang",l);b.setAttribute("dir",l==="ar"?"rtl":"ltr");b.setAttribute("lang",l);'
+    + 'btns.forEach(function(x){x.classList.toggle("is-on",x.getAttribute("data-set-lang")===l);});window.scrollTo({top:0,behavior:"instant"});}'
+    + 'btns.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-set-lang"));});});'
+    + 'set(b.getAttribute("data-lang")||"ar");})();<\/script>\n</body>\n</html>\n';
+}
+
+function sitemapXml(list) {
+  const urls = ['', 'about.html', 'about-en.html']
+    .map(p => SITE + p)
+    .concat(list.map(t => SITE + t.slug + '.html'), list.map(t => SITE + t.slug + '-en.html'));
+  const today = new Date().toISOString().slice(0, 10);
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + urls.map(u => '  <url><loc>' + u + '</loc><lastmod>' + today + '</lastmod></url>').join('\n')
+    + '\n</urlset>\n';
+}
+
+/* ---------------- wiring ---------------- */
+
+document.querySelectorAll('.tabs button').forEach(b => {
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-selected', String(x === b)));
+    document.querySelectorAll('.pane').forEach(p => { p.hidden = p.dataset.pane !== b.dataset.pane; });
+  });
+});
+
+$('#btn-start').addEventListener('click', () => signInWithToken($('#f-token').value));
+$('#btn-new').addEventListener('click', () => openEditor(null));
+$('#btn-cancel').addEventListener('click', () => { $('#editor').hidden = true; });
+$('#btn-publish').addEventListener('click', publish);
+$('#btn-delete').addEventListener('click', removeTale);
+$('#btn-signout').addEventListener('click', (e) => { e.preventDefault(); signOut(); });
+$('#f-plates').addEventListener('change', async (e) => {
+  const st = $('#ed-status');
+  for (const f of e.target.files) {
+    setStatus(st, 'جارٍ تجهيز الصورة…');
+    newPlates.push({ name: f.name, blob: await shrink(f) });
+  }
+  setStatus(st, '');
+  renderThumbs(editing);
+});
+$('#f-audio').addEventListener('change', (e) => { newAudio = e.target.files[0] || null; });
+
+(async function boot() {
+  const saved = localStorage.getItem(TOKEN_KEY);
+  if (!saved) return;
+  token = saved;
+  try { await whoami(); } catch (e) { signOut(); }
+})();
+</script>
+</body>
+</html>
