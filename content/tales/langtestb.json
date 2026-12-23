@@ -1,0 +1,24 @@
+{
+ "slug": "langtestb",
+ "order": 2,
+ "kicker_ar": "حكاية عربية",
+ "kicker_en": "English tale",
+ "title_ar": "عنوان عربي فقط",
+ "title_en": "English title only",
+ "subtitle_ar": "",
+ "subtitle_en": "",
+ "date_ar": "",
+ "date_en": "",
+ "body_ar": [
+  "نص عربي أول.",
+  "نص عربي ثان."
+ ],
+ "body_en": [
+  "First English line.",
+  "Second English line."
+ ],
+ "sources_ar": [],
+ "sources_en": [],
+ "video": "",
+ "plates": []
+}
