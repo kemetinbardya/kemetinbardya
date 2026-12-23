@@ -57,7 +57,7 @@ body{
 .bar a:hover,.bar a:focus-visible{color:#78d3cb;border-bottom-color:rgba(120,211,203,.6)}
 .bar a:focus-visible{outline:2px solid var(--turq-dim);outline-offset:4px;border-radius:2px}
 
-.bar .bar-en{font-family:'EB Garamond',Georgia,serif;letter-spacing:.04em}
+.bar .bar-en{font-family:'Playfair Display',Georgia,serif;letter-spacing:.04em}
 
 /* ---------- papyrus leaf ---------- */
 
@@ -352,7 +352,7 @@ body{
 
 .en .leaf p,
 .en .lede{
-  font-family:'EB Garamond',Georgia,serif;
+  font-family:'Playfair Display',Georgia,serif;
   font-size:clamp(18px,4.9vw,20.5px);
   line-height:1.88;
   text-align:left;
@@ -370,7 +370,7 @@ body{
 
 .en .tale-sub,
 .en .title-line{
-  font-family:'EB Garamond',Georgia,serif;
+  font-family:'Playfair Display',Georgia,serif;
   font-style:italic;
   letter-spacing:.02em;
 }
@@ -682,7 +682,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
 .hero-line--en{
   margin-top:clamp(10px,3vw,14px);
   max-width:30ch;
-  font-family:'EB Garamond',Georgia,serif;
+  font-family:'Playfair Display',Georgia,serif;
   font-style:italic;
   font-size:clamp(14.5px,4.1vw,17px);
   line-height:1.7;
@@ -797,7 +797,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
   color:#e2d8c5;
 }
 .edition[lang="en"] .edition-blurb{
-  font-family:'EB Garamond',Georgia,serif;
+  font-family:'Playfair Display',Georgia,serif;
   font-size:clamp(16.5px,4.5vw,18.5px);
   line-height:1.78;
 }
@@ -839,7 +839,7 @@ body.warm .foot{border-top:1px solid rgba(99,204,195,.22);padding-top:22px}
 .leaf--papyrus .mark{color:#4a2f14}
 .leaf--alt{border-top:0}
 .lang-head{
-  font-family:'EB Garamond',Georgia,serif;
+  font-family:'Playfair Display',Georgia,serif;
   font-size:clamp(12px,3.4vw,14px);
   letter-spacing:.16em;
   text-transform:uppercase;
@@ -1066,9 +1066,13 @@ body.warm .tale-sheet.leaf{filter:none}
 .bar .lang-switch-link:hover{border-bottom-color:#4b9c95}
 
 /* English sheets read in the Latin serif */
-body[data-lang="en"] .sheet p{font-family:'EB Garamond',Georgia,serif;font-size:clamp(19px,5vw,21px);line-height:1.95;text-align:left}
-body[data-lang="en"] .chapter-title,body[data-lang="en"] .sheet-head,body[data-lang="en"] .ch-name{font-family:'EB Garamond',Georgia,serif}
-body[data-lang="en"] .ch-first,body[data-lang="en"] .ch-no{font-family:'EB Garamond',Georgia,serif}
+body[data-lang="en"] .sheet p{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(19px,5vw,21px);line-height:2.05;text-align:left;hyphens:none;color:rgba(42,25,8,.93);letter-spacing:.002em;font-feature-settings:"liga" 1,"kern" 1}
+body[data-lang="en"] .chapter-title,body[data-lang="en"] .sheet-head,body[data-lang="en"] .ch-name{font-family:'Playfair Display',Georgia,serif;font-weight:600;letter-spacing:.005em}
+body[data-lang="en"] .ch-first,body[data-lang="en"] .ch-no{font-family:'Playfair Display',Georgia,serif}
+body[data-lang="en"] .tale-name,body[data-lang="en"] .tale-sub,body[data-lang="en"] .tale-meta,body[data-lang="en"] .title-line{font-family:'Playfair Display',Georgia,serif}
+body[data-lang="en"] .tale-name{font-weight:600;font-size:clamp(27px,7.7vw,37px);letter-spacing:0}
+body[data-lang="en"] .tale-sub,body[data-lang="en"] .tale-meta,body[data-lang="en"] .title-line{font-weight:500}
+body[data-lang="en"] .sheet .tale-sub{font-size:clamp(16px,4.4vw,18px)}
 
 /* the tale card now carries its English edition link */
 .tale-card-wrap{display:block}
