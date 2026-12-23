@@ -418,3 +418,111 @@ body.warm .foot .latin{color:#7c9cc4}
 body.warm .foot a{color:#5cc0b7;border-bottom-color:rgba(92,192,183,.32)}
 body.warm .leaf{filter:drop-shadow(0 10px 18px rgba(26,14,6,.42))}
 body.warm .cover{filter:drop-shadow(0 14px 22px rgba(26,14,6,.5))}
+
+/* ---------- blurb under the title ---------- */
+
+.leaf--blurb{padding-top:clamp(24px,6.5vw,36px);padding-bottom:clamp(24px,6.5vw,36px)}
+
+.leaf--blurb .blurb{
+  margin:0 0 18px;
+  font-size:clamp(17px,4.5vw,19px);
+  line-height:1.98;
+  color:#33261a;
+  text-align:start;
+}
+
+.leaf--blurb .blurb-dl{margin:0;text-align:start}
+
+.leaf--blurb .blurb-dl a{
+  font-size:clamp(15px,4vw,17px);
+  color:#1c140d;
+  text-decoration:none;
+  border-bottom:1px solid rgba(47,157,151,.75);
+  padding-bottom:3px;
+}
+
+.leaf--blurb .blurb-dl a:hover,.leaf--blurb .blurb-dl a:focus-visible{
+  color:#1c4f7a;
+  border-bottom-color:#1c4f7a;
+}
+
+/* ---------- downloads ---------- */
+
+.dl-head{
+  margin:0 0 10px;
+  font-size:clamp(19px,5vw,22px);
+  font-weight:700;
+  color:#1c140d;
+}
+
+.dl-note{
+  margin:0 0 18px;
+  font-size:clamp(16px,4.3vw,18px);
+  line-height:1.95;
+  color:#33261a;
+}
+
+.dl-list{list-style:none;margin:0;padding:0}
+
+.dl-list li+li{border-top:1px solid rgba(60,44,26,.16)}
+
+.dl-list a{
+  display:block;
+  padding:12px 0;
+  text-decoration:none;
+  color:#1c140d;
+}
+
+.dl-title{display:block;font-size:clamp(18px,4.7vw,20px);font-weight:700;line-height:1.5}
+
+.dl-size{
+  display:block;
+  margin-top:4px;
+  font-size:clamp(13px,3.7vw,15px);
+  color:#6b5540;
+}
+
+.dl-list a:hover .dl-title,.dl-list a:focus-visible .dl-title{color:#1c4f7a}
+
+/* ---------- the two editions, side by side ---------- */
+
+.pair-note{
+  margin:0 0 12px;
+  font-size:clamp(15px,4vw,17px);
+  line-height:1.9;
+  color:#6b5540;
+  text-align:start;
+}
+
+.pair{
+  display:flex;
+  gap:10px;
+  margin:0;
+  text-align:start;
+}
+
+.pair a{
+  flex:1 1 0;
+  min-width:0;
+  display:block;
+  padding:12px 10px;
+  text-decoration:none;
+  color:#1c140d;
+  border:1px solid rgba(47,157,151,.5);
+  border-radius:2px;
+  transition:border-color .15s ease,background-color .15s ease;
+}
+
+.pair a:hover,.pair a:focus-visible{
+  border-color:#1e4a80;
+  background:rgba(47,157,151,.06);
+}
+
+.pair-label{display:block;font-size:clamp(15px,4vw,17px);font-weight:700;line-height:1.6}
+
+.pair-size{
+  display:block;
+  margin-top:3px;
+  font-size:clamp(12px,3.4vw,13.5px);
+  color:#6b5540;
+}
