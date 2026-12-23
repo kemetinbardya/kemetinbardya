@@ -972,3 +972,113 @@ body.warm .tale-sheet.leaf{filter:none}
 
 /* the reading sheet's last line clears the edge too */
 .tale-sheet{padding-bottom:clamp(34px,8vw,48px)}
+
+/* ============================================================
+   the reading pages: her papyrus sheet, torn silhouette, ink in
+   the weave. One sheet per chapter; nothing white around it.
+   ============================================================ */
+.reading{display:block}
+.sheet{
+  position:relative;
+  margin:24px 0 20px;
+  padding:clamp(38px,9.5vw,62px) clamp(32px,7.2vw,52px) clamp(46px,11vw,70px);
+  background-color:#e6cc9b;
+  background-image:image-set(url(../papyrus-fibre.webp) type("image/webp"),
+                             url(../papyrus-fibre.jpg) type("image/jpeg"));
+  background-size:100% auto;
+  background-position:center top;
+  background-repeat:repeat-y;
+  color:#2b1a0a;
+}
+/* the torn edge: the ground colour laid back over the sheet's rim, so the
+   sheet has her own uneven silhouette and never a white margin around it */
+.sheet .tear{position:absolute;pointer-events:none;background-repeat:no-repeat;display:block}
+.sheet .tear-t{left:0;right:0;top:-1px;height:26px;background-image:url(../tear-top.png);background-size:100% 26px}
+.sheet .tear-b{left:0;right:0;bottom:-1px;height:26px;background-image:url(../tear-bottom.png);background-size:100% 26px}
+.sheet .tear-l{top:0;bottom:0;left:-1px;width:22px;background-image:url(../tear-left.png);background-size:22px 100%}
+.sheet .tear-r{top:0;bottom:0;right:-1px;width:22px;background-image:url(../tear-right.png);background-size:22px 100%}
+.sheet p{
+  margin:0 0 1.05em;
+  font-size:clamp(20px,5.55vw,22px);
+  line-height:2.06;
+  text-align:justify;
+  text-justify:inter-word;
+  color:rgba(42,25,8,.93);
+}
+.sheet p:last-child{margin-bottom:0}
+.sheet a{color:#3a240e}
+.sheet .logo{display:block;margin:0 auto .6em}
+.sheet .title-line,.sheet .tale-name,.sheet .tale-sub,.sheet .tale-meta{text-align:center}
+.sheet .pair-note{color:rgba(58,36,14,.82);text-align:center}
+.sheet .pair a{color:#2b1a0a;border-bottom-color:rgba(74,47,20,.45)}
+.sheet .pair-label{color:#2b1a0a}
+.sheet .pair-size{color:rgba(58,36,14,.72)}
+.sheet .blurb{text-align:center;font-size:clamp(20px,5.4vw,22px);line-height:2}
+
+.chapter-title{
+  font-family:'Amiri',Georgia,serif;
+  font-weight:700;
+  font-size:clamp(20px,5.2vw,23px);
+  line-height:1.6;
+  text-align:center;
+  margin:0 0 1.5em;
+  color:rgba(42,25,8,.92);
+}
+.chapter-count{
+  display:block;
+  font-family:'Amiri',Georgia,serif;
+  font-size:clamp(12px,3.4vw,13px);
+  font-weight:400;
+  letter-spacing:.14em;
+  color:rgba(74,47,20,.72);
+  margin-top:.45em;
+}
+.sheet-head{
+  font-family:'Amiri',Georgia,serif;
+  font-weight:700;
+  font-size:clamp(17px,4.6vw,19px);
+  letter-spacing:.06em;
+  margin:0 0 1.1em;
+  color:rgba(42,25,8,.9);
+}
+
+/* the chapter list on the tale's opening page */
+.chapter-list{list-style:none;margin:0;padding:0}
+.chapter-list li{border-top:1px solid rgba(74,47,20,.22)}
+.chapter-list li:first-child{border-top:0}
+.chapter-list a{display:flex;gap:14px;align-items:baseline;padding:14px 0;text-decoration:none}
+.ch-no{font-family:'Amiri',Georgia,serif;font-size:15px;min-width:1.7em;color:#6b4318}
+.ch-name{display:block;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(17px,4.7vw,19px);color:#2b1a0a;line-height:1.6}
+.ch-first{display:block;font-size:clamp(14px,3.9vw,15.5px);line-height:1.8;color:rgba(58,36,14,.74);margin-top:.3em}
+
+/* the plates, as a small gallery on the opening page */
+.plate-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plate-grid img{display:block;width:100%;height:auto;border-radius:2px}
+
+/* pager, on the dark ground between sheets */
+.pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 2px 30px;font-size:15px}
+.pager a{color:var(--turq);text-decoration:none;padding:12px 2px;letter-spacing:.03em}
+.pager a:hover{color:#7fd6cc}
+.pager a:focus-visible{outline:2px solid var(--turq-dim);outline-offset:3px}
+
+/* the language switch is a link now */
+.bar .lang-switch-link{color:#7fd6cc;text-decoration:none;border-bottom:1px solid transparent}
+.bar .lang-switch-link:hover{border-bottom-color:#4b9c95}
+
+/* English sheets read in the Latin serif */
+body[data-lang="en"] .sheet p{font-family:'EB Garamond',Georgia,serif;font-size:clamp(19px,5vw,21px);line-height:1.95;text-align:left}
+body[data-lang="en"] .chapter-title,body[data-lang="en"] .sheet-head,body[data-lang="en"] .ch-name{font-family:'EB Garamond',Georgia,serif}
+body[data-lang="en"] .ch-first,body[data-lang="en"] .ch-no{font-family:'EB Garamond',Georgia,serif}
+
+/* the tale card now carries its English edition link */
+.tale-card-wrap{display:block}
+.tale-card-wrap .cta--en{
+  display:inline-block;
+  margin-top:10px;
+  font-size:14px;
+  letter-spacing:.04em;
+  color:var(--turq);
+  text-decoration:none;
+  border-bottom:1px solid rgba(47,157,151,.45);
+}
+.tale-card-wrap .cta--en:hover{color:#7fd6cc}

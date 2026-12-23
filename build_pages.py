@@ -177,15 +177,20 @@ set(b.getAttribute("data-lang")||"ar");})();</script>
 
 def card(rec):
     plates = rec.get("plates") or []
-    cover = "assets/cover-thumb.jpg"
-    if plates:
+    cover = rec.get("card_cover") or "assets/cover-thumb.jpg"
+    if plates and not rec.get("card_cover"):
         first = plates[0]
         thumb = first.replace(".jpg", "-thumb.jpg")
         cover = thumb if os.path.exists(os.path.join(HERE, thumb)) else first
     sub = rec.get("card_sub_ar") or rec.get("subtitle_ar") or rec.get("title_en") or ""
     title = rec.get("card_ar") or ("بردية " + (rec.get("title_ar") or rec.get("title_en") or rec["slug"]))
     alt = rec.get("card_alt_ar") or ("غلاف بردية " + (rec.get("title_ar") or ""))  # verbatim when the record sets one
-    return """    <a class="tale-card" href="%s.html">
+    en_link = ""
+    if os.path.exists(os.path.join(HERE, rec["slug"] + "-en.html")):
+        en_link = ('\n        <a class="cta cta--en" href="%s-en.html" hreflang="en" lang="en">English edition</a>'
+                   % rec["slug"])
+    return """    <div class="tale-card-wrap">
+    <a class="tale-card" href="%s.html">
       <img src="%s" width="400" height="600" alt="%s" loading="lazy" decoding="async">
       <div class="tale-body">
         <span class="kicker">%s</span>
@@ -193,8 +198,9 @@ def card(rec):
         <p class="tale-sub">%s</p>
         <span class="cta">اقرأ البردية</span>
       </div>
-    </a>""" % (rec["slug"], cover, esc(alt),
-               esc(rec.get("kicker_ar") or ""), esc(title), esc(sub))
+    </a>%s
+    </div>""" % (rec["slug"], cover, esc(alt),
+               esc(rec.get("kicker_ar") or ""), esc(title), esc(sub), en_link)
 
 def update_index(tales):
     path = os.path.join(HERE, "index.html")
@@ -237,6 +243,16 @@ def update_sitemap(tales):
         pair = (SITE + t["slug"] + ".html", SITE + t["slug"] + "-en.html")
         blocks.append(block(pair[0], "0.9", pair))
         blocks.append(block(pair[1], "0.9", pair))
+        # the papyrus reading pages: one per chapter, both languages
+        slug_dir = os.path.join(HERE, t["slug"])
+        if os.path.isdir(slug_dir):
+            nums = sorted(f[:-5] for f in os.listdir(slug_dir)
+                          if f.endswith(".html") and f[:-5].isdigit())
+            for n in nums:
+                ch = (SITE + t["slug"] + "/" + n + ".html",
+                      SITE + t["slug"] + "-en/" + n + ".html")
+                blocks.append(block(ch[0], "0.6", ch))
+                blocks.append(block(ch[1], "0.6", ch))
 
     new = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'

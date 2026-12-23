@@ -263,6 +263,33 @@
   "closing": "This text is a retelling, not a literal translation. The eight scenes follow the Heliopolitan account, with reference to the rest of the Egyptian tradition in its places."
  },
  "card_ar": "بردية نون",
- "card_sub_ar": "نون في الماء — المياه الأولى، قبل كل شيء",
- "card_alt_ar": "غلاف بردية نون"
+ "card_sub_ar": "نون في الماء — المياه الأولى، قبل كل شيء. تسعة فصول.",
+ "card_alt_ar": "غلاف بردية نون",
+ "cover_en": "assets/cover-en.jpg",
+ "sources_ar": [
+  "الخلق: أتوم الخارج من مياه نون، والبنبن، والتاسوع — نصوص الأهرام ونصوص التوابيت.",
+  "رفع السماء: نوت المرفوعة عن جِب، بدعائم في الأطراف — نصوص الأهرام.",
+  "العين ودموعها: البشر من دموع عين راع — نصوص التوابيت وكتاب الموتى.",
+  "غضب العين وإفناء البشر: كتاب البقرة السماوية."
+ ],
+ "sources_en": [
+  "Creation: Atum coming out of the waters of Nun, and the Benben, and the Ennead — the Pyramid Texts and the Coffin Texts.",
+  "The raising of the sky: Nut lifted above Geb, on supports at the four corners — the Pyramid Texts.",
+  "The eye and its tears: humankind from the tears of the eye of Ra — the Coffin Texts and the Book of the Dead.",
+  "The wrath of the eye and the destruction of humankind: the Book of the Heavenly Cow."
+ ],
+ "source_note_ar": "هذا النص إعادة سرد، لا ترجمة حرفية. المشاهد الثمانية تتبع الرواية الهليوبوليسية، مع الإشارة إلى بقية التقليد المصري في مواضعها.",
+ "source_note_en": "This text is a retelling, not a literal translation. The eight scenes follow the Heliopolitan account, with reference to the rest of the Egyptian tradition in its places.",
+ "plates": [
+  "assets/plates/plate-1.jpg",
+  "assets/plates/plate-2.jpg",
+  "assets/plates/plate-3.jpg",
+  "assets/plates/plate-4.jpg",
+  "assets/plates/plate-5.jpg",
+  "assets/plates/plate-6.jpg",
+  "assets/plates/plate-7.jpg",
+  "assets/plates/plate-8.jpg"
+ ],
+ "card_sub_en": "Nun in the Water — The First Waters, Before All Things. Nine chapters.",
+ "card_cover": "assets/cover-thumb.jpg"
 }
