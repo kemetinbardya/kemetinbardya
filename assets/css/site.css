@@ -356,7 +356,7 @@ body{
   margin-top:6px;
 }
 
-.foot a{color:#3f9f99;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.3)}
+.foot a{color:#2A9D8F;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.3)}
 
 /* ---------- english edition ---------- */
 
@@ -1031,11 +1031,12 @@ html[data-theme="paper"] body .tale-sheet.leaf{filter:none}
   color:rgba(43,33,24,.95);
 }
 .sheet p:last-child{margin-bottom:0}
-.sheet a{color:#3a240e}
+.sheet a{color:#2A9D8F}
+.sheet a:hover,.sheet a:focus-visible{color:#1F7A70}
 .sheet .logo{display:block;margin:0 auto .6em}
 .sheet .title-line,.sheet .tale-name,.sheet .tale-sub,.sheet .tale-meta{text-align:center}
 .sheet .pair-note{color:rgba(43,33,24,.82);text-align:center}
-.sheet .pair a{color:#2B2118;border-bottom-color:rgba(43,33,24,.45)}
+.sheet .pair a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.45)}
 .sheet .pair-label{color:#2B2118}
 .sheet .pair-size{color:rgba(43,33,24,.72)}
 .sheet .blurb{text-align:center;font-size:clamp(20px,5.4vw,22px);line-height:2}
