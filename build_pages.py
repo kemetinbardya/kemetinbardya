@@ -189,9 +189,19 @@ def card(rec):
     if os.path.exists(os.path.join(HERE, rec["slug"] + "-en.html")):
         en_link = ('\n        <a class="cta cta--en" href="%s-en.html" hreflang="en" lang="en">English edition</a>'
                    % rec["slug"])
+    # the same cover at phone sizes, so the card does not pull a 400px image for a 117px slot
+    thumb_360 = cover.replace(".jpg", "-360.jpg")
+    thumb_540 = cover.replace(".jpg", "-540.jpg")
+    if os.path.exists(os.path.join(HERE, "assets", "img", os.path.basename(thumb_360))):
+        thumb_360 = "assets/img/" + os.path.basename(thumb_360)
+        thumb_540 = "assets/img/" + os.path.basename(thumb_540)
+        img = ('<img src="%s" srcset="%s 360w, %s 540w" sizes="150px" width="360" height="540" '
+               'alt="%s" loading="lazy" decoding="async">' % (thumb_360, thumb_360, thumb_540, esc(alt)))
+    else:
+        img = '<img src="%s" width="400" height="600" alt="%s" loading="lazy" decoding="async">' % (cover, esc(alt))
     return """    <div class="tale-card-wrap">
     <a class="tale-card" href="%s.html">
-      <img src="%s" width="400" height="600" alt="%s" loading="lazy" decoding="async">
+      %s
       <div class="tale-body">
         <span class="kicker">%s</span>
         <h3>%s</h3>
@@ -199,7 +209,7 @@ def card(rec):
         <span class="cta">اقرأ البردية</span>
       </div>
     </a>%s
-    </div>""" % (rec["slug"], cover, esc(alt),
+    </div>""" % (rec["slug"], img,
                esc(rec.get("kicker_ar") or ""), esc(title), esc(sub), en_link)
 
 def update_index(tales):
