@@ -111,7 +111,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
                                       (label, canon)]),
                 prefetch=(f"{n+1:02d}.html" if n < total else None),
                 xdefault=(canon if lang == "ar" else f"{SITE}{slug}/{n:02d}.html"))]
-    out.append(f'<body class="warm" data-lang="{lang}">')
+    out.append(f'<body class="warm read" data-lang="{lang}">')
     out.append('<div class="wrap">')
     out.append(theme_row(lang))
     out.append(f'''  <nav class="bar">
@@ -183,7 +183,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
                                    rec["title_ar"] if en else rec["title_en"],
                                    canon, SITE + alt, lang, share, chaps,
                                    rec["kicker_en"] if en else rec["kicker_ar"]))]
-    out.append(f'<body class="warm" data-lang="{lang}">')
+    out.append(f'<body class="warm read" data-lang="{lang}">')
     out.append('<div class="wrap">')
     out.append(theme_row(lang))
     out.append(f'''  <nav class="bar">
