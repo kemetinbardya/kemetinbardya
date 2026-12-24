@@ -178,13 +178,15 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     up = ""
     en = lang == "en"
     slugpage = slug + ("-en" if en else "")
-    title = f"{rec['title_en'] if en else rec['title_ar']} — KEMET IN BARDYA"
     if en:
-        desc = (f"{rec['title_en']}, {rec['kicker_en']} of KEMET IN BARDYA: "
-                f"{len(chapters_en)} chapters on papyrus, the plates, and the sources of the tale.")
+        title = f"The Egyptian creation myth of Atum — {rec['title_en']} | KEMET IN BARDYA"
+        desc = (f"The story of Atum as it reached us from the texts of ancient Egypt: the first water, "
+                f"the stone, and the first standing in the world. {len(chapters_en)} short chapters on "
+                f"papyrus, with the plates and the sources of the tale.")
     else:
-        desc = (f"{rec['title_ar']}، {rec['kicker_ar']} من حكايات مصرية: "
-                f"{arnum(len(chapters_ar))} فصول على ورق بردي، واللوحات، ومصادر الحكاية.")
+        title = f"قصة أتوم وأسطورة الخلق المصرية — {rec['title_ar']} | KEMET IN BARDYA"
+        desc = (f"قصة أتوم كما وصلت من نصوص مصر القديمة: الماء الأول، والحجر، وأول وقفة في العالم. "
+                f"{arnum(len(chapters_ar))} فصول قصيرة على ورق بردي، ومعها اللوحات ومصادر الحكاية.")
     canon = f"{SITE}{slugpage}.html"
     alt = f"{slugpage.replace('-en','')}{'' if en else '-en'}.html"
     n = len(chapters_ar)
