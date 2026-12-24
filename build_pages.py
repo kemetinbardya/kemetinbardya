@@ -218,46 +218,61 @@ def update_index(tales):
         return True
     return False
 
+def _lastmod(path):
+    try:
+        return __import__("datetime").date.fromtimestamp(os.path.getmtime(path)).isoformat()
+    except OSError:
+        return TODAY
+
+
 def update_sitemap(tales):
+    """Every real page, with its true language pair, and a lastmod that means something."""
     path = os.path.join(HERE, "sitemap.xml")
-    with open(path, encoding="utf-8") as fh:
-        s = fh.read()
 
     def block(loc, prio, pair=None):
+        rel = loc[len(SITE):] or "index.html"
+        lm = _lastmod(os.path.join(HERE, rel))
         out = ["  <url>", "    <loc>%s</loc>" % loc,
-               "    <lastmod>%s</lastmod>" % TODAY,
-               "    <changefreq>weekly</changefreq>",
+               "    <lastmod>%s</lastmod>" % lm,
+               "    <changefreq>monthly</changefreq>",
                "    <priority>%s</priority>" % prio]
         if pair:
-            out.append('    <xhtml:link rel="alternate" hreflang="ar" href="%s"/>' % pair[0])
-            out.append('    <xhtml:link rel="alternate" hreflang="en" href="%s"/>' % pair[1])
+            out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % pair[0])
+            out.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % pair[1])
+            out.append('    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % pair[0][1])
         out.append("  </url>")
         return "\n".join(out)
 
-    blocks = [block(SITE, "1.0", (SITE, SITE + "about-en.html"))]
-    blocks.append(block(SITE + "firsts.html", "0.7", (SITE + "firsts.html", SITE + "firsts-en.html")))
-    blocks.append(block(SITE + "firsts-en.html", "0.7", (SITE + "firsts.html", SITE + "firsts-en.html")))
-    blocks.append(block(SITE + "about.html", "0.6", (SITE + "about.html", SITE + "about-en.html")))
-    blocks.append(block(SITE + "about-en.html", "0.6", (SITE + "about.html", SITE + "about-en.html")))
+    blocks = [block(SITE, "1.0")]
+    blocks.append(block(SITE + "firsts.html", "0.7",
+                        (("ar", SITE + "firsts.html"), ("en", SITE + "firsts-en.html"))))
+    blocks.append(block(SITE + "firsts-en.html", "0.7",
+                        (("ar", SITE + "firsts.html"), ("en", SITE + "firsts-en.html"))))
+    blocks.append(block(SITE + "about.html", "0.6",
+                        (("ar", SITE + "about.html"), ("en", SITE + "about-en.html"))))
+    blocks.append(block(SITE + "about-en.html", "0.6",
+                        (("ar", SITE + "about.html"), ("en", SITE + "about-en.html"))))
     for t in tales:
-        pair = (SITE + t["slug"] + ".html", SITE + t["slug"] + "-en.html")
-        blocks.append(block(pair[0], "0.9", pair))
-        blocks.append(block(pair[1], "0.9", pair))
+        pair = (("ar", SITE + t["slug"] + ".html"), ("en", SITE + t["slug"] + "-en.html"))
+        blocks.append(block(pair[0][1], "0.9", pair))
+        blocks.append(block(pair[1][1], "0.9", pair))
         # the papyrus reading pages: one per chapter, both languages
         slug_dir = os.path.join(HERE, t["slug"])
         if os.path.isdir(slug_dir):
             nums = sorted(f[:-5] for f in os.listdir(slug_dir)
                           if f.endswith(".html") and f[:-5].isdigit())
             for n in nums:
-                ch = (SITE + t["slug"] + "/" + n + ".html",
-                      SITE + t["slug"] + "-en/" + n + ".html")
-                blocks.append(block(ch[0], "0.6", ch))
-                blocks.append(block(ch[1], "0.6", ch))
+                ch = (("ar", SITE + t["slug"] + "/" + n + ".html"),
+                      ("en", SITE + t["slug"] + "-en/" + n + ".html"))
+                blocks.append(block(ch[0][1], "0.8", ch))
+                blocks.append(block(ch[1][1], "0.8", ch))
 
     new = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
            '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + "\n".join(blocks) + "\n</urlset>\n")
+    with open(path, encoding="utf-8") as fh:
+        s = fh.read()
     if new != s:
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(new)

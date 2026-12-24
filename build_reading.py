@@ -14,9 +14,10 @@ Run:    python3 build_reading.py [slug ...]     (default: nun)
 """
 import json, os, sys, html
 
+from head_common import (page_head, book_jsonld, chapter_jsonld, breadcrumbs,
+                         THEME_JS, theme_row, SITE, esc as hesc, CSSV)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
-SITE = "https://kemetinbardya.github.io/kemetinbardya/"
-CSSV = "assets/css/site.css?v=9"
 
 ORD_AR = ["الأول", "الثاني", "الثالث", "الرابع", "الخامس", "السادس", "السابع", "الثامن",
           "التاسع", "العاشر", "الحادي عشر", "الثاني عشر", "الثالث عشر", "الرابع عشر",
@@ -55,36 +56,19 @@ def load(slug):
     return rec, [ar[k] for k in akeys], [en[k] for k in ekeys]
 
 
-def head(lang, title, desc, canon, alt_href, og_type="article", up=""):
-    d = "rtl" if lang == "ar" else "ltr"
-    return f"""<!doctype html>
-<html lang="{lang}" dir="{d}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a0a09">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(desc)}">
-<meta name="google-site-verification" content="P0jHH57S64cgmowU4u0wP2FPr7b0w88oAkpFJqj-gDs">
-<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{up}assets/fonts.css">
-<link rel="stylesheet" href="{up}{CSSV}">
-<link rel="alternate" hreflang="{'en' if lang == 'ar' else 'ar'}" href="{alt_href}">
-<link rel="canonical" href="{canon}">
-<meta property="og:site_name" content="KEMET IN BARDYA">
-<meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:type" content="{og_type}">
-<meta property="og:url" content="{canon}">
-<meta property="og:image" content="{SITE}assets/cover.jpg">
-<meta property="og:image:alt" content="KEMET IN BARDYA">
-<meta property="og:locale" content="{'ar_AR' if lang == 'ar' else 'en_US'}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(title)}">
-<meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{SITE}assets/cover.jpg">
-</head>"""
+def head(lang, title, desc, canon, alt_href, og_type="article", up="",
+         share="assets/share/og-site-ar.jpg", jsonld=None, extra_ld=None,
+         prefetch=None, theme="brown", switch=True, xdefault=None):
+    return page_head(lang, title, desc, canon, alt_href=alt_href,
+                     alt_lang=("en" if lang == "ar" else "ar"), og_type=og_type, up=up,
+                     share=share, jsonld=jsonld, extra_ld=extra_ld, prefetch=prefetch,
+                     theme=theme, switch=switch, preload_ar=(lang == "ar"), xdefault=xdefault)
+
+
+def remember_js(slug, lang, n):
+    """Remembers where the reader stopped, so the tale page can offer to resume."""
+    return ('<script>(function(){try{localStorage.setItem("kemet-last-%s-%s",'
+            'JSON.stringify({n:%d}));}catch(e){}})();</script>' % (slug, lang, n))
 
 
 def sheet_open(cls="sheet"):
@@ -116,9 +100,20 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
         count = f"{n} / {total}"
 
     canon = f"{SITE}{slug}{'-en' if lang == 'en' else ''}/{n:02d}.html"
-    out = [head(lang, title, desc, canon, other_href, up=up)]
+    other_abs = f"{SITE}{slug}-en/{n:02d}.html" if lang == "ar" else f"{SITE}{slug}/{n:02d}.html"
+    share = f"assets/share/og-{slug}-{n:02d}-{lang}.jpg"
+    book_name = rec["title_en"] if lang == "en" else rec["title_ar"]
+    book_url = f"{slug}-en.html" if lang == "en" else f"{slug}.html"
+    out = [head(lang, title, desc, canon, other_abs, up=up, share=share,
+                jsonld=chapter_jsonld(label, n, canon, lang, book_name, book_url, share),
+                extra_ld=breadcrumbs([("KEMET IN BARDYA", SITE),
+                                      (book_name, book_url),
+                                      (label, canon)]),
+                prefetch=(f"{n+1:02d}.html" if n < total else None),
+                xdefault=(canon if lang == "ar" else f"{SITE}{slug}/{n:02d}.html"))]
     out.append(f'<body class="warm" data-lang="{lang}">')
     out.append('<div class="wrap">')
+    out.append(theme_row(lang))
     out.append(f'''  <nav class="bar">
     <a class="wordmark" href="{up}index.html">KEMET IN BARDYA</a>
     <a href="{up}{slug}{'-en' if lang == 'en' else ''}.html">{esc(bar_back)}</a>
@@ -131,8 +126,9 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     for i, p in enumerate(paras):
         out.append(f"    <p>{esc(p)}</p>")
         if plate and i == len(paras) - 1:
-            out.append('    <figure class="plate"><img src="../%s" width="1000" height="1500" alt="%s" loading="lazy" decoding="async"></figure>'
-                       % (esc(plate), "لوحة الفصل" if lang == "ar" else "Plate for this chapter"))
+            blended = plate.rsplit(".", 1)[0] + "-sheet.webp"
+            out.append('    <figure class="plate"><img src="../%s" width="900" height="1350" alt="%s" loading="lazy" decoding="async"></figure>'
+                       % (esc(blended), "لوحة الفصل" if lang == "ar" else "Plate for this chapter"))
     out.append("  </div>")
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:
@@ -147,7 +143,10 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append("  </nav>")
     out.append("  </main>")
     out.append(footer(lang, up))
-    out.append("</div>\n</body>\n</html>")
+    out.append("</div>")
+    out.append(THEME_JS)
+    out.append(remember_js(slug, lang, n))
+    out.append("</body>\n</html>")
     return "\n".join(out)
 
 
@@ -173,15 +172,30 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     canon = f"{SITE}{slugpage}.html"
     alt = f"{slugpage.replace('-en','')}{'' if en else '-en'}.html"
     n = len(chapters_ar)
-    out = [head(lang, title, desc, canon, alt, og_type="book")]
+    share = f"assets/share/og-{slug}-{lang}.jpg"
+    chaps = []
+    for i in range(1, n + 1):
+        lab = ("Chapter " + ORD_EN[i - 1]) if en else ("الفصل " + ORD_AR[i - 1])
+        chaps.append((lab, f"{slugpage}/{i:02d}.html"))
+    out = [head(lang, title, desc, canon, SITE + alt, og_type="book", share=share,
+                xdefault=(canon if not en else SITE + slug + ".html"),
+                jsonld=book_jsonld(rec["title_en"] if en else rec["title_ar"],
+                                   rec["title_ar"] if en else rec["title_en"],
+                                   canon, SITE + alt, lang, share, chaps,
+                                   rec["kicker_en"] if en else rec["kicker_ar"]))]
     out.append(f'<body class="warm" data-lang="{lang}">')
     out.append('<div class="wrap">')
+    out.append(theme_row(lang))
     out.append(f'''  <nav class="bar">
     <a class="wordmark" href="index.html">KEMET IN BARDYA</a>
     <a href="{'firsts-en.html' if en else 'firsts.html'}">The First Time in History</a>
     <a class="lang-switch-link" href="{alt}" hreflang="{'en' if not en else 'ar'}">{'English' if not en else 'العربية'}</a>
   </nav>''')
-    out.append(f'  <figure class="cover"><img src="{esc(rec.get("cover_en" if en else "cover") or "assets/cover.jpg")}" width="1000" height="1500" alt="{esc(rec.get("title_en" if en else "title_ar"))}"></figure>')
+    cimg = "cover-en" if en else "cover-ar"
+    out.append(f'''  <figure class="cover"><picture>
+    <source type="image/webp" srcset="assets/img/{cimg}-360.webp 360w, assets/img/{cimg}-540.webp 540w, assets/img/{cimg}-720.webp 720w" sizes="(max-width:760px) 94vw, 660px">
+    <img src="assets/img/{cimg}-720.jpg" srcset="assets/img/{cimg}-360.jpg 360w, assets/img/{cimg}-540.jpg 540w, assets/img/{cimg}-720.jpg 720w" sizes="(max-width:760px) 94vw, 660px" width="720" height="1080" alt="{esc(rec.get("title_en" if en else "title_ar"))}" fetchpriority="high" decoding="async">
+  </picture></figure>''')
     # title leaf
     out.append(sheet_open())
     out.append('    <img class="logo logo--sm" src="assets/logo.svg" width="200" height="200" alt="" aria-hidden="true">')
@@ -203,6 +217,8 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     # chapter list
     out.append(sheet_open())
     out.append(f'    <h2 class="sheet-head">{"Chapters" if en else "الفصول"}</h2>')
+    resume_prefix = "Continue from " if en else "أكمل من "
+    out.append(f'    <p class="resume" hidden><a class="resume-link" href="#"><span class="resume-word">{resume_prefix}</span><span class="resume-ch"></span></a></p>')
     out.append('    <ol class="chapter-list">')
     for i in range(1, n + 1):
         lab = ("Chapter " + ORD_EN[i - 1]) if en else ("الفصل " + ORD_AR[i - 1])
@@ -230,8 +246,23 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
         out.append("  </div>")
     out.append(f'  <p class="mark">{"by Omnia" if en else "بقلم أمنية"}</p>')
     out.append(footer(lang))
-    out.append("</div>\n</body>\n</html>")
+    out.append("</div>")
+    out.append(THEME_JS)
+    out.append(resume_js(slug, lang))
+    out.append("</body>\n</html>")
     return "\n".join(out)
+
+
+def resume_js(slug, lang):
+    """Fills in the 'continue from chapter N' line from what the reader last opened."""
+    return ('<script>(function(){try{var v=JSON.parse(localStorage.getItem("kemet-last-%s-%s")||"null");'
+            'if(!v||!v.n)return;var lis=document.querySelectorAll(".chapter-list li");'
+            'var li=lis[v.n-1];if(!li)return;var a=li.querySelector("a");'
+            'var name=li.querySelector(".ch-name");'
+            'li.classList.add("is-last");var p=document.querySelector(".resume");'
+            'if(!p)return;p.hidden=false;p.querySelector("a").setAttribute("href",a.getAttribute("href"));'
+            'p.querySelector(".resume-ch").textContent=name?name.textContent:"";}catch(e){}})();</script>'
+            % (slug, lang))
 
 
 def main(slugs):
