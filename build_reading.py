@@ -141,6 +141,8 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     else:
         out.append('    <span></span>')
     out.append("  </nav>")
+    if n == total:
+        out.append(share_block(lang, canon))
     out.append("  </main>")
     out.append(footer(lang, up))
     out.append("</div>")
@@ -148,6 +150,20 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append(remember_js(slug, lang, n))
     out.append("</body>\n</html>")
     return "\n".join(out)
+
+
+def share_block(lang, canon):
+    """At the end of the tale: one quiet line that lets a reader pass it on."""
+    label = "ابعتها لحد يحب الحكايات" if lang == "ar" else "Send this to someone who loves a tale"
+    js = ('<script>(function(){var a=document.querySelector(".share a");if(!a)return;'
+          'a.addEventListener("click",function(e){var u="%s";'
+          'if(navigator.share){e.preventDefault();'
+          'navigator.share({title:document.title,url:u}).catch(function(){});return;}'
+          'if(!/Android|iPhone|iPad/i.test(navigator.userAgent))return;'
+          'e.preventDefault();'
+          'window.location.href="https://wa.me/?text="+encodeURIComponent(document.title+" "+u);'
+          '});})();</script>' % canon)
+    return ('  <p class="share"><a href="%s" rel="bookmark">%s</a></p>\n  %s' % (canon, label, js))
 
 
 def footer(lang, up=""):

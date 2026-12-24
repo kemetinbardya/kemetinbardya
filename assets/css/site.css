@@ -1199,3 +1199,8 @@ html:not([data-theme="paper"]) .lang-switch button.is-on{color:#f4ecd9}
 
 /* the paper theme is a light page: let form controls and scrollbars follow */
 html[data-theme="paper"]{color-scheme:light}
+
+/* ---------- the last page of a tale: one quiet way to pass it on ---------- */
+.share{margin:2px 0 6px;text-align:center}
+.share a{display:inline-block;font-size:clamp(14px,3.7vw,15px);color:#2A9D8F;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.4);padding-bottom:3px;transition:color .15s ease,border-bottom-color .15s ease}
+.share a:hover,.share a:focus-visible{color:#1F7A70;border-bottom-color:#1F7A70}
