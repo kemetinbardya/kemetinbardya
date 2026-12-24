@@ -1007,12 +1007,11 @@ html[data-theme="paper"] body .tale-sheet.leaf{filter:none}
   position:relative;
   margin:24px 0 20px;
   padding:clamp(38px,9.5vw,62px) clamp(32px,7.2vw,52px) clamp(46px,11vw,70px);
-  background-color:#EFE7D8;
-  background-image:image-set(url(../papyrus-fibre.webp) type("image/webp"),
-                             url(../papyrus-fibre.jpg) type("image/jpeg"));
-  background-size:100% auto;
+  background-color:#DFA856;
+  background-image:url(../plate-paper.jpg);
+  background-size:560px auto;
   background-position:center top;
-  background-repeat:repeat-y;
+  background-repeat:repeat;
   color:#2B2118;
 }
 /* the torn edge: the ground colour laid back over the sheet's rim, so the
