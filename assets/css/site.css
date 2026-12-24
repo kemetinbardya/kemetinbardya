@@ -1179,3 +1179,14 @@ html:not([data-theme="paper"]) .lang-switch button.is-on{color:#f4ecd9}
 }
 .theme-switch button[aria-pressed="true"]{background:#2A9D8F;color:#12211f}
 .theme-switch button:focus-visible{outline:2px solid #1F7A70;outline-offset:-3px}
+
+/* ---------- coming back to a tale: where you stopped ---------- */
+.resume{margin:0 0 clamp(16px,4vw,20px);text-align:center}
+.resume[hidden]{display:none}
+.resume a{display:inline-block;font-size:clamp(14px,3.7vw,15.5px);color:#2A9D8F;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:3px;transition:color .15s ease,border-color .15s ease}
+.resume a:hover,.resume a:focus-visible{color:#1F7A70;border-bottom-color:#1F7A70}
+.resume-word{opacity:.72}
+.chapter-list li.is-last .ch-name{color:#1F7A70}
+
+/* the paper theme is a light page: let form controls and scrollbars follow */
+html[data-theme="paper"]{color-scheme:light}
