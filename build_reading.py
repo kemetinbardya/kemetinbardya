@@ -169,6 +169,9 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append(f'    <h1 class="chapter-title">{head_inner}<span class="chapter-count">{count}</span></h1>')
     out.append(progress_bar(n, total, lang))
     plate = (rec.get("chapter_plates") or {}).get(str(n))
+    alt = ((rec.get("chapter_plate_alts") or {}).get(str(n)) or {})
+    alt = (alt.get("en") if lang == "en" else alt.get("ar")) or (
+        "Plate for this chapter" if lang == "en" else "لوحة الفصل")
     verse = ch.get("verse")
     pcls = ' class="v"' if verse else ''
     for i, p in enumerate(paras):
@@ -176,7 +179,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
         if plate and i == len(paras) - 1:
             blended = plate.rsplit(".", 1)[0] + "-sheet.webp"
             out.append('    <figure class="plate"><img src="../%s" width="1000" height="1500" alt="%s" loading="lazy" decoding="async"></figure>'
-                       % (esc(blended), "لوحة الفصل" if lang == "ar" else "Plate for this chapter"))
+                       % (esc(blended), esc(alt)))
     out.append("  </div>")
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:

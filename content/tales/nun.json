@@ -1,45 +1,89 @@
 {
- "slug": "nun",
- "order": 1,
- "kicker_ar": "البردية الأولى",
- "kicker_en": "The First Papyrus",
- "title_ar": "نون في الماء",
- "title_en": "Nun in the Water",
- "subtitle_ar": "المياه الأولى، قبل كل شيء",
- "subtitle_en": "The First Waters, Before All Things",
- "date_ar": "ديسمبر ٢٠٢٦",
- "date_en": "December 2026",
- "cover_ar_img": "cover-ar",
- "cover_en_img": "cover-en",
- "cover_w": 720,
- "cover_h": 1080,
- "summary_ar": "نون في الماء: المياه الأولى قبل كل شيء، ستة عشر فصلًا على ورق بردي، بالعربية والإنجليزية.",
- "summary_en": "Nun in the Water: the first waters before all things, sixteen chapters on papyrus, in Arabic and English.",
- "blurb_ar": "كان الماء أولًا، لا فوق له ولا تحت، وظلامه قطعة واحدة لا تفترق. ثم دفع شيء ثقيل، فانفتح الماء، وطلع من قاعه حجر، وكانت أول وقفة في العالم. ثم بكى، فصار من دمعه بشر.",
- "blurb_en": "In the beginning there was water: no above to it, no below, and its dark was one piece that did not part. Then something heavy pressed, and the water opened, and a stone came up out of it, and it was the first standing in the world. Then he wept, and the first people came out of his tears.",
- "pair_note_ar": "كل بردية تُنشر بنسختين: بالعربية والإنجليزية.",
- "pair_note_en": "Every papyrus is published in two editions: Arabic and English.",
- "chapter_word_ar": "الفصل",
- "chapter_word_en": "Chapter",
- "sources_ar": [
-  "الخلق: أتوم الخارج من مياه نون، والبنبن، والتاسوع — نصوص الأهرام ونصوص التوابيت.",
-  "رفع السماء: نوت المرفوعة عن جِب، بدعائم في الأطراف — نصوص الأهرام.",
-  "العين ودموعها: البشر من دموع عين راع — نصوص التوابيت وكتاب الموتى.",
-  "غضب العين وإفناء البشر: كتاب البقرة السماوية."
- ],
- "sources_en": [
-  "Creation: Atum coming out of the waters of Nun, and the Benben, and the Ennead — the Pyramid Texts and the Coffin Texts.",
-  "The raising of the sky: Nut lifted above Geb, on supports at the four corners — the Pyramid Texts.",
-  "The eye and its tears: humankind from the tears of the eye of Ra — the Coffin Texts and the Book of the Dead.",
-  "The wrath of the eye and the destruction of humankind: the Book of the Heavenly Cow."
- ],
- "source_intro_ar": "الأسطورة كما وصلت إلينا من نصوص مصر القديمة، ومنها أُعيد سرد هذه الحكاية:",
- "source_intro_en": "The myth as it reached us in the texts of ancient Egypt, and from them this tale is retold:",
- "source_note_ar": "هذا النص إعادة سرد، لا ترجمة حرفية. المشاهد تتبع الرواية الهليوبوليسية، مع الإشارة إلى بقية التقليد المصري في مواضعها.",
- "source_note_en": "This text is a retelling, not a literal translation. The scenes follow the Heliopolitan account, with reference to the rest of the Egyptian tradition in its places.",
- "card_ar": "نون في الماء",
- "card_sub_ar": "المياه الأولى، قبل كل شيء. ستة عشر فصلًا.",
- "card_sub_en": "The first waters, before all things. Sixteen chapters.",
- "card_alt_ar": "غلاف بردية نون في الماء",
- "card_cover": "assets/cover-thumb.jpg"
+  "slug": "nun",
+  "order": 1,
+  "kicker_ar": "البردية الأولى",
+  "kicker_en": "The First Papyrus",
+  "title_ar": "نون في الماء",
+  "title_en": "Nun in the Water",
+  "subtitle_ar": "المياه الأولى، قبل كل شيء",
+  "subtitle_en": "The First Waters, Before All Things",
+  "date_ar": "ديسمبر ٢٠٢٦",
+  "date_en": "December 2026",
+  "cover_ar_img": "cover-ar",
+  "cover_en_img": "cover-en",
+  "cover_w": 720,
+  "cover_h": 1080,
+  "summary_ar": "نون في الماء: المياه الأولى قبل كل شيء، ستة عشر فصلًا على ورق بردي، بالعربية والإنجليزية.",
+  "summary_en": "Nun in the Water: the first waters before all things, sixteen chapters on papyrus, in Arabic and English.",
+  "blurb_ar": "كان الماء أولًا، لا فوق له ولا تحت، وظلامه قطعة واحدة لا تفترق. ثم دفع شيء ثقيل، فانفتح الماء، وطلع من قاعه حجر، وكانت أول وقفة في العالم. ثم بكى، فصار من دمعه بشر.",
+  "blurb_en": "In the beginning there was water: no above to it, no below, and its dark was one piece that did not part. Then something heavy pressed, and the water opened, and a stone came up out of it, and it was the first standing in the world. Then he wept, and the first people came out of his tears.",
+  "pair_note_ar": "كل بردية تُنشر بنسختين: بالعربية والإنجليزية.",
+  "pair_note_en": "Every papyrus is published in two editions: Arabic and English.",
+  "chapter_word_ar": "الفصل",
+  "chapter_word_en": "Chapter",
+  "sources_ar": [
+    "الخلق: أتوم الخارج من مياه نون، والبنبن، والتاسوع — نصوص الأهرام ونصوص التوابيت.",
+    "رفع السماء: نوت المرفوعة عن جِب، بدعائم في الأطراف — نصوص الأهرام.",
+    "العين ودموعها: البشر من دموع عين راع — نصوص التوابيت وكتاب الموتى.",
+    "غضب العين وإفناء البشر: كتاب البقرة السماوية."
+  ],
+  "sources_en": [
+    "Creation: Atum coming out of the waters of Nun, and the Benben, and the Ennead — the Pyramid Texts and the Coffin Texts.",
+    "The raising of the sky: Nut lifted above Geb, on supports at the four corners — the Pyramid Texts.",
+    "The eye and its tears: humankind from the tears of the eye of Ra — the Coffin Texts and the Book of the Dead.",
+    "The wrath of the eye and the destruction of humankind: the Book of the Heavenly Cow."
+  ],
+  "source_intro_ar": "الأسطورة كما وصلت إلينا من نصوص مصر القديمة، ومنها أُعيد سرد هذه الحكاية:",
+  "source_intro_en": "The myth as it reached us in the texts of ancient Egypt, and from them this tale is retold:",
+  "source_note_ar": "هذا النص إعادة سرد، لا ترجمة حرفية. المشاهد تتبع الرواية الهليوبوليسية، مع الإشارة إلى بقية التقليد المصري في مواضعها.",
+  "source_note_en": "This text is a retelling, not a literal translation. The scenes follow the Heliopolitan account, with reference to the rest of the Egyptian tradition in its places.",
+  "card_ar": "نون في الماء",
+  "card_sub_ar": "المياه الأولى، قبل كل شيء. ستة عشر فصلًا.",
+  "card_sub_en": "The first waters, before all things. Sixteen chapters.",
+  "card_alt_ar": "غلاف بردية نون في الماء",
+  "card_cover": "assets/cover-thumb.jpg",
+  "chapter_plates": {
+    "1": "assets/plates/plate-1.jpg",
+    "3": "assets/plates/plate-2.jpg",
+    "6": "assets/plates/plate-3.jpg",
+    "7": "assets/plates/plate-4.jpg",
+    "8": "assets/plates/plate-5.jpg",
+    "9": "assets/plates/plate-6.jpg",
+    "10": "assets/plates/plate-7.jpg",
+    "11": "assets/plates/plate-8.jpg"
+  },
+  "chapter_plate_alts": {
+    "1": {
+      "ar": "ماء أزرق داكن، لا شيء فيه بعد",
+      "en": "Dark blue water with nothing in it yet"
+    },
+    "3": {
+      "ar": "بيضة مضيئة معلّقة في الماء",
+      "en": "A glowing egg suspended in the water"
+    },
+    "6": {
+      "ar": "بيضة في الماء وخيط من النور ينزل منها",
+      "en": "An egg in the water with a thread of light going down from it"
+    },
+    "7": {
+      "ar": "امرأة تقف وحدها على جزيرة صغيرة في الماء",
+      "en": "A woman standing alone on a small island in the water"
+    },
+    "8": {
+      "ar": "وجه مغمض العينين ينزل منه خيط من النور إلى امرأتين على الحجر",
+      "en": "A face with closed eyes, a thread of light falling from it to two women on the stone"
+    },
+    "9": {
+      "ar": "عمود من النور ينزل على امرأتين على جزيرة صغيرة",
+      "en": "A column of light falling on two women on a small island"
+    },
+    "10": {
+      "ar": "امرأة جسدها نجوم السماء ترفعها صفوف من النساء",
+      "en": "A woman whose body is the starry sky, held up by rows of women"
+    },
+    "11": {
+      "ar": "دمعة ذهبية معلّقة فوق نساء يرفعن أذرعهن",
+      "en": "A golden tear hanging above women raising their arms"
+    }
+  }
 }
