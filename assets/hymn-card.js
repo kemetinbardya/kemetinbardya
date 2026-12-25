@@ -22,7 +22,7 @@
   var CSS = [
     '.hymn-card{margin:1.7em 0;background:#e9dcc2;border-radius:3px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.18)}',
     '.hymn-card-art{margin:0;position:relative;background:#e9dcc2}',
-    '.hymn-card-art img{display:block;width:100%;height:auto}',
+    '.hymn-card-art img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain;margin:0 auto}',
     '.hymn-card-art figcaption{padding:10px 16px 0;font-size:.86rem;line-height:1.6;color:#4a3a28}',
     '.hymn-card-body{padding:14px 16px 18px}',
     '.hymn-card-title{margin:0 0 3px;font-size:1.06rem;line-height:1.4;color:#2b1d13}',
