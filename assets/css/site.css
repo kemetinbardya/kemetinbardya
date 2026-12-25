@@ -1485,3 +1485,14 @@ html body[data-book="atum"]:has(main.reading) .sheet .plate::after{content:none;
 
 /* the signature line now speaks in English */
 .sig-line[lang="en"]{font-family:'Playfair Display',Georgia,serif;direction:ltr;unicode-bidi:isolate}
+
+/* ---------- the hymns page ---------- */
+.hymn-list{list-style:none;margin:1.6em 0 0;padding:0;display:grid;gap:22px}
+.hymn{border-top:1px solid rgba(43,33,24,.18);padding-top:18px}
+.hymn:first-child{border-top:0;padding-top:0}
+.hymn-name{margin:0;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(20px,5.2vw,24px);color:#2B2118}
+.hymn-meta{margin:.35em 0 .8em;font-size:clamp(15px,4vw,16.5px);color:rgba(43,33,24,.72)}
+.hymn-audio{width:100%;max-width:420px;display:block}
+.hymn-dl{margin:.7em 0 0;font-size:clamp(15px,4vw,16.5px)}
+.hymn-dl a{color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:2px}
+.hymn-empty{font-size:clamp(16px,4.2vw,18px);line-height:1.9;color:rgba(43,33,24,.8)}

@@ -1,0 +1,13 @@
+{
+  "hymns": [
+    {
+      "id": "hymn3",
+      "name_ar": "ترنيمة ٣",
+      "name_en": "Hymn 3",
+      "voice": "duet",
+      "duration": "١:٠٠",
+      "src": "assets/audio/hymn3_1min_v1-duet-cc2d6494.mp3",
+      "download": "assets/audio/hymn3_1min_v1-duet-cc2d6494.mp3"
+    }
+  ]
+}
