@@ -1,6 +1,6 @@
 {
  "slug": "nun",
- "order": 1,
+ "order": 2,
  "kicker_ar": "البردية الأولى",
  "kicker_en": "The First Papyrus",
  "title_ar": "نون في الماء",
@@ -66,7 +66,13 @@
    }
   ],
   "7": "assets/plates/plate-4.jpg",
-  "8": "assets/plates/plate-5.jpg",
+  "8": [
+   {
+    "src": "assets/plates/plate-5.jpg",
+    "w": 1024,
+    "h": 1536
+   }
+  ],
   "9": "assets/plates/plate-6.jpg",
   "10": "assets/plates/plate-7.jpg",
   "11": "assets/plates/plate-8.jpg"
