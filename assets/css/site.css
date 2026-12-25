@@ -1308,7 +1308,7 @@ body[data-lang="en"] .sig-line{letter-spacing:.005em}
    the face the book is set in.
    ============================================================ */
 
-html body[data-book="atum"]:has(main.reading){
+html body[data-book]:has(main.reading){
   background-color:#EFE3CB;
   background-image:image-set(url(../book-paper.webp) type("image/webp"),
                              url(../book-paper.jpg) type("image/jpeg"));
@@ -1319,19 +1319,19 @@ html body[data-book="atum"]:has(main.reading){
 }
 
 /* the switch belongs to the site's paper, not to the book's page */
-html body[data-book="atum"]:has(main.reading) .theme-row{display:none}
+html body[data-book]:has(main.reading) .theme-row{display:none}
 
-html body[data-book="atum"]:has(main.reading) .sheet{
+html body[data-book]:has(main.reading) .sheet{
   background:none;
   padding:0;
   margin:clamp(18px,4vw,30px) auto clamp(24px,5vw,40px);
   max-width:26em;
   color:#2B1A0D;
 }
-html body[data-book="atum"]:has(main.reading) .sheet .tear{display:none}
+html body[data-book]:has(main.reading) .sheet .tear{display:none}
 
 /* the chapter number, then the tale's name, then the text */
-html body[data-book="atum"]:has(main.reading) .chapter-title{
+html body[data-book]:has(main.reading) .chapter-title{
   font-family:'Mirza','Amiri',Georgia,serif;
   font-weight:400;
   font-size:clamp(15px,4.1vw,18px);
@@ -1341,7 +1341,7 @@ html body[data-book="atum"]:has(main.reading) .chapter-title{
   color:rgba(43,26,13,.86);
   margin:0 0 .1em;
 }
-html body[data-book="atum"]:has(main.reading) .chapter-title .ch-title{
+html body[data-book]:has(main.reading) .chapter-title .ch-title{
   display:block;
   font-weight:700;
   font-size:clamp(31px,8.6vw,43px);
@@ -1349,10 +1349,10 @@ html body[data-book="atum"]:has(main.reading) .chapter-title .ch-title{
   color:#2B1A0D;
   margin:.1em 0 1.1em;
 }
-html body[data-book="atum"]:has(main.reading) .chapter-count,
-html body[data-book="atum"]:has(main.reading) .progress{display:none}
+html body[data-book]:has(main.reading) .chapter-count,
+html body[data-book]:has(main.reading) .progress{display:none}
 
-html body[data-book="atum"]:has(main.reading) .sheet p{
+html body[data-book]:has(main.reading) .sheet p{
   font-family:'Mirza','Amiri',Georgia,serif;
   font-size:clamp(21px,6vw,25px);
   line-height:2.2;
@@ -1362,19 +1362,19 @@ html body[data-book="atum"]:has(main.reading) .sheet p{
   color:#2B1A0D;
   margin:0 0 1.35em;
 }
-html body[data-book="atum"]:has(main.reading) .sheet p:last-child{margin-bottom:0}
+html body[data-book]:has(main.reading) .sheet p:last-child{margin-bottom:0}
 
 /* a plate is part of the page, so it keeps the page's own width */
-html body[data-book="atum"]:has(main.reading) .sheet .plate{margin:2.2em 0 1.4em}
+html body[data-book]:has(main.reading) .sheet .plate{margin:2.2em 0 1.4em}
 
 /* the English edition reads in the Latin serif, set to the left */
-html body[data-book="atum"]:has(main.reading)[data-lang="en"] .chapter-title,
-html body[data-book="atum"]:has(main.reading)[data-lang="en"] .chapter-title .ch-title{
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title,
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title .ch-title{
   font-family:'Playfair Display',Georgia,serif;
 }
-html body[data-book="atum"]:has(main.reading)[data-lang="en"] .chapter-title{font-weight:500;letter-spacing:.05em}
-html body[data-book="atum"]:has(main.reading)[data-lang="en"] .chapter-title .ch-title{font-weight:600;letter-spacing:0}
-html body[data-book="atum"]:has(main.reading)[data-lang="en"] .sheet p{
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title{font-weight:500;letter-spacing:.05em}
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title .ch-title{font-weight:600;letter-spacing:0}
+html body[data-book]:has(main.reading)[data-lang="en"] .sheet p{
   font-family:'Playfair Display',Georgia,serif;
   font-weight:500;
   font-size:clamp(19px,5vw,21px);
@@ -1386,18 +1386,18 @@ html body[data-book="atum"]:has(main.reading)[data-lang="en"] .sheet p{
 }
 
 /* the way on, and the signature under it, sit on the same paper */
-html body[data-book="atum"]:has(main.reading) .pager{margin:26px auto 34px;max-width:26em}
-html body[data-book="atum"]:has(main.reading) .pager a{color:#17807A}
-html body[data-book="atum"]:has(main.reading) .pager a:hover,
-html body[data-book="atum"]:has(main.reading) .pager a:focus-visible{color:#0F5F5A}
-html body[data-book="atum"]:has(main.reading) .foot{color:#6B5236;border-top:1px solid rgba(107,82,54,.28)}
-html body[data-book="atum"]:has(main.reading) .foot a{color:#17807A}
-html body[data-book="atum"]:has(main.reading) .foot .latin{color:#17807A}
-html body[data-book="atum"]:has(main.reading) .bar a{color:#17807A;border-bottom-color:rgba(23,128,122,.4)}
-html body[data-book="atum"]:has(main.reading) .bar a:hover,
-html body[data-book="atum"]:has(main.reading) .bar a:focus-visible{color:#0F5F5A;border-bottom-color:rgba(15,95,90,.7)}
-html body[data-book="atum"]:has(main.reading) .share a{color:#17807A}
-html body[data-book="atum"]:has(main.reading) .share a:hover{color:#0F5F5A}
+html body[data-book]:has(main.reading) .pager{margin:26px auto 34px;max-width:26em}
+html body[data-book]:has(main.reading) .pager a{color:#17807A}
+html body[data-book]:has(main.reading) .pager a:hover,
+html body[data-book]:has(main.reading) .pager a:focus-visible{color:#0F5F5A}
+html body[data-book]:has(main.reading) .foot{color:#6B5236;border-top:1px solid rgba(107,82,54,.28)}
+html body[data-book]:has(main.reading) .foot a{color:#17807A}
+html body[data-book]:has(main.reading) .foot .latin{color:#17807A}
+html body[data-book]:has(main.reading) .bar a{color:#17807A;border-bottom-color:rgba(23,128,122,.4)}
+html body[data-book]:has(main.reading) .bar a:hover,
+html body[data-book]:has(main.reading) .bar a:focus-visible{color:#0F5F5A;border-bottom-color:rgba(15,95,90,.7)}
+html body[data-book]:has(main.reading) .share a{color:#17807A}
+html body[data-book]:has(main.reading) .share a:hover{color:#0F5F5A}
 
 /* --- library card blurb: the opening line, above the descriptive line --- */
 .lib-blurb{
@@ -1418,11 +1418,11 @@ html[data-theme="paper"] body .lib-blurb{color:#4a3a2a}
 html[data-theme="paper"] body .blurb-open{color:#3a2c1f}
 
 /* thin rule between the chapter number and the tale title, as in the book */
-html body[data-book="atum"]:has(main.reading) .ch-rule{
+html body[data-book]:has(main.reading) .ch-rule{
   display:block;width:min(124px,40%);height:1px;margin:11px auto 13px;
   background:rgba(43,26,13,.34);position:relative;
 }
-html body[data-book="atum"]:has(main.reading) .ch-rule::after{
+html body[data-book]:has(main.reading) .ch-rule::after{
   content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;
   margin:-3px 0 0 -3px;background:rgba(43,26,13,.42);transform:rotate(45deg);
 }
@@ -1445,20 +1445,20 @@ html body[data-book="atum"]:has(main.reading) .ch-rule::after{
 main.reading{--read-fs:clamp(20px,5.1vw,22px);--read-lh:1.95;--read-measure:24em}
 
 main.reading .sheet,
-html body[data-book="atum"]:has(main.reading) .sheet{
+html body[data-book]:has(main.reading) .sheet{
   font-size:var(--read-fs);
   max-width:var(--read-measure);
   margin-left:auto;
   margin-right:auto;
 }
 main.reading .sheet p,
-html body[data-book="atum"]:has(main.reading) .sheet p{
+html body[data-book]:has(main.reading) .sheet p{
   font-size:1em;
   line-height:var(--read-lh);
   margin:0 0 1.05em;
 }
 main.reading .sheet p:last-child,
-html body[data-book="atum"]:has(main.reading) .sheet p:last-child{margin-bottom:0}
+html body[data-book]:has(main.reading) .sheet p:last-child{margin-bottom:0}
 
 /* a plate is as wide as the text, never wider */
 main.reading .sheet .plate{
@@ -1471,7 +1471,7 @@ main.reading .sheet .plate{
   box-shadow:none;
   background:none;
 }
-html body[data-book="atum"]:has(main.reading) .sheet .plate{
+html body[data-book]:has(main.reading) .sheet .plate{
   width:100%;
   margin:1.9em 0 1.7em;
   padding:0;
@@ -1482,7 +1482,7 @@ html body[data-book="atum"]:has(main.reading) .sheet .plate{
   position:static;
 }
 main.reading .sheet .plate img,
-html body[data-book="atum"]:has(main.reading) .sheet .plate img{
+html body[data-book]:has(main.reading) .sheet .plate img{
   display:block;
   width:100%;
   height:auto;
@@ -1491,8 +1491,8 @@ html body[data-book="atum"]:has(main.reading) .sheet .plate img{
   border-radius:0;
   box-shadow:none;
 }
-html body[data-book="atum"]:has(main.reading) .sheet .plate::before,
-html body[data-book="atum"]:has(main.reading) .sheet .plate::after{content:none;display:none}
+html body[data-book]:has(main.reading) .sheet .plate::before,
+html body[data-book]:has(main.reading) .sheet .plate::after{content:none;display:none}
 
 /* the signature line now speaks in English */
 .sig-line[lang="en"]{font-family:'Playfair Display',Georgia,serif;direction:ltr;unicode-bidi:isolate}
