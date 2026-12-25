@@ -1,6 +1,24 @@
 {
   "hymns": [
     {
+      "id": "hymn1",
+      "name_ar": "هي لوحدها على الضفة",
+      "name_en": "She Alone on the Bank",
+      "voice": "duet",
+      "duration": "١:٠٠",
+      "src": "assets/audio/hymn1_1min_v1-duet-37d667a7.mp3",
+      "download": "assets/audio/hymn1_1min_v1-duet-37d667a7.mp3"
+    },
+    {
+      "id": "hymn2",
+      "name_ar": "هو لوحده",
+      "name_en": "He Alone",
+      "voice": "man",
+      "duration": "١:٠٠",
+      "src": "assets/audio/hymn2_1min_v2-male-05000689.mp3",
+      "download": "assets/audio/hymn2_1min_v2-male-05000689.mp3"
+    },
+    {
       "id": "hymn3",
       "name_ar": "ترنيمة ٣",
       "name_en": "Hymn 3",
@@ -8,6 +26,15 @@
       "duration": "١:٠٠",
       "src": "assets/audio/hymn3_1min_v1-duet-cc2d6494.mp3",
       "download": "assets/audio/hymn3_1min_v1-duet-cc2d6494.mp3"
+    },
+    {
+      "id": "hymn4",
+      "name_ar": "هي بعد موته",
+      "name_en": "She After His Death",
+      "voice": "woman",
+      "duration": "١:٠٠",
+      "src": "assets/audio/hymn4_1min_v1-female-af93ee4a.mp3",
+      "download": "assets/audio/hymn4_1min_v1-female-af93ee4a.mp3"
     }
   ]
 }
