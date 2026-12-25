@@ -253,7 +253,7 @@ def signature(lang):
     if lang == "ar":
         name, line = "كتب بواسطة مروت نخت", "Come in. The tales here are older than memory."
     else:
-        name, line = "Written by Merut Nakht", "Come here. Stories before memory."
+        name, line = "Written by Merut Nakht", "Come in. The tales here are older than memory."
     attr = ' lang="en" dir="ltr"' if line.startswith("Come in") else ""
     return (f'    <p class="signature"><span class="sig-name">{esc(name)}</span>'
             f'<span class="sig-line"{attr}>{esc(line)}</span></p>')
