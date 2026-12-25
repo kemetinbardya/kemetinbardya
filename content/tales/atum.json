@@ -27,29 +27,29 @@
    {
     "src": "assets/plates/atum-plate-01.jpg",
     "after": 2,
-    "w": 1000,
-    "h": 1778,
+    "w": 965,
+    "h": 1474,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-02.jpg",
     "after": 5,
-    "w": 1000,
-    "h": 1778,
+    "w": 914,
+    "h": 1444,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-03.jpg",
     "after": 9,
-    "w": 1000,
-    "h": 1778,
+    "w": 984,
+    "h": 1493,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-04.jpg",
     "after": 17,
-    "w": 1000,
-    "h": 1778,
+    "w": 902,
+    "h": 1408,
     "paper": "230,218,196"
    },
    {
@@ -64,36 +64,36 @@
    {
     "src": "assets/plates/atum-plate-06.jpg",
     "after": 3,
-    "w": 1000,
-    "h": 1778,
+    "w": 993,
+    "h": 1501,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-07.jpg",
     "after": 8,
-    "w": 1000,
-    "h": 1778,
+    "w": 975,
+    "h": 1483,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-08.jpg",
     "after": 15,
-    "w": 1000,
-    "h": 1778,
+    "w": 975,
+    "h": 1487,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-09.jpg",
     "after": 30,
-    "w": 1000,
-    "h": 1778,
+    "w": 902,
+    "h": 1409,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-10.jpg",
     "after": 30,
-    "w": 1000,
-    "h": 1778,
+    "w": 988,
+    "h": 1495,
     "paper": "230,218,196"
    }
   ],
@@ -101,8 +101,8 @@
    {
     "src": "assets/plates/atum-plate-11.jpg",
     "after": 2,
-    "w": 1000,
-    "h": 1778,
+    "w": 784,
+    "h": 1297,
     "paper": "230,218,196"
    }
   ],
@@ -110,29 +110,29 @@
    {
     "src": "assets/plates/atum-plate-12.jpg",
     "after": 4,
-    "w": 1000,
-    "h": 1778,
+    "w": 995,
+    "h": 1474,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-13.jpg",
     "after": 10,
     "w": 1000,
-    "h": 1778,
+    "h": 1502,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-14.jpg",
     "after": 10,
-    "w": 1000,
-    "h": 1778,
+    "w": 984,
+    "h": 1485,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-15.jpg",
     "after": 15,
-    "w": 1000,
-    "h": 1778,
+    "w": 987,
+    "h": 1495,
     "paper": "230,218,196"
    }
   ],
@@ -140,15 +140,15 @@
    {
     "src": "assets/plates/atum-plate-16.jpg",
     "after": 3,
-    "w": 1000,
-    "h": 1778,
+    "w": 986,
+    "h": 1475,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-17.jpg",
     "after": 25,
-    "w": 1000,
-    "h": 1778,
+    "w": 989,
+    "h": 1492,
     "paper": "230,218,196"
    }
   ],
@@ -156,8 +156,8 @@
    {
     "src": "assets/plates/atum-plate-18.jpg",
     "after": 5,
-    "w": 1000,
-    "h": 1778,
+    "w": 766,
+    "h": 1165,
     "paper": "230,217,195"
    }
   ],
@@ -165,15 +165,15 @@
    {
     "src": "assets/plates/atum-plate-19.jpg",
     "after": 13,
-    "w": 1000,
-    "h": 1778,
+    "w": 744,
+    "h": 1156,
     "paper": "230,217,195"
    },
    {
     "src": "assets/plates/atum-plate-20.jpg",
     "after": 21,
-    "w": 1000,
-    "h": 1778,
+    "w": 786,
+    "h": 1160,
     "paper": "230,217,195"
    }
   ],
@@ -181,22 +181,22 @@
    {
     "src": "assets/plates/atum-plate-21.jpg",
     "after": 22,
-    "w": 1000,
-    "h": 1778,
+    "w": 787,
+    "h": 1166,
     "paper": "230,217,195"
    },
    {
     "src": "assets/plates/atum-plate-22.jpg",
     "after": 35,
-    "w": 1000,
-    "h": 1778,
+    "w": 762,
+    "h": 1146,
     "paper": "230,217,195"
    },
    {
     "src": "assets/plates/atum-plate-23.jpg",
     "after": 35,
-    "w": 1000,
-    "h": 1778,
+    "w": 754,
+    "h": 1172,
     "paper": "230,217,195"
    }
   ],
@@ -204,8 +204,8 @@
    {
     "src": "assets/plates/atum-plate-24.jpg",
     "after": 3,
-    "w": 1000,
-    "h": 1778,
+    "w": 763,
+    "h": 1177,
     "paper": "230,217,195"
    }
   ],
@@ -213,8 +213,8 @@
    {
     "src": "assets/plates/atum-plate-25.jpg",
     "after": 2,
-    "w": 1000,
-    "h": 1778,
+    "w": 784,
+    "h": 1174,
     "paper": "230,217,195"
    }
   ],
@@ -222,8 +222,8 @@
    {
     "src": "assets/plates/atum-plate-26.jpg",
     "after": 11,
-    "w": 1000,
-    "h": 1778,
+    "w": 756,
+    "h": 1135,
     "paper": "230,217,195"
    }
   ],
@@ -231,15 +231,15 @@
    {
     "src": "assets/plates/atum-plate-27.jpg",
     "after": 3,
-    "w": 1000,
-    "h": 1778,
+    "w": 752,
+    "h": 1175,
     "paper": "230,217,195"
    },
    {
     "src": "assets/plates/atum-plate-28.jpg",
     "after": 8,
-    "w": 1000,
-    "h": 1778,
+    "w": 755,
+    "h": 1147,
     "paper": "230,217,195"
    }
   ],
@@ -247,8 +247,8 @@
    {
     "src": "assets/plates/atum-plate-29.jpg",
     "after": 15,
-    "w": 1000,
-    "h": 1778,
+    "w": 753,
+    "h": 1177,
     "paper": "230,217,195"
    }
   ],
@@ -256,8 +256,8 @@
    {
     "src": "assets/plates/atum-plate-30.jpg",
     "after": 3,
-    "w": 1000,
-    "h": 1778,
+    "w": 756,
+    "h": 1146,
     "paper": "230,217,195"
    }
   ],
@@ -265,15 +265,15 @@
    {
     "src": "assets/plates/atum-plate-31.jpg",
     "after": 1,
-    "w": 1000,
-    "h": 1778,
+    "w": 752,
+    "h": 1148,
     "paper": "230,217,195"
    },
    {
     "src": "assets/plates/atum-plate-32.jpg",
     "after": 15,
-    "w": 1000,
-    "h": 1778,
+    "w": 767,
+    "h": 1144,
     "paper": "230,217,195"
    }
   ],
@@ -281,8 +281,8 @@
    {
     "src": "assets/plates/atum-plate-33.jpg",
     "after": 10,
-    "w": 1000,
-    "h": 1778,
+    "w": 760,
+    "h": 1151,
     "paper": "230,217,195"
    }
   ],
@@ -290,8 +290,8 @@
    {
     "src": "assets/plates/atum-plate-34.jpg",
     "after": 11,
-    "w": 1000,
-    "h": 1778,
+    "w": 784,
+    "h": 1177,
     "paper": "230,217,195"
    }
   ],
@@ -299,8 +299,8 @@
    {
     "src": "assets/plates/atum-plate-35.jpg",
     "after": 22,
-    "w": 1000,
-    "h": 1778,
+    "w": 773,
+    "h": 1144,
     "paper": "230,217,195"
    }
   ]

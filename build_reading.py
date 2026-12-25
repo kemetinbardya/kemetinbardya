@@ -159,6 +159,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append(f'''  <nav class="bar">
     <a class="wordmark" href="{up}index.html">KEMET IN BARDYA</a>
     <a href="{up}{slug}{'-en' if lang == 'en' else ''}.html">{esc(bar_back)}</a>
+    <a href="{up}{'downloads-en.html' if lang == 'en' else 'downloads.html'}">{'Downloads' if lang == 'en' else 'تحميل'}</a>
     <a class="lang-switch-link" href="{other_href}" hreflang="{'en' if lang == 'ar' else 'ar'}">{alt_lbl}</a>
   </nav>''')
     out.append('  <main class="reading">')
@@ -306,6 +307,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     out.append(f'''  <nav class="bar">
     <a class="wordmark" href="index.html">KEMET IN BARDYA</a>
     <a href="{'firsts-en.html' if en else 'firsts.html'}">The First Time in History</a>
+    <a href="{'downloads-en.html' if en else 'downloads.html'}">{'Downloads' if en else 'تحميل'}</a>
     <a class="lang-switch-link" href="{alt}" hreflang="{'en' if not en else 'ar'}">{'English' if not en else 'العربية'}</a>
   </nav>''')
     out.append(cover_figure(rec, lang))
@@ -329,14 +331,6 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     out.append(f'    <p class="blurb">{esc(rec.get("blurb_en" if en else "blurb_ar") or rec.get("summary_en" if en else "summary_ar") or "")}</p>')
     if rec.get("pair_note_en" if en else "pair_note_ar"):
         out.append(f'    <p class="pair-note">{esc(rec["pair_note_en" if en else "pair_note_ar"])}</p>')
-    # the book as a PDF, when the file is in the repo
-    pdf = rec.get("pdf_en" if en else "pdf_ar") or ""
-    if pdf and os.path.exists(os.path.join(HERE, pdf)):
-        kb = os.path.getsize(os.path.join(HERE, pdf)) // 1024
-        size = ("%d MB" % round(kb / 1024)) if kb >= 1024 else ("%d KB" % kb)
-        label = ("Download the book as a PDF" if en else "حمّل الكتاب PDF")
-        out.append('    <p class="dl"><a class="btn-dl" href="%s" download>%s <span class="dl-size">%s</span></a></p>'
-                   % (esc(pdf), esc(label), esc(size)))
     out.append("  </div>")
     # the plate that belongs to the cover
     front = rec.get("front_plate")
