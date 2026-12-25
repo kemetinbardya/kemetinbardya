@@ -1426,20 +1426,51 @@ html body[data-book="atum"]:has(main.reading) .ch-rule::after{
 .btn-dl:hover,.btn-dl:focus-visible{border-color:#17807A;background:rgba(23,128,122,.10)}
 .dl-size{opacity:.62;font-size:12.5px;margin-inline-start:.5em}
 
-/* ---------- Atum: the plate is the page itself, edge to edge ---------- */
-html body[data-book="atum"]:has(main.reading){overflow-x:hidden}
-html body[data-book="atum"]:has(main.reading) .sheet .plate{
-  width:100vw;
-  margin:1.9em 0 1.5em;
-  margin-left:calc(50% - 50vw);
-  margin-right:calc(50% - 50vw);
+/* ---------- reading pages, both books: one readable measure ---------- */
+/* About 20px on a 390px screen with a 1.95 leading, and roughly seventy
+   characters to the line on a desktop. A plate keeps the column's own
+   width: it starts and ends with the first and last letter of a line,
+   is centred, and has no frame, no shadow and no crop. */
+main.reading{--read-fs:clamp(20px,5.1vw,22px);--read-lh:1.95;--read-measure:24em}
+
+main.reading .sheet,
+html body[data-book="atum"]:has(main.reading) .sheet{
+  font-size:var(--read-fs);
+  max-width:var(--read-measure);
+  margin-left:auto;
+  margin-right:auto;
+}
+main.reading .sheet p,
+html body[data-book="atum"]:has(main.reading) .sheet p{
+  font-size:1em;
+  line-height:var(--read-lh);
+  margin:0 0 1.05em;
+}
+main.reading .sheet p:last-child,
+html body[data-book="atum"]:has(main.reading) .sheet p:last-child{margin-bottom:0}
+
+/* a plate is as wide as the text, never wider */
+main.reading .sheet .plate{
+  width:100%;
+  margin-left:0;
+  margin-right:0;
   padding:0;
   border:0;
   border-radius:0;
   box-shadow:none;
   background:none;
-  position:relative;
 }
+html body[data-book="atum"]:has(main.reading) .sheet .plate{
+  width:100%;
+  margin:1.9em 0 1.7em;
+  padding:0;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:none;
+  position:static;
+}
+main.reading .sheet .plate img,
 html body[data-book="atum"]:has(main.reading) .sheet .plate img{
   display:block;
   width:100%;
@@ -1448,22 +1479,6 @@ html body[data-book="atum"]:has(main.reading) .sheet .plate img{
   border:0;
   border-radius:0;
   box-shadow:none;
-  filter:none;
 }
 html body[data-book="atum"]:has(main.reading) .sheet .plate::before,
-html body[data-book="atum"]:has(main.reading) .sheet .plate::after{
-  content:"";
-  position:absolute;
-  left:0;
-  right:0;
-  height:clamp(80px,13vw,180px);
-  pointer-events:none;
-}
-html body[data-book="atum"]:has(main.reading) .sheet .plate::before{
-  bottom:100%;
-  background:linear-gradient(to bottom, rgba(var(--pp,230,218,196),0), rgba(var(--pp,230,218,196),1));
-}
-html body[data-book="atum"]:has(main.reading) .sheet .plate::after{
-  top:100%;
-  background:linear-gradient(to top, rgba(var(--pp,230,218,196),0), rgba(var(--pp,230,218,196),1));
-}
+html body[data-book="atum"]:has(main.reading) .sheet .plate::after{content:none;display:none}
