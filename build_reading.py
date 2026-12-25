@@ -329,7 +329,10 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
         if short_en:
             out.append(f'    <p class="blurb-open">{esc(short_en)}</p>')
     out.append(f'    <p class="blurb">{esc(rec.get("blurb_en" if en else "blurb_ar") or rec.get("summary_en" if en else "summary_ar") or "")}</p>')
-    if rec.get("pair_note_en" if en else "pair_note_ar"):
+    note_html = rec.get("pair_note_html_en" if en else "pair_note_html_ar")
+    if note_html:
+        out.append(f'    <p class="pair-note">{note_html}</p>')
+    elif rec.get("pair_note_en" if en else "pair_note_ar"):
         out.append(f'    <p class="pair-note">{esc(rec["pair_note_en" if en else "pair_note_ar"])}</p>')
     out.append("  </div>")
     # the plate that belongs to the cover
