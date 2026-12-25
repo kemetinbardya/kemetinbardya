@@ -1,0 +1,33 @@
+{
+ "slug": "atum",
+ "order": 2,
+ "kicker_ar": "البردية الثانية",
+ "kicker_en": "The Second Papyrus",
+ "title_ar": "أتوم الذي خلق نفسه",
+ "title_en": "Atum, Who Created Himself",
+ "subtitle_ar": "من الماء إلى الفجر",
+ "subtitle_en": "From the Water to the Dawn",
+ "date_ar": "ديسمبر ٢٠٢٦",
+ "date_en": "December 2026",
+ "cover_ar_img": "atum-cover",
+ "cover_en_img": "atum-cover",
+ "cover_w": 720,
+ "cover_h": 1080,
+ "summary_ar": "أتوم الذي خلق نفسه: خمسة وعشرون بابًا من الماء الأول إلى الفجر، كما وصلت الحكاية من نصوص مصر القديمة، بالعربية والإنجليزية.",
+ "summary_en": "Atum, Who Created Himself: twenty-five chapters from the first water to the dawn, as the story reached us from the texts of ancient Egypt, in Arabic and English.",
+ "blurb_ar": "أتوم وحده في الماء، لا أرض تحته ولا سماء فوقه، ولا أحد يسمع صوته حين يتكلم. خمسة وعشرون بابًا من الماء الأول إلى الفجر: الحجر، والاسم، والعين، والدموع، والملوك الذين جاءوا بعد ذلك.",
+ "blurb_en": "Atum alone in the water, with no earth under him and no sky over him, and nobody to hear his voice when he speaks. Twenty-five chapters from the first water to the dawn: the stone, the name, the eye, the tears, and the kings who came after.",
+ "chapter_word_ar": "الباب",
+ "chapter_word_en": "Chapter",
+ "front_plate": "assets/plates/atum-cover-plate.jpg",
+ "front_plate_alt_ar": "لوحة الغلاف: أتوم واقف على التل، والثمانية في الماء حوله",
+ "front_plate_alt_en": "The cover plate: Atum standing on the mound, the eight in the water around him",
+ "chapter_plates": {
+  "1": "assets/plates/atum-water.jpg"
+ },
+ "card_ar": "أتوم الذي خلق نفسه",
+ "card_sub_ar": "من الماء إلى الفجر. خمسة وعشرون بابًا.",
+ "card_sub_en": "From the water to the dawn. Twenty-five chapters.",
+ "card_alt_ar": "غلاف كتاب أتوم الذي خلق نفسه",
+ "card_cover": "assets/img/atum-cover-720.jpg"
+}

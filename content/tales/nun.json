@@ -1,271 +1,26 @@
 {
  "slug": "nun",
  "order": 1,
- "kicker_ar": "الحكاية الأولى",
- "kicker_en": "Tale One",
+ "kicker_ar": "البردية الأولى",
+ "kicker_en": "The First Papyrus",
  "title_ar": "نون في الماء",
  "title_en": "Nun in the Water",
  "subtitle_ar": "المياه الأولى، قبل كل شيء",
  "subtitle_en": "The First Waters, Before All Things",
  "date_ar": "ديسمبر ٢٠٢٦",
  "date_en": "December 2026",
- "cover": "assets/cover.jpg",
- "summary_ar": "نون في الماء — المياه الأولى، قبل كل شيء",
- "summary_en": "Nun in the Water — The First Waters, Before All Things",
- "scenes_ar": [
-  {
-   "paragraphs": [
-    "كان الماء في البداية. لا فوق له ولا تحت، ولا سطح يفصل ما فوقه عمّا تحته، وكان يمتدّ في الجهات كلها فلا ينتهي في جهة.",
-    "وكان ساكنًا: لا ريح تعبره، ولا موجة ترتفع منه فتسقط على شاطئ، ولا شيء يقطعه. ولم يكن فيه شيء يتحرك ثم يعود ثم يتحرك.",
-    "وكان الظلام فيه قطعة واحدة لا تفترق: لا يدخلها نور من مكان، ولا يخرج منها فجر. ولم تكن هناك أرض، ولا أرض صلبة، ولا حياة في أرض؛ فلا شيء يمشي، ولا شيء يزحف، ولا شيء يقف.",
-    "وفي وسط الماء شيء ثقيل، مغلق على نفسه مثل قبضة لم تُفتح: لا يطفو ولا يغوص، ولا شكل له ولا اسم ولا فم.",
-    "وكان يدفع الماء، فينفتح أمامه وينغلق خلفه، ويبقى في موضع الانغلاق خطّ رقيق أفتح من الماء ثم يزول. فدفع ثانية وثبت عند الخط، فزوال الخط كان أسرع من الأولى. ثم دفع ثالثة، وشدّ نفسه وشدّ الماء معه، فطال الخطّ وبقي، ثم عاد الماء أملس كما كان. وكان مثل بذرة في طين لم يصلها الضوء، ومثل دائرة داخل بيضة مغلقة لا يخرج منها شيء.",
-    "وحين لم يبقَ خطّ، جاءت الأربعة من أربع جهات. لم تمش ولم تزحف، بل انزلقت في الماء كما ينزلق ظلّ على حائط، فوقفت كل واحدة على مسافة، وأمالت نفسها نحوه.",
-    "وكانت الأربعة ماءً بلا جسد، وامتدادًا بلا آخر، وظلامًا لا يُرى فيه شيء، وضياعًا لا يُهتدى فيه إلى مكان. أو كانت شيئًا واحدًا له أربعة أوجه، كل وجه منها مفتوح على الماء من جهة.",
-    "ولم تتقاتل ولم تمسّ إحداها الأخرى، بل تزاحمت: تقدّمت واحدة، فتتقدّم التي أمامها، ومالت الثالثة بجانبها، حتى صارت الأربعة صفًّا، وكل واحدة تتقدّم خطوة كلما تقدّمت التي أمامها.",
-    "ثم بسطت السوداء نفسها عليهنّ، فذهبن في العتمة ولم يبقَ منهنّ إلا مواضعهنّ، ثم دفعنها عن أنفسهنّ فخرجت كل واحدة إلى ضوئها الخفيف. وخلف كل واحدة منهنّ توأمها، فصار ثمانية لا اسم لأحدها ولا فم؛ تقف التوائم في الصفّ الثاني، وتنحني حين تنحني التي أمامها، وتنتظر.",
-    "فاستدار الشيء الثقيل إلى الأولى، فوقفت هي وتوأمها وانتظرا. ثم استدار إلى الثانية، ثم إلى الثالثة، ثم إلى الرابعة، وكان في كل مرة يخرج منه صوت واحد منخفض، ولا يجيب أحد. وحين استدار إلى الرابعة، ضغط الماء عليه من كل جهة، فانضمّ على نفسه أشدّ، وانتظر حتى مرّ.",
-    "ثم خرج منه نفس من ظلام: فقاعة سوداء صعدت في الماء قليلًا، ثم توقّفت في نصفه فلا تصعد ولا تنزل، وثبتت هناك معلّقة. وخرج معها صوت منخفض ذهب في الماء ولم يرتدّ إليه، لأنه ليس في الماء شيء يردّه. والأربعة حول الفقاعة لا تمدّ يدًا ولا تفتح فمًا.",
-    "وكان الماء أملس في كل جهة: لا أثر قدم، ولا حجر ملقى، ولا شيء يدلّ على أن أحدًا مرّ من هنا قبله. فالشيء الثقيل وحده في الماء، والماء ينفتح حيث يذهب وينغلق خلفه، ولا عين تُفتح له ولا يد تمتدّ منه ولا اسم يُنطق به. ثم دفع مرة أخيرة، فانفتح الخطّ وانغلق، وبقي هو في مكانه منضمًّا على نفسه، والفقاعة السوداء معلّقة فوقه في نصف الماء، لا تصعد ولا تنزل."
-   ],
-   "plate": "assets/plates/plate-1.jpg",
-   "plate_alt": "ماء أزرق داكن، لا شيء فيه بعد"
-  },
-  {
-   "paragraphs": [
-    "ثم توقّف الماء عند حافة منه. كان يمرّ من خلاله كما يمرّ في غيره، ثم لم يمرّ بعد ذلك، فصار للشيء الثقيل حدّ: من هنا هو، ومن هنا ليس هو، حافة رقيقة مثل غشاء على وجه ماء ساكن.",
-    "وحين صار له حدّ، انفصل عمّا حوله وصار شيئًا داخل شيء. وصار للماء اسم لم يكن له قبل ذلك: الماء الذي لا يدخل فيه صار هو الماء الذي حوله.",
-    "فدفع الماء من جهة الحدّ فارتدّ، ثم دفعه ثانية فارتدّ أبطأ، ثم وقف الماء على الحدّ ولم يعبر. ووقف الشيء الثقيل في ماء لا آخر له، ليس فيه غيره.",
-    "وقال: «أنا الماء، وحدي، ليس معي ثانٍ». فذهب الصوت في الماء ولم يرجع. ثم قال: «الفيضان نُقص مني، وها أنا الباقي»، وقطع من نفسه قطعة ماء ودفعها بعيدًا، فذهبت في الماء وبقي هو في مكانه.",
-    "وأعاد الكلمة على الماء، وأعاد الثانية، والماء يأخذ ولا يعيد. ولم يكن له لسان ولا فم ولا هواء يخرج من صدر: كان الكلام يخرج من موضع في جنبه، مثل خيط يخرج من نسيج، ويسقط في الماء.",
-    "وقال: «أنا»، ثم سكت، وانتظر أن يعود «أنا» من الماء فلم يعد. وبقي في الماء، عند موضع الكلام، حلقة رقيقة مثل فم مفتوح، لا ينغلق ولا يمتلئ.",
-    "وجاءت الأربعة إلى الحلقة، فوقفت كل واحدة عند حدّها وأمالت نفسها إليها ولم تدخل. وقال الشيء الثقيل عن الماء: «هذا ماء»، وقال عن نفسه: «هذا أنا»، ولم يكن في الماء أحد يقول غيره."
-   ],
-   "plate": "assets/plates/plate-2.jpg",
-   "plate_alt": "بذرة مضيئة معلّقة في الماء"
-  },
-  {
-   "paragraphs": [
-    "ثم دفع الماء إلى أسفل. دفع بكل ما فيه، فانفتح الماء تحته ثم عاد والتحم. ثم دفع إلى جهة واحدة لا إلى كل الجهات، ودفع مرة أخرى وثبت، فانفتح الماء ثم أغلق.",
-    "ولم يكن له عين يبحث بها ولا يد يمدّها، فلم يبقَ أثر: لا حفرة، ولا خطّ، ولا موضع يقول: هنا.",
-    "ودفع مرات كثيرة لا عدد لها، وكان الماء في كل مرة يمرّ من حيث مرّ ولا يبقى شيء. وترك في الماء حفرة على شكل نفسه، ثم عاد الماء فسدّها.",
-    "وحين طال ذلك، ضمّ نفسه على نفسه، فصار في داخله شيء أعمى يشدّ، مثل يد تُغلق على شيء قبل أن تعرف ما هو. ثم تحرّك الشيء الأعمى فتغيّر.",
-    "وخرجت منه صور، صورة بعد صورة: تخرج من جنبه، وتسقط في الماء، وتغرق، وتذوب. وحين تغيّر تغيّر معه كل شيء، فالماء الذي كان ساكنًا صار يتحرك بعده.",
-    "ولم يكن في الماء أحد يقول له إن هذا عظيم؛ كان يفعله ولا يستطيع أن يتركه. وبنى نفسه بقلبه: جمع الماء وضغطه وشكّله وشدّه، حتى صار له جسد يقف في مكان."
-   ],
-   "plate": "assets/plates/plate-3.jpg",
-   "plate_alt": "بيضة مضيئة في الماء، وخيط من النور"
-  },
-  {
-   "paragraphs": [
-    "ثم ارتفع. ارتفع من الماء شيء، ولم يبقَ الماء تحته، وصار تحت رأسه شيء لا يمرّ فيه الماء.",
-    "حجر، أول شيء صلب في العالم. ووقف عليه، وكانت أول وقفة في العالم، ونزل ثقله في الحجر فثبت الحجر تحته ولم يغب فيه.",
-    "وكان للحجر حدّ ينتهي عند مكان ولا يكون بعده، وكان باردًا: أول برد في العالم كان تحت قدميه ولم يزل.",
-    "وارتفع معه وعلا مثل تلّ، ووقف عليه مثل طائر يقف على حجر. ونظر حوله فلم يجد أرضًا تمتدّ ولا جبلًا ولا نهرًا ولا أفقًا: حجر صغير، وماء إلى ما لا نهاية.",
-    "وخطا خطوة ثم ثانية، فانتهى الحجر قبل الثالثة. وضرب الحجر بكفّه فرجع الصوت إليه، أول صوت يرتدّ في العالم.",
-    "ورفع قدمه، فبقي في الحجر موضع بارد على شكل قدمه. وكان الماء حوله أعظم منه بلا قياس، ووقف على الحجر وليس فيه موضع إلا لقدميه."
-   ],
-   "plate": "assets/plates/plate-4.jpg",
-   "plate_alt": "امرأة تقف وحدها على جزيرة صغيرة في الماء"
-  },
-  {
-   "paragraphs": [
-    "ووقف وحده على الحجر، ونادى في الماء: «من يسمع؟» فلم يرجع إليه شيء.",
-    "ثم عطس. لم يقرّر أن يعطس، بل دفعه شيء في صدره فخرج ولم يستأذن، وخرج معه هواء. وتنفّس، فكان أول نفس في العالم نفسه.",
-    "ثم بصق، فخرج مع البصقة ماء، وخرج معه شيء يلين حين يُلمس، لا يشبه الحجر ولا الماء.",
-    "اثنان: واحد جاف وواحد رطب، لم يُبنيا في رحم ولم يُعقدا في بيضة. وقفا على الحجر صغيرين ينظران إليه.",
-    "ونزل من الرطب شيء على الحجر، فبقيت تحته بقعة داكنة لم تجفّ. ورفع ذراعيه ووضعهما حولهما مثل يد توضع على كتف، ولم يقل شيئًا ولم يقولا شيئًا؛ كانت هناك يدان على كتفين.",
-    "ووقفوا ثلاثة على حجر صغير، في وسط ماء لا آخر له."
-   ],
-   "plate": "assets/plates/plate-5.jpg",
-   "plate_alt": "وجه مغمض العينين ينزل منه خيطان من النور إلى شخصين على الحجر"
-  },
-  {
-   "paragraphs": [
-    "ثم فتح عينه. كان الظلام قديمًا، أقدم منه، ثم جاء النور فانكسر الظلام، وآلمه النور.",
-    "فصار لكل شيء حافة، وصار لكل شيء ظلّ، وصار لكل شيء مكان. وصار هو الشمس في أول طلوعها: النور يخرج من وجهه ولا يجد ما يحجبه.",
-    "ورأى الاثنين واقفين على الحجر يحملقان فيه، وكل واحد منهما يرى الآخر لأول مرة: أحدهما جافّ مثل نفس، والآخر رطب مثل نفس آخر.",
-    "ورأى ظلّه على الحجر خلفه، فدار إليه، فدار الظلّ فلم يلحق به.",
-    "وكان كل ما يراه له حدّ، والذي لا حدّ له لا يُرى. وقبل النور لم يكن له حدّ، ولم يرَ نفسه.",
-    "ففرح، ثم ضمّ نفسه وتراجع خطوة، وفتح عينه وأغلقها. وامتلأت عينه ولم تسقط منها قطرة، ووضع كفّه على كتف واحد منهما ثم على الآخر."
-   ],
-   "plate": "assets/plates/plate-6.jpg",
-   "plate_alt": "عمود من النور ينزل على شخصين واقفين على حجر صغير"
-  },
-  {
-   "paragraphs": [
-    "وكانت الأرض قريبة من السماء، لا فاصل بينهما، ولم يستطع أن يعرف أين تنتهي الواحدة وتبدأ الأخرى.",
-    "فرفع الهواء ابنته فوق رأسه، فرأى واحدة تُرفع ثقيلة، وسمع خشخشة جلد أو ورق، ورآها ترتجف وهي تعلو.",
-    "فخلق الذين لا عدد لهم: اثنين عند كل طرف، يحملونها بأذرعهم ولا يتعبون ولا يسألون.",
-    "فصار بين الأرض والسماء فراغ، وصار للفراغ اسم، وعرف الفرق بين فوق وتحت: صار فوق مكانًا يخاف منه، وصار تحت مكانًا يُحمل فيه.",
-    "وصنع للماء دعائم تحمل ما فوقه، حتى لا يغرق الحجر ولا يغرق ما على الحجر. وكان العمل تحت الماء في الظلام ولم يشهده أحد.",
-    "ووقف في الوسط ولم يره أحد، ووجد ذلك حسنًا."
-   ],
-   "plate": "assets/plates/plate-7.jpg",
-   "plate_alt": "امرأة عليها نجوم السماء تحملها صفوف من النساء، وتحتها شخصان على حجر"
-  },
-  {
-   "paragraphs": [
-    "ثم أرسل عينه تنظر، فرجعت وفيها شيء لم يضعه: كانت قد رأت الماء والحجر والاثنين وما بينهما، وكان فيها شيء جديد مثل الحكم.",
-    "ثم بكى، ولم يعرف من أين جاءت الدموع؛ ليست حزنًا ولا فرحًا، بل شيء ثالث. سقطت في الماء وسقطت في الطين، وحيث وقعت تحرّك شيء.",
-    "صغير، رقيق، على رجلين، ينظر إليه ويرفع ذراعًا. لم يخلقه ولم يقل له كن؛ خرج من دمعه.",
-    "وكثر فصاروا كثيرين: يمشون على الأرض، ويبنون، ويسألون.",
-    "وسيسألون عنه: سيقول بعضهم إنهم يعرفونه، وبعضهم إنه لا يُرى، وبعضهم إنه رحل وتركهم، وبعضهم إنه في الماء الذي كانوا منه.",
-    "وسيسمعهم بلا آذان: صلاتهم في الصباح، وصراخهم في الليل. وسيسمع كل ذلك ولن يجيب، لأن الجواب يحتاج إلى لسان.",
-    "ثم غضبت عينه ونزلت، ولم يبقَ أمامها شيء."
-   ],
-   "plate": "assets/plates/plate-8.jpg",
-   "plate_alt": "دمعة ذهبية معلّقة فوق نساء يرفعن أذرعهن"
-  },
-  {
-   "paragraphs": [
-    "والماء لم يذهب: هو تحت الحجر، وحول السماء.",
-    "ومنه يأتي النيل كل سنة، فيغطّي الأرض ثم ينحسر، فتظهر الأرض سوداء كأنها بدأت مرة أخرى. ويقف الناس على الشاطئ ويرفعون أذرعهم ويقولون اسمًا، فيذهب الاسم في الماء ولا يرجع، ويبقى لهم.",
-    "وفي الماء، في موضع لم يتغيّر، حلقة رقيقة مثل فم مفتوح، لا تنغلق ولا تمتلئ.",
-    "وكل ما صنعه يعود إلى الماء في آخر الأمر، والماء كما كان: ساكنًا، لا فوق فيه ولا تحت.",
-    "وهو فيه."
-   ]
-  }
- ],
- "scenes_en": [
-  {
-   "paragraphs": [
-    "In the beginning there was water. No above to it and no below, and no surface dividing what is over it from what is under it; it reached in every direction and ended in none.",
-    "It was still: no wind crossed it, no wave rose out of it and fell on a shore, and nothing cut it. Nothing in it moved, and came back, and moved again.",
-    "The dark in it was one piece and did not part: no light entered it from anywhere, and no dawn came out of it. There was no ground, no solid ground, no life in ground; nothing walked, nothing crawled, nothing stood.",
-    "And in the middle of the water there was a heavy thing, shut on itself like a fist that had not opened: it did not float and it did not sink, and it had no shape, no name, no mouth.",
-    "It pushed the water, and the water opened in front of it and closed behind it, and where it closed a thin line stayed, paler than the water, and then it went. It pushed again and held at the line, and the line went faster than the first time. It pushed a third time, and tightened itself and tightened the water with it, and the line grew long and stayed, and then the water was smooth again as it was. It was like a seed in mud the light has not reached, and like a circle inside a shut egg, with nothing coming out of it.",
-    "And when no line was left, the four came from four sides. They did not walk and did not crawl, but slid through the water the way a shadow slides along a wall, and each one stopped at a distance and leaned itself toward it.",
-    "They were water with no body, a reach with no end, darkness where nothing is seen, and a lostness where no place can be found. Or they were one thing with four faces, each face open on the water from its own side.",
-    "They did not fight and did not touch one another, but they crowded: one came forward, and another came forward in front of it, and a third leaned in beside it, until the four stood in a row, each one stepping up as the one in front of it stepped up.",
-    "Then the black one spread itself over them, and they went into the dark and nothing of them stayed but their places, and then they pushed it off themselves and each came out into its own thin light. And behind each of them was its twin, so there were eight, none of them named, none with a mouth; the twins stand in the second row, and bend when the one in front of them bends, and wait.",
-    "The heavy thing turned to the first, and she stood with her twin and they waited. Then it turned to the second, then the third, then the fourth, and each time one sound came out of it, low, and nobody answered. And when it turned to the fourth, the water pressed on it from every side, and it closed on itself harder, and waited until it passed.",
-    "Then a breath of darkness came out of it: a black bubble. It rose a little way in the water, then stopped halfway up, neither rising nor sinking, and hung there. And a sound came out with it, low; it went into the water and did not come back to it, because there is nothing in the water to return it. The four are around the bubble: they do not reach out a hand and they do not open a mouth.",
-    "The water was smooth in every direction: no footprint, no stone lying, nothing to show that anyone had passed here before it. So the heavy thing was alone in the water, and the water opened where it went and closed behind it, and no eye opened for it, no hand reached out of it, no name was spoken over it. Then it pushed one last time, and the line opened and closed, and it stayed where it was, closed on itself, and the black bubble hung over it halfway up the water, neither rising nor sinking."
-   ],
-   "plate": "assets/plates/plate-1.jpg",
-   "plate_alt": "Deep blue water with nothing in it yet"
-  },
-  {
-   "paragraphs": [
-    "Then the water stopped at an edge of it. It had been passing through it the way it passes through everything else, and then it did not pass, and the heavy thing had a limit: from here it is, and from here it is not, a thin edge like a film on still water.",
-    "And when it had a limit it came apart from what was around it and was a thing inside a thing. And the water got a name it had not had before: the water that does not go into it became the water around it.",
-    "It pushed at the edge and the water pushed back; it pushed again and the water pushed back slower; then the water stood at the edge and did not cross. And the heavy thing stood in water with no end to it, and there was nothing in it but him.",
-    "He said: “I am the water, alone, with no second to me.” The sound went into the water and did not come back. Then he said: “The flood was cut from me, and here I am, what is left,” and he cut a piece of water out of himself and pushed it away, and it went off into the water and he stayed where he was.",
-    "He said the word over the water again, and the second one again, and the water takes and does not give back. He had no tongue, no mouth, no air coming out of a chest: the speech came out of a place in his side, like a thread coming out of a weave, and fell into the water.",
-    "He said: “I,” then was quiet, and waited for “I” to come back out of the water, and it did not come. And there stayed in the water, where the speech had fallen, a thin ring like an open mouth, that does not close and does not fill.",
-    "The four came to the ring, and each one stopped at its rim and leaned toward it and did not go in. And the heavy thing said of the water: “This is water,” and of himself: “This is me,” and there was nobody in the water to say otherwise."
-   ],
-   "plate": "assets/plates/plate-2.jpg",
-   "plate_alt": "A glowing seed hanging in the water"
-  },
-  {
-   "paragraphs": [
-    "Then he pushed the water down. He pushed with everything in him, and the water opened under him and then came back and closed. Then he pushed to one side, not to every side, and pushed again and held, and the water opened and then shut.",
-    "He had no eye to search with and no hand to reach with, and no mark stayed: no hole, no line, no place that said: here.",
-    "He pushed many times, more than could be counted, and every time the water passed through the place he had passed and nothing stayed. He left in the water a hollow the shape of himself, and the water came back and filled it.",
-    "And when that went on, he drew himself in, and something blind came into him and pulled, like a hand closing on something before it knows what it is. Then the blind thing moved, and he changed.",
-    "Shapes came out of him, shape after shape: they came out of his side, and fell into the water, and sank, and melted away. And when he changed, everything changed with him, and the water that had been still began to move after him.",
-    "There was nobody in the water to say that this was great; he did it, and he could not leave it undone. And he built himself with his heart: he gathered the water, and pressed it, and shaped it, and pulled it tight, until he had a body that stands in a place."
-   ],
-   "plate": "assets/plates/plate-3.jpg",
-   "plate_alt": "A glowing egg in the water with a thread of light"
-  },
-  {
-   "paragraphs": [
-    "Then he rose. Something rose out of the water, and the water was no longer under him, and under his head there was something the water does not pass through.",
-    "Stone, the first hard thing in the world. He stood on it, and it was the first standing in the world, and his weight went down into the stone, and the stone held under him and did not let him through.",
-    "The stone had an edge that ended at a place and was not there after it, and it was cold: the first cold in the world was under his feet, and it did not go away.",
-    "He rose with it and stood up like a hill, and stood on it like a bird standing on a stone. He looked around and found no ground running out, no mountain, no river, no horizon: a small stone, and water to no end.",
-    "He took a step, then a second, and the stone ended before the third. He struck the stone with his palm and the sound came back to him, the first sound in the world to come back.",
-    "He lifted his foot, and a cold place in the shape of his foot stayed in the stone. The water around him was greater than him past measuring, and he stood on the stone, and there was no room on it but for his two feet."
-   ],
-   "plate": "assets/plates/plate-4.jpg",
-   "plate_alt": "A woman standing alone on a small island in the water"
-  },
-  {
-   "paragraphs": [
-    "He stood alone on the stone and called into the water: “Who hears?” Nothing came back to him.",
-    "Then he sneezed. He did not decide to sneeze: something in his chest pushed and it came out and did not ask leave, and air came out with it. He breathed, and the first breath in the world was his own.",
-    "Then he spat, and water came out with the spit, and with it came something that softens when it is touched, not like stone and not like water.",
-    "Two: one dry, one wet. They were not made in a womb and not formed in an egg. They stood on the stone, small, and looked at him.",
-    "Something ran down from the wet one onto the stone, and a dark patch stayed under it and did not dry. He raised his arms and put them around them the way a hand is put on a shoulder, and he said nothing and they said nothing; there were two hands on two shoulders.",
-    "And the three stood on a small stone, in the middle of water with no end to it."
-   ],
-   "plate": "assets/plates/plate-5.jpg",
-   "plate_alt": "A closed-eyed face breathing two threads of light down to two figures on the stone"
-  },
-  {
-   "paragraphs": [
-    "Then he opened his eye. The dark was old, older than him, and then the light came and the dark broke, and the light hurt him.",
-    "Everything got an edge, everything got a shadow, everything got a place. And he became the sun at its first rising: the light came out of his face and found nothing to block it.",
-    "He saw the two standing on the stone, staring at him, and each of them saw the other for the first time: one was dry like a breath, and the other wet like another breath.",
-    "He saw his shadow on the stone behind him, and turned to it, and the shadow turned, and he could not catch it.",
-    "Everything he saw had an edge, and what has no edge is not seen. Before the light he had no edge, and he did not see himself.",
-    "He was glad, then drew himself in and stepped back, and opened his eye and shut it. His eye filled and no drop fell from it, and he put his palm on one shoulder, then on the other."
-   ],
-   "plate": "assets/plates/plate-6.jpg",
-   "plate_alt": "A column of light falling on two figures standing on a small stone"
-  },
-  {
-   "paragraphs": [
-    "The earth was close to the sky, with nothing between them, and he could not tell where one ended and the other began.",
-    "So the air raised his daughter above his head, and he saw one being lifted, heavy, and heard the creak of leather or of paper, and saw her tremble as she went up.",
-    "He made those with no number: two at every end, holding her with their arms, never tiring, never asking.",
-    "There was a gap between the earth and the sky, and the gap got a name, and he knew the difference between above and below: above became a place to be afraid of, and below a place to be carried.",
-    "He made supports for the water to carry what is above it, so that the stone would not sink, and what is on the stone would not sink. The work was under the water, in the dark, and nobody saw it.",
-    "He stood in the middle, and nobody saw him, and he found that good."
-   ],
-   "plate": "assets/plates/plate-7.jpg",
-   "plate_alt": "A star-covered woman held up by rows of women, above two figures on a stone"
-  },
-  {
-   "paragraphs": [
-    "Then he sent his eye to look, and it came back with something he had not put there: it had seen the water, and the stone, and the two, and what is between them, and in it was something new that is like a judgement.",
-    "Then he wept, and did not know where the tears came from: not sorrow and not gladness, a third thing. They fell into the water and into the mud, and where they fell something moved.",
-    "Small, thin, on two legs, looking at him and raising an arm. He did not make it and did not say to it be; it came out of his tear.",
-    "They grew many: they walked on the ground, and built, and asked.",
-    "And they will ask about him: some will say they know him, and some that he does not see, and some that he went away and left them, and some that he is in the water they came from.",
-    "He will hear them without ears: their prayers in the morning and their shouting at night. He will hear all of it and will not answer, because answering needs a tongue.",
-    "Then his eye grew angry and came down, and nothing stood before it."
-   ],
-   "plate": "assets/plates/plate-8.jpg",
-   "plate_alt": "A golden tear hanging above women raising their arms"
-  },
-  {
-   "paragraphs": [
-    "The water did not go: it is under the stone, and around the sky.",
-    "From it comes the Nile every year: it covers the ground, then draws back, and the ground comes out black as if it had begun again. The people stand on the bank and raise their arms and say a name, and the name goes into the water and does not come back, and stays with them.",
-    "And in the water, in a place that has not changed, a thin ring like an open mouth, that does not close and does not fill.",
-    "Everything he made goes back into the water in the end, and the water is as it was: still, with no above in it and no below.",
-    "And he is in it."
-   ]
-  }
- ],
- "source_ar": {
-  "intro": "الأسطورة كما وصلت إلينا من نصوص مصر القديمة، ومنها أُعيد سرد هذه الحكاية:",
-  "items": [
-   "الخلق: أتوم الخارج من مياه نون، والبنبن، والتاسوع — نصوص الأهرام ونصوص التوابيت.",
-   "رفع السماء: نوت المرفوعة عن جِب، بدعائم في الأطراف — نصوص الأهرام.",
-   "العين ودموعها: البشر من دموع عين راع — نصوص التوابيت وكتاب الموتى.",
-   "غضب العين وإفناء البشر: كتاب البقرة السماوية."
-  ],
-  "closing": "هذا النص إعادة سرد، لا ترجمة حرفية. المشاهد الثمانية تتبع الرواية الهليوبوليسية، مع الإشارة إلى بقية التقليد المصري في مواضعها."
- },
- "source_en": {
-  "intro": "The myth as it reached us from the texts of ancient Egypt, and from them this tale is retold:",
-  "items": [
-   "Creation: Atum coming out of the waters of Nun, and the Benben, and the Ennead — the Pyramid Texts and the Coffin Texts.",
-   "The raising of the sky: Nut lifted above Geb, on supports at the four corners — the Pyramid Texts.",
-   "The eye and its tears: humankind from the tears of the eye of Ra — the Coffin Texts and the Book of the Dead.",
-   "The wrath of the eye and the destruction of humankind: the Book of the Heavenly Cow."
-  ],
-  "closing": "This text is a retelling, not a literal translation. The eight scenes follow the Heliopolitan account, with reference to the rest of the Egyptian tradition in its places."
- },
- "card_ar": "بردية نون",
- "card_sub_ar": "نون في الماء — المياه الأولى، قبل كل شيء. تسعة فصول.",
- "card_alt_ar": "غلاف بردية نون",
- "cover_en": "assets/cover-en.jpg",
+ "cover_ar_img": "cover-ar",
+ "cover_en_img": "cover-en",
+ "cover_w": 720,
+ "cover_h": 1080,
+ "summary_ar": "نون في الماء: المياه الأولى قبل كل شيء، ستة عشر فصلًا على ورق بردي، بالعربية والإنجليزية.",
+ "summary_en": "Nun in the Water: the first waters before all things, sixteen chapters on papyrus, in Arabic and English.",
+ "blurb_ar": "كان الماء أولًا، لا فوق له ولا تحت، وظلامه قطعة واحدة لا تفترق. ثم دفع شيء ثقيل، فانفتح الماء، وطلع من قاعه حجر، وكانت أول وقفة في العالم. ثم بكى، فصار من دمعه بشر.",
+ "blurb_en": "In the beginning there was water: no above to it, no below, and its dark was one piece that did not part. Then something heavy pressed, and the water opened, and a stone came up out of it, and it was the first standing in the world. Then he wept, and the first people came out of his tears.",
+ "pair_note_ar": "كل بردية تُنشر بنسختين: بالعربية والإنجليزية.",
+ "pair_note_en": "Every papyrus is published in two editions: Arabic and English.",
+ "chapter_word_ar": "الفصل",
+ "chapter_word_en": "Chapter",
  "sources_ar": [
   "الخلق: أتوم الخارج من مياه نون، والبنبن، والتاسوع — نصوص الأهرام ونصوص التوابيت.",
   "رفع السماء: نوت المرفوعة عن جِب، بدعائم في الأطراف — نصوص الأهرام.",
@@ -278,28 +33,13 @@
   "The eye and its tears: humankind from the tears of the eye of Ra — the Coffin Texts and the Book of the Dead.",
   "The wrath of the eye and the destruction of humankind: the Book of the Heavenly Cow."
  ],
- "source_note_ar": "هذا النص إعادة سرد، لا ترجمة حرفية. المشاهد الثمانية تتبع الرواية الهليوبوليسية، مع الإشارة إلى بقية التقليد المصري في مواضعها.",
- "source_note_en": "This text is a retelling, not a literal translation. The eight scenes follow the Heliopolitan account, with reference to the rest of the Egyptian tradition in its places.",
- "plates": [
-  "assets/plates/plate-1.jpg",
-  "assets/plates/plate-2.jpg",
-  "assets/plates/plate-3.jpg",
-  "assets/plates/plate-4.jpg",
-  "assets/plates/plate-5.jpg",
-  "assets/plates/plate-6.jpg",
-  "assets/plates/plate-7.jpg",
-  "assets/plates/plate-8.jpg"
- ],
- "card_sub_en": "Nun in the Water — The First Waters, Before All Things. Nine chapters.",
- "card_cover": "assets/cover-thumb.jpg",
- "chapter_plates": {
-  "1": "assets/plates/plate-1.jpg",
-  "2": "assets/plates/plate-2.jpg",
-  "3": "assets/plates/plate-3.jpg",
-  "4": "assets/plates/plate-4.jpg",
-  "5": "assets/plates/plate-5.jpg",
-  "6": "assets/plates/plate-6.jpg",
-  "7": "assets/plates/plate-7.jpg",
-  "8": "assets/plates/plate-8.jpg"
- }
+ "source_intro_ar": "الأسطورة كما وصلت إلينا من نصوص مصر القديمة، ومنها أُعيد سرد هذه الحكاية:",
+ "source_intro_en": "The myth as it reached us in the texts of ancient Egypt, and from them this tale is retold:",
+ "source_note_ar": "هذا النص إعادة سرد، لا ترجمة حرفية. المشاهد تتبع الرواية الهليوبوليسية، مع الإشارة إلى بقية التقليد المصري في مواضعها.",
+ "source_note_en": "This text is a retelling, not a literal translation. The scenes follow the Heliopolitan account, with reference to the rest of the Egyptian tradition in its places.",
+ "card_ar": "نون في الماء",
+ "card_sub_ar": "المياه الأولى، قبل كل شيء. ستة عشر فصلًا.",
+ "card_sub_en": "The first waters, before all things. Sixteen chapters.",
+ "card_alt_ar": "غلاف بردية نون في الماء",
+ "card_cover": "assets/cover-thumb.jpg"
 }

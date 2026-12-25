@@ -1,6 +1,6 @@
 <img src="assets/logo.svg" width="96" height="96" alt="KEMET IN BARDYA">
 
-# KEMET IN BARDYA · كيميت إن بردية
+# KEMET IN BARDYA
 
 Tales of ancient Egypt, written again from their own texts, in Arabic and in English.
 Every tale is published as a *bardya* that stands on its own: the full text, its plates, and its sources.

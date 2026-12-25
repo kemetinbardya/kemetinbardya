@@ -10,6 +10,7 @@ import hashlib, html, json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://kemetinbardya.github.io/kemetinbardya/"
 AUTHOR = "Omnia Hassan"
+BOOK_AUTHOR = "Merut Nakht"
 VERIFY = "P0jHH57S64cgmowU4u0wP2FPr7b0w88oAkpFJqj-gDs"
 
 
@@ -46,8 +47,9 @@ def breadcrumbs(items):
     }
 
 
-def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker):
+def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker, author=None):
     """chapters: list of (label, url) in reading order."""
+    author = author or AUTHOR
     return {
         "@context": "https://schema.org",
         "@type": "Book",
@@ -58,7 +60,8 @@ def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker):
         "inLanguage": lang,
         "bookFormat": "https://schema.org/EBook",
         "genre": "Mythology",
-        "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "about-en.html"},
+        "author": {"@type": "Person", "name": author,
+                   **({"url": SITE + "about-en.html"} if author == AUTHOR else {})},
         "publisher": {"@type": "Organization", "name": "KEMET IN BARDYA", "url": SITE},
         "isPartOf": {"@type": "BookSeries", "name": "KEMET IN BARDYA", "url": SITE},
         "description": kicker,
@@ -69,7 +72,8 @@ def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker):
     }
 
 
-def chapter_jsonld(label, pos, canon, lang, book_name, book_url, share):
+def chapter_jsonld(label, pos, canon, lang, book_name, book_url, share, author=None):
+    author = author or AUTHOR
     return {
         "@context": "https://schema.org",
         "@type": "Chapter",
@@ -82,7 +86,7 @@ def chapter_jsonld(label, pos, canon, lang, book_name, book_url, share):
             "@type": "Book",
             "name": book_name,
             "url": absu(book_url),
-            "author": {"@type": "Person", "name": AUTHOR},
+            "author": {"@type": "Person", "name": author},
         },
     }
 
@@ -116,7 +120,7 @@ def theme_row(lang="ar"):
 def page_head(lang, title, desc, canon, alt_href=None, alt_lang=None,
               og_type="website", up="", share="assets/share/og-site-ar.jpg",
               jsonld=None, prefetch=None, theme="brown", switch=True,
-              preload_ar=False, extra_ld=None, xdefault=None):
+              preload_ar=False, extra_ld=None, xdefault=None, author=None):
     d = "rtl" if lang == "ar" else "ltr"
     ground = "#DCCFB6" if theme == "paper" else "#2b1d13"
     parts = [
@@ -131,7 +135,7 @@ def page_head(lang, title, desc, canon, alt_href=None, alt_lang=None,
         f'<meta name="description" content="{esc(desc)}">',
         '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">',
         f'<meta name="google-site-verification" content="{VERIFY}">',
-        f'<meta name="author" content="{AUTHOR}">',
+        f'<meta name="author" content="{author or AUTHOR}">',
         f'<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">',
         f'<link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">',
     ]
