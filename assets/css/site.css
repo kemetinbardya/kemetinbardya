@@ -1482,3 +1482,6 @@ html body[data-book="atum"]:has(main.reading) .sheet .plate img{
 }
 html body[data-book="atum"]:has(main.reading) .sheet .plate::before,
 html body[data-book="atum"]:has(main.reading) .sheet .plate::after{content:none;display:none}
+
+/* the signature line now speaks in English */
+.sig-line[lang="en"]{font-family:'Playfair Display',Georgia,serif;direction:ltr;unicode-bidi:isolate}

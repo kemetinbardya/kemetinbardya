@@ -251,11 +251,12 @@ def footer(lang, up="", rec=None):
 def signature(lang):
     """The signature on the two books: the name, then the line."""
     if lang == "ar":
-        name, line = "كتب بواسطة مروت نخت", "تعالي هنا. قصص قبل الذاكرة."
+        name, line = "كتب بواسطة مروت نخت", "Come in. The tales here are older than memory."
     else:
         name, line = "Written by Merut Nakht", "Come here. Stories before memory."
+    attr = ' lang="en" dir="ltr"' if line.startswith("Come in") else ""
     return (f'    <p class="signature"><span class="sig-name">{esc(name)}</span>'
-            f'<span class="sig-line">{esc(line)}</span></p>')
+            f'<span class="sig-line"{attr}>{esc(line)}</span></p>')
 
 
 def cover_figure(rec, lang):
