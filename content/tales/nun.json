@@ -51,11 +51,14 @@
     "after": 2
    },
    {
+    "src": "assets/plates/plate-2.jpg",
+    "after": 3
+   },
+   {
     "src": "assets/plates/plate-3.jpg",
     "after": 4
    }
   ],
-  "3": "assets/plates/plate-2.jpg",
   "7": "assets/plates/plate-4.jpg",
   "8": "assets/plates/plate-5.jpg",
   "9": "assets/plates/plate-6.jpg",
@@ -69,14 +72,14 @@
     "en": "Dark blue water with nothing in it yet"
    },
    {
-    "ar": "بذرة معلّقة في الماء، وخيط من النور ينزل منها",
-    "en": "A seed in the water with a thread of light going down from it"
+    "ar": "بذرة مغلقة في وسط الماء",
+    "en": "A closed seed in the middle of the water"
+   },
+   {
+    "ar": "بذرة تنفتح، وخيط من النور ينزل منها إلى الماء",
+    "en": "A seed opening, with a thread of light going down into the water"
    }
   ],
-  "3": {
-   "ar": "بيضة مضيئة معلّقة في نصف الماء",
-   "en": "A glowing egg suspended in the middle of the water"
-  },
   "7": {
    "ar": "امرأة تقف وحدها على جزيرة صغيرة في الماء",
    "en": "A woman standing alone on a small island in the water"
