@@ -25,8 +25,248 @@
  "chapter_plates": {
   "1": [
    {
-    "src": "assets/plates/atum-water.jpg",
-    "after": 3
+    "src": "assets/plates/atum-plate-01.jpg",
+    "after": 2,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-02.jpg",
+    "after": 5,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-03.jpg",
+    "after": 9,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-04.jpg",
+    "after": 17,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-05.jpg",
+    "after": 17,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "2": [
+   {
+    "src": "assets/plates/atum-plate-06.jpg",
+    "after": 3,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-07.jpg",
+    "after": 8,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-08.jpg",
+    "after": 15,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-09.jpg",
+    "after": 30,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-10.jpg",
+    "after": 30,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "3": [
+   {
+    "src": "assets/plates/atum-plate-11.jpg",
+    "after": 2,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "5": [
+   {
+    "src": "assets/plates/atum-plate-12.jpg",
+    "after": 4,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-13.jpg",
+    "after": 10,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-14.jpg",
+    "after": 10,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-15.jpg",
+    "after": 15,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "6": [
+   {
+    "src": "assets/plates/atum-plate-16.jpg",
+    "after": 3,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-17.jpg",
+    "after": 25,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "7": [
+   {
+    "src": "assets/plates/atum-plate-18.jpg",
+    "after": 5,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "9": [
+   {
+    "src": "assets/plates/atum-plate-19.jpg",
+    "after": 13,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-20.jpg",
+    "after": 21,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "10": [
+   {
+    "src": "assets/plates/atum-plate-21.jpg",
+    "after": 22,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-22.jpg",
+    "after": 35,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-23.jpg",
+    "after": 35,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "11": [
+   {
+    "src": "assets/plates/atum-plate-24.jpg",
+    "after": 3,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "12": [
+   {
+    "src": "assets/plates/atum-plate-25.jpg",
+    "after": 2,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "14": [
+   {
+    "src": "assets/plates/atum-plate-26.jpg",
+    "after": 11,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "15": [
+   {
+    "src": "assets/plates/atum-plate-27.jpg",
+    "after": 3,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-28.jpg",
+    "after": 8,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "16": [
+   {
+    "src": "assets/plates/atum-plate-29.jpg",
+    "after": 15,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "18": [
+   {
+    "src": "assets/plates/atum-plate-30.jpg",
+    "after": 3,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "21": [
+   {
+    "src": "assets/plates/atum-plate-31.jpg",
+    "after": 1,
+    "w": 1000,
+    "h": 1778
+   },
+   {
+    "src": "assets/plates/atum-plate-32.jpg",
+    "after": 15,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "22": [
+   {
+    "src": "assets/plates/atum-plate-33.jpg",
+    "after": 10,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "24": [
+   {
+    "src": "assets/plates/atum-plate-34.jpg",
+    "after": 11,
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "25": [
+   {
+    "src": "assets/plates/atum-plate-35.jpg",
+    "after": 22,
+    "w": 1000,
+    "h": 1778
    }
   ]
  },
@@ -38,5 +278,183 @@
  "card_alt_ar": "غلاف كتاب أتوم الذي خلق نفسه",
  "card_cover": "assets/img/atum-cover-720.jpg",
  "pdf_ar": "assets/books/atum-ar.pdf",
- "pdf_en": "assets/books/atum-en.pdf"
+ "pdf_en": "assets/books/atum-en.pdf",
+ "chapter_plate_alts": {
+  "1": [
+   {
+    "ar": "ماء أول، ساكن، لا ضفة له ولا قاع",
+    "en": "The first water: still, with no shore and no bottom"
+   },
+   {
+    "ar": "أتوم يخرج من الماء",
+    "en": "Atum rising out of the water"
+   },
+   {
+    "ar": "الماء وفي قاعه شيء مستدير",
+    "en": "The water, with something round at its bottom"
+   },
+   {
+    "ar": "أتوم واقف في الماء، ويداه على صدره",
+    "en": "Atum standing in the water, his hands on his chest"
+   },
+   {
+    "ar": "ثلاثة من الخاملين في العتمة، أحدهم يغطي وجهه بيديه",
+    "en": "Three of the inert ones in the dark, one covering his face"
+   }
+  ],
+  "2": [
+   {
+    "ar": "أتوم مطويّ في البيضة",
+    "en": "Atum curled inside the egg"
+   },
+   {
+    "ar": "البيضة في الماء",
+    "en": "The egg in the water"
+   },
+   {
+    "ar": "أتوم داخل البيضة في العتمة",
+    "en": "Atum inside the egg in the dark"
+   },
+   {
+    "ar": "أتوم يخرج من قشرة البيضة",
+    "en": "Atum stepping out of the eggshell"
+   },
+   {
+    "ar": "البيضة تنفتح من الداخل",
+    "en": "The egg opening from within"
+   }
+  ],
+  "3": [
+   {
+    "ar": "الجعران يدفع قرص الشمس",
+    "en": "The scarab pushing the sun's disc"
+   }
+  ],
+  "5": [
+   {
+    "ar": "التل الأول في الماء",
+    "en": "The first mound in the water"
+   },
+   {
+    "ar": "أتوم واقف على التل",
+    "en": "Atum standing on the mound"
+   },
+   {
+    "ar": "الهرم على الأرض",
+    "en": "The pyramid on the ground"
+   },
+   {
+    "ar": "طائر بنو على الحجر",
+    "en": "The benu bird on the stone"
+   }
+  ],
+  "6": [
+   {
+    "ar": "أتوم وحده في أرض لا آخر فيها",
+    "en": "Atum alone in a land with no other in it"
+   },
+   {
+    "ar": "أتوم جالس وحده",
+    "en": "Atum sitting alone"
+   }
+  ],
+  "7": [
+   {
+    "ar": "أتوم واقف في الماء بعصاه",
+    "en": "Atum standing in the water with his staff"
+   }
+  ],
+  "9": [
+   {
+    "ar": "امرأة تحمل سنابل",
+    "en": "A woman holding ears of grain"
+   },
+   {
+    "ar": "طائر يحمل قرصاً فوق الماء",
+    "en": "A bird carrying a disc over the water"
+   }
+  ],
+  "10": [
+   {
+    "ar": "قرص مجنّح ونور ينزل على رجل وامرأة",
+    "en": "A winged disc, and light falling on a man and a woman"
+   },
+   {
+    "ar": "العينان في لوح",
+    "en": "The two eyes on a plaque"
+   },
+   {
+    "ar": "العين على هيئة امرأة، والكوبرا على جبهتها",
+    "en": "The eye as a woman, the cobra on her brow"
+   }
+  ],
+  "11": [
+   {
+    "ar": "الدموع تنزل من الأصابع",
+    "en": "The tears falling from her fingers"
+   }
+  ],
+  "12": [
+   {
+    "ar": "الحيات تخرج من الأرض",
+    "en": "Snakes coming out of the ground"
+   }
+  ],
+  "14": [
+   {
+    "ar": "امرأة وولدان في حضنها",
+    "en": "A woman with two children in her lap"
+   }
+  ],
+  "15": [
+   {
+    "ar": "شو يرفع السماء بيديه",
+    "en": "Shu holding up the sky"
+   },
+   {
+    "ar": "جب ونوت",
+    "en": "Geb and Nut"
+   }
+  ],
+  "16": [
+   {
+    "ar": "السلّم إلى السماء",
+    "en": "The ladder to the sky"
+   }
+  ],
+  "18": [
+   {
+    "ar": "التسعة على التل",
+    "en": "The nine on the mound"
+   }
+  ],
+  "21": [
+   {
+    "ar": "رجل ينظر إلى ما نُقش على الحجر، وطائر يمر",
+    "en": "A man looking at what was carved on the stone, a bird passing"
+   },
+   {
+    "ar": "ساقان وهرم بينهما، الشكل مقلوباً",
+    "en": "Two legs with a pyramid between them, the figure inverted"
+   }
+  ],
+  "22": [
+   {
+    "ar": "الممر والتابوت والقرابين",
+    "en": "The passage, the coffin and the offerings"
+   }
+  ],
+  "24": [
+   {
+    "ar": "ست يضرب الحية برمحه",
+    "en": "Set striking the snake with his spear"
+   }
+  ],
+  "25": [
+   {
+    "ar": "الجعران المجنّح بين البابين",
+    "en": "The winged scarab between the two doors"
+   }
+  ]
+ }
 }
