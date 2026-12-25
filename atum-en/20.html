@@ -103,5 +103,6 @@
 </div>
 <script>(function(){var s=document.querySelector(".theme-switch");if(!s)return;function paint(t){document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="paper"?"#DCCFB6":"#2b1d13");}s.addEventListener("click",function(e){var b=e.target.closest("button[data-set]");if(!b)return;var t=b.getAttribute("data-set");paint(t);try{localStorage.setItem("kemet-theme",t)}catch(err){}var bs=s.querySelectorAll("button");for(var i=0;i<bs.length;i++){bs[i].setAttribute("aria-pressed",bs[i]===b?"true":"false");}});})();</script>
 <script>(function(){try{localStorage.setItem("kemet-last-atum-en",JSON.stringify({n:20}));}catch(e){}})();</script>
+  <script src="../assets/lang.js" defer></script>
 </body>
 </html>

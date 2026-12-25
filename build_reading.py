@@ -137,7 +137,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
         desc = f"{label} of {rec['title_en']}: {first_sentence(paras[0])}"
         bar_back = rec["title_en"]
         prev_lbl, next_lbl, back_lbl = "Previous", "Next", "Contents"
-        alt_lbl = "Arabic" if en else "English"
+        alt_lbl = "Arabic"
         count = f"{n} / {total}"
 
     ch_name = ch["title"] or ""
@@ -479,3 +479,8 @@ def main(slugs):
 
 if __name__ == "__main__":
     main(sys.argv[1:] or ["nun"])
+    try:
+        import inject_lang
+        inject_lang.main()
+    except Exception as exc:  # never fail a build over the language router
+        print("lang injection skipped:", exc)
