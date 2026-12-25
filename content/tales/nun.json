@@ -49,39 +49,47 @@
    {
     "src": "assets/plates/plate-1.jpg",
     "after": 2,
-    "w": 964,
-    "h": 1440
+    "w": 1284,
+    "h": 1925
    },
    {
     "src": "assets/plates/plate-2.jpg",
     "after": 3,
-    "w": 983,
-    "h": 1443
+    "w": 1284,
+    "h": 1925
    },
    {
     "src": "assets/plates/plate-3.jpg",
     "after": 4,
-    "w": 984,
-    "h": 1440
+    "w": 1284,
+    "h": 1925
    }
   ],
-  "7": "assets/plates/plate-4.jpg",
+  "7": [
+   "assets/plates/plate-4.jpg"
+  ],
   "8": [
    {
     "src": "assets/plates/plate-5.jpg",
-    "w": 1024,
-    "h": 1536
+    "w": 1284,
+    "h": 1925
    }
   ],
-  "9": "assets/plates/plate-6.jpg",
-  "10": "assets/plates/plate-7.jpg",
-  "11": "assets/plates/plate-8.jpg"
+  "9": [
+   "assets/plates/plate-6.jpg"
+  ],
+  "10": [
+   "assets/plates/plate-7.jpg"
+  ],
+  "11": [
+   "assets/plates/plate-8.jpg"
+  ]
  },
  "chapter_plate_alts": {
   "1": [
    {
-    "ar": "ماء أزرق داكن، لا شيء فيه بعد",
-    "en": "Dark blue water with nothing in it yet"
+    "ar": "ماء أزرق فاتح، لا شيء فيه بعد",
+    "en": "Pale blue water with nothing in it yet"
    },
    {
     "ar": "بذرة مغلقة في وسط الماء",
@@ -93,8 +101,8 @@
    }
   ],
   "7": {
-   "ar": "امرأة تقف وحدها على جزيرة صغيرة في الماء",
-   "en": "A woman standing alone on a small island in the water"
+   "ar": "رجل وامرأة يقفان على جزيرة صغيرة في الماء",
+   "en": "A man and a woman standing on a small island in the water"
   },
   "8": {
    "ar": "وجه امرأة مغمض العينين ينفخ ماءً ونورًا على رجل وامرأة واقفين على حجر صغير",
