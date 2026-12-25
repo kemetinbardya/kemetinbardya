@@ -168,18 +168,35 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
         head_inner += f'<span class="ch-title">{esc(ch_name)}</span>'
     out.append(f'    <h1 class="chapter-title">{head_inner}<span class="chapter-count">{count}</span></h1>')
     out.append(progress_bar(n, total, lang))
-    plate = (rec.get("chapter_plates") or {}).get(str(n))
-    alt = ((rec.get("chapter_plate_alts") or {}).get(str(n)) or {})
-    alt = (alt.get("en") if lang == "en" else alt.get("ar")) or (
-        "Plate for this chapter" if lang == "en" else "لوحة الفصل")
+    raw_plates = (rec.get("chapter_plates") or {}).get(str(n))
+    if isinstance(raw_plates, str):
+        raw_plates = [raw_plates]
+    raw_plates = raw_plates or []
+    raw_alts = (rec.get("chapter_plate_alts") or {}).get(str(n))
+    if isinstance(raw_alts, dict):
+        raw_alts = [raw_alts]
+    raw_alts = raw_alts or []
+    plates = []
+    for k, item in enumerate(raw_plates):
+        if isinstance(item, str):
+            src, after = item, len(paras) - 1
+        else:
+            src = item.get("src") or ""
+            after = item.get("after")
+            after = len(paras) - 1 if after is None else max(0, min(int(after), len(paras) - 1))
+        a = raw_alts[k] if k < len(raw_alts) else {}
+        a = (a.get("en") if lang == "en" else a.get("ar")) or (
+            "Plate for this chapter" if lang == "en" else "لوحة الفصل")
+        plates.append((after, src, a))
     verse = ch.get("verse")
     pcls = ' class="v"' if verse else ''
     for i, p in enumerate(paras):
         out.append('    <p%s>%s</p>' % (pcls, esc(p)))
-        if plate and i == len(paras) - 1:
-            blended = plate.rsplit(".", 1)[0] + "-sheet.webp"
-            out.append('    <figure class="plate"><img src="../%s" width="1000" height="1500" alt="%s" loading="lazy" decoding="async"></figure>'
-                       % (esc(blended), esc(alt)))
+        for after, src, alt in plates:
+            if after == i and src:
+                blended = src.rsplit(".", 1)[0] + "-sheet.webp"
+                out.append('    <figure class="plate"><img src="../%s" width="1000" height="1500" alt="%s" loading="lazy" decoding="async"></figure>'
+                           % (esc(blended), esc(alt)))
     out.append("  </div>")
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:
@@ -298,6 +315,10 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     out.append("  </div>")
     # blurb
     out.append(sheet_open())
+    if en:
+        short_en = rec.get("card_blurb_en") or ""
+        if short_en:
+            out.append(f'    <p class="blurb-open">{esc(short_en)}</p>')
     out.append(f'    <p class="blurb">{esc(rec.get("blurb_en" if en else "blurb_ar") or rec.get("summary_en" if en else "summary_ar") or "")}</p>')
     if rec.get("pair_note_en" if en else "pair_note_ar"):
         out.append(f'    <p class="pair-note">{esc(rec["pair_note_en" if en else "pair_note_ar"])}</p>')

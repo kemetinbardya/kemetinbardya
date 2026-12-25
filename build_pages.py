@@ -193,16 +193,19 @@ def card(rec):
     cover = rec.get("card_cover") or "assets/cover-thumb.jpg"
     title = rec.get("card_ar") or rec.get("title_ar") or rec["slug"]
     sub = rec.get("card_sub_ar") or rec.get("subtitle_ar") or ""
+    blurb = rec.get("card_blurb_ar") or ""
     alt = rec.get("card_alt_ar") or title
     kicker = rec.get("kicker_ar") or ""
     small, big = _small(cover, 360), _small(cover, 540)
+    cw, ch = rec.get("cover_w") or 720, rec.get("cover_h") or 1080
+    thumb_h = int(round(360 * ch / cw))
     if small and big:
         img = ('<img src="%s" srcset="%s 360w, %s 540w" sizes="(max-width:720px) 208px, 250px" '
-               'width="360" height="540" alt="%s" loading="lazy" decoding="async">'
-               % (small, small, big, esc(alt)))
+               'width="360" height="%d" alt="%s" loading="lazy" decoding="async">'
+               % (small, small, big, thumb_h, esc(alt)))
     elif small:
-        img = ('<img src="%s" width="360" height="540" alt="%s" loading="lazy" decoding="async">'
-               % (small, esc(alt)))
+        img = ('<img src="%s" width="360" height="%d" alt="%s" loading="lazy" decoding="async">'
+               % (small, thumb_h, esc(alt)))
     else:
         img = '<img src="%s" width="400" height="600" alt="%s" loading="lazy" decoding="async">' % (cover, esc(alt))
     en_link = ""
@@ -213,10 +216,12 @@ def card(rec):
       <div class="lib-body">
         <span class="kicker">%s</span>
         <h3><a href="%s.html">%s</a></h3>
-        <p class="lib-sub">%s</p>
+        %s<p class="lib-sub">%s</p>
         <p class="lib-links"><a href="%s.html">اقرأ بالعربية</a>%s</p>
       </div>
-    </article>""" % (slug, img, esc(kicker), slug, esc(title), esc(sub), slug, en_link)
+    </article>""" % (slug, img, esc(kicker), slug, esc(title),
+                     ('<p class="lib-blurb">%s</p>' % esc(blurb)) if blurb else "",
+                     esc(sub), slug, en_link)
 
 
 def update_index(tales):

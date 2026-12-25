@@ -6,7 +6,7 @@
   --ground-hi:#141210;
   --ink:#2B2118;
   --ink-soft:#5A4A3A;
-  --turq:#2A9D8F;
+  --turq:#17807A;
   --turq-dim:#1F7A70;
   --blue:#26558f;
   --cream:#F1E9D9;
@@ -20,7 +20,7 @@
 
 /* ---------- every link, on both papers ---------- */
 
-a{color:#2A9D8F}
+a{color:#17807A}
 a:hover,a:focus-visible{color:#1F7A70}
 
 *{box-sizing:border-box}
@@ -190,7 +190,7 @@ body{
 .orn{
   margin:26px 0 2px;
   text-align:center;
-  color:#2A9D8F;
+  color:#17807A;
   font-size:13px;
   letter-spacing:.9em;
   opacity:.75;
@@ -254,7 +254,7 @@ body{
   margin:34px 6px 6px;
   font-size:clamp(16px,4.4vw,18px);
   font-weight:400;
-  color:#2A9D8F;
+  color:#17807A;
   text-align:center;
 }
 
@@ -356,7 +356,7 @@ body{
   margin-top:6px;
 }
 
-.foot a{color:#2A9D8F;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.3)}
+.foot a{color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.3)}
 
 /* ---------- english edition ---------- */
 
@@ -421,12 +421,12 @@ html[data-theme="paper"] body{
   color:#2B2118;
 }
 
-html[data-theme="paper"] body .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
+html[data-theme="paper"] body .bar a{color:#17807A;border-bottom-color:rgba(20,98,94,.4)}
 html[data-theme="paper"] body .bar a:hover,html[data-theme="paper"] body .bar a:focus-visible{color:#1F7A70;border-bottom-color:rgba(14,76,73,.7)}
-html[data-theme="paper"] body .list-head{color:#2A9D8F}
+html[data-theme="paper"] body .list-head{color:#17807A}
 html[data-theme="paper"] body .foot{color:#5A4A3A}
 html[data-theme="paper"] body .foot .latin{color:#7c9cc4}
-html[data-theme="paper"] body .foot a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.4)}
+html[data-theme="paper"] body .foot a{color:#17807A;border-bottom-color:rgba(20,98,94,.4)}
 html[data-theme="paper"] body .leaf{filter:drop-shadow(0 10px 18px rgba(96,76,46,.22))}
 html[data-theme="paper"] body .cover{filter:drop-shadow(0 14px 22px rgba(96,76,46,.28))}
 
@@ -441,7 +441,7 @@ html[data-theme="paper"]{
 /* text that sits straight on the brown ground */
 body .foot{color:#c0b19a}
 body .foot .latin{color:#7c9cc4}
-body .foot a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.32)}
+body .foot a{color:#17807A;border-bottom-color:rgba(20,98,94,.32)}
 body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
 
 /* ---------- blurb under the title ---------- */
@@ -599,7 +599,7 @@ body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
    a deeper one for anything that has to be read on papyrus. */
 
 :root{
-  --faience:#2A9D8F;
+  --faience:#17807A;
   --faience-deep:#12706b;
   --faience-ink:#0f5c58;
 }
@@ -608,7 +608,7 @@ body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
 .rule{
   width:112px;
   height:1.6px;
-  background:linear-gradient(90deg,rgba(20,98,94,0),#2A9D8F 50%,rgba(20,98,94,0));
+  background:linear-gradient(90deg,rgba(20,98,94,0),#17807A 50%,rgba(20,98,94,0));
   position:relative;
 }
 .rule::after{
@@ -617,7 +617,7 @@ body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
   left:50%;top:50%;
   width:6px;height:6px;
   margin:-3px 0 0 -3px;
-  background:#2A9D8F;
+  background:#17807A;
   transform:rotate(45deg);
   box-shadow:0 0 0 3.5px rgba(246,239,220,.92);
 }
@@ -633,7 +633,7 @@ body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
 }
 
 /* ornaments and section marks */
-.orn{color:#2A9D8F;opacity:.95;letter-spacing:.72em}
+.orn{color:#17807A;opacity:.95;letter-spacing:.72em}
 .orn::before,.orn::after{color:rgba(20,98,94,.45)}
 
 /* small labels on papyrus */
@@ -661,15 +661,15 @@ body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
   display:block;
   width:52px;height:1.4px;
   margin:9px auto 0;
-  background:linear-gradient(90deg,rgba(20,98,94,0),#2A9D8F,rgba(20,98,94,0));
+  background:linear-gradient(90deg,rgba(20,98,94,0),#17807A,rgba(20,98,94,0));
 }
 
 /* on the dark ground, brighter turquoise */
-html[data-theme="paper"] body .bar a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.42)}
+html[data-theme="paper"] body .bar a{color:#17807A;border-bottom-color:rgba(20,98,94,.42)}
 html[data-theme="paper"] body .bar a:hover,html[data-theme="paper"] body .bar a:focus-visible{color:#1F7A70}
-html[data-theme="paper"] body .list-head{color:#2A9D8F}
-html[data-theme="paper"] body .foot a{color:#2A9D8F}
-html[data-theme="paper"] body .foot .latin{color:#2A9D8F}
+html[data-theme="paper"] body .list-head{color:#17807A}
+html[data-theme="paper"] body .foot a{color:#17807A}
+html[data-theme="paper"] body .foot .latin{color:#17807A}
 html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padding-top:22px}
 
 /* =================  the house: hero, sections, editions  ================= */
@@ -726,7 +726,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
   letter-spacing:.34em;
   text-transform:uppercase;
   text-align:center;
-  color:#2A9D8F;
+  color:#17807A;
 }
 .section-head::after{
   content:"";
@@ -766,7 +766,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
   margin-bottom:6px;
   font-size:clamp(12px,3.3vw,13px);
   letter-spacing:.06em;
-  color:#2A9D8F;
+  color:#17807A;
 }
 .tale-card h3{
   margin:0 0 8px;
@@ -784,7 +784,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
 .tale-card .cta{
   display:inline-block;
   font-size:clamp(14px,3.8vw,15.5px);
-  color:#2A9D8F;
+  color:#17807A;
   border-bottom:1px solid rgba(138,212,204,.5);
   padding-bottom:2px;
 }
@@ -812,7 +812,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
   font-size:clamp(11.5px,3.2vw,12.5px);
   letter-spacing:.24em;
   text-transform:uppercase;
-  color:#2A9D8F;
+  color:#17807A;
   text-align:center;
 }
 .edition-blurb{
@@ -836,7 +836,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
 }
 .edition-dl-label{
   font-size:clamp(15px,4.1vw,16.5px);
-  color:#2A9D8F;
+  color:#17807A;
   border-bottom:1px solid transparent;
   align-self:flex-start;
   transition:color .15s ease,border-color .15s ease;
@@ -860,7 +860,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
   color:#2B2118;
 }
 .leaf--papyrus p,.leaf--papyrus .lede{color:#2B2118}
-.leaf--papyrus .orn{color:#2A9D8F}
+.leaf--papyrus .orn{color:#17807A}
 .leaf--papyrus .mark{color:#2B2118}
 .leaf--alt{border-top:0}
 .lang-head{
@@ -868,7 +868,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
   font-size:clamp(12px,3.4vw,14px);
   letter-spacing:.16em;
   text-transform:uppercase;
-  color:#2A9D8F;
+  color:#17807A;
   margin:0 0 1.1em;
   text-align:center;
 }
@@ -887,7 +887,7 @@ html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padd
 .lang-switch button{
   background:none;border:0;border-bottom:1px solid transparent;
   font:inherit;font-size:13px;letter-spacing:.05em;
-  color:#2A9D8F;padding:2px 1px 3px;cursor:pointer;
+  color:#17807A;padding:2px 1px 3px;cursor:pointer;
 }
 .lang-switch button.is-on{color:#1F7A70;border-bottom-color:#1F7A70}
 .lang-switch button:focus-visible{outline:2px solid #1F7A70;outline-offset:3px}
@@ -1039,12 +1039,12 @@ html[data-theme="paper"] body .tale-sheet.leaf{filter:none}
   color:rgba(43,33,24,.95);
 }
 .sheet p:last-child{margin-bottom:0}
-.sheet a{color:#2A9D8F}
+.sheet a{color:#17807A}
 .sheet a:hover,.sheet a:focus-visible{color:#1F7A70}
 .sheet .logo{display:block;margin:0 auto .6em}
 .sheet .title-line,.sheet .tale-name,.sheet .tale-sub,.sheet .tale-meta{text-align:center}
 .sheet .pair-note{color:rgba(43,33,24,.82);text-align:center}
-.sheet .pair a{color:#2A9D8F;border-bottom-color:rgba(20,98,94,.45)}
+.sheet .pair a{color:#17807A;border-bottom-color:rgba(20,98,94,.45)}
 .sheet .pair-label{color:#2B2118}
 .sheet .pair-size{color:rgba(43,33,24,.72)}
 .sheet .blurb{text-align:center;font-size:clamp(20px,5.4vw,22px);line-height:2}
@@ -1081,7 +1081,7 @@ html[data-theme="paper"] body .tale-sheet.leaf{filter:none}
 .chapter-list li{border-top:1px solid rgba(43,33,24,.22)}
 .chapter-list li:first-child{border-top:0}
 .chapter-list a{display:flex;gap:14px;align-items:baseline;padding:14px 0;text-decoration:none}
-.ch-no{font-family:'Amiri',Georgia,serif;font-size:15px;min-width:1.7em;color:#2A9D8F}
+.ch-no{font-family:'Amiri',Georgia,serif;font-size:15px;min-width:1.7em;color:#17807A}
 .ch-name{display:block;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(17px,4.7vw,19px);color:#2B2118;line-height:1.6}
 .ch-first{display:block;font-size:clamp(14px,3.9vw,15.5px);line-height:1.8;color:rgba(43,33,24,.74);margin-top:.3em}
 
@@ -1092,11 +1092,11 @@ html[data-theme="paper"] body .tale-sheet.leaf{filter:none}
 /* pager, on the dark ground between sheets */
 .pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 2px 30px;font-size:15px}
 .pager a{color:var(--turq);text-decoration:none;padding:12px 2px;letter-spacing:.03em}
-.pager a:hover{color:#2A9D8F}
+.pager a:hover{color:#17807A}
 .pager a:focus-visible{outline:2px solid var(--turq-dim);outline-offset:3px}
 
 /* the language switch is a link now */
-.bar .lang-switch-link{color:#2A9D8F;text-decoration:none;border-bottom:1px solid transparent}
+.bar .lang-switch-link{color:#17807A;text-decoration:none;border-bottom:1px solid transparent}
 .bar .lang-switch-link:hover{border-bottom-color:#1F7A70}
 
 /* English sheets read in the Latin serif */
@@ -1119,7 +1119,7 @@ body[data-lang="en"] .sheet .tale-sub{font-size:clamp(16px,4.4vw,18px)}
   text-decoration:none;
   border-bottom:1px solid rgba(20,98,94,.45);
 }
-.tale-card-wrap .cta--en:hover{color:#2A9D8F}
+.tale-card-wrap .cta--en:hover{color:#17807A}
 
 /* ---------- a plate inside its chapter: part of the sheet, not a picture on it ---------- */
 .sheet{
@@ -1181,18 +1181,18 @@ html:not([data-theme="paper"]) .lang-switch button.is-on{color:#f4ecd9}
   margin:0;
   border:0;
   background:transparent;
-  color:#2A9D8F;
+  color:#17807A;
   cursor:pointer;
   -webkit-appearance:none;
   appearance:none;
 }
-.theme-switch button[aria-pressed="true"]{background:#2A9D8F;color:#12211f}
+.theme-switch button[aria-pressed="true"]{background:#17807A;color:#12211f}
 .theme-switch button:focus-visible{outline:2px solid #1F7A70;outline-offset:-3px}
 
 /* ---------- coming back to a tale: where you stopped ---------- */
 .resume{margin:0 0 clamp(16px,4vw,20px);text-align:center}
 .resume[hidden]{display:none}
-.resume a{display:inline-block;font-size:clamp(14px,3.7vw,15.5px);color:#2A9D8F;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:3px;transition:color .15s ease,border-color .15s ease}
+.resume a{display:inline-block;font-size:clamp(14px,3.7vw,15.5px);color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:3px;transition:color .15s ease,border-color .15s ease}
 .resume a:hover,.resume a:focus-visible{color:#1F7A70;border-bottom-color:#1F7A70}
 .resume-word{opacity:.72}
 .chapter-list li.is-last .ch-name{color:#1F7A70}
@@ -1202,7 +1202,7 @@ html[data-theme="paper"]{color-scheme:light}
 
 /* ---------- the last page of a tale: one quiet way to pass it on ---------- */
 .share{margin:2px 0 6px;text-align:center}
-.share a{display:inline-block;font-size:clamp(14px,3.7vw,15px);color:#2A9D8F;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.4);padding-bottom:3px;transition:color .15s ease,border-bottom-color .15s ease}
+.share a{display:inline-block;font-size:clamp(14px,3.7vw,15px);color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.4);padding-bottom:3px;transition:color .15s ease,border-bottom-color .15s ease}
 .share a:hover,.share a:focus-visible{color:#1F7A70;border-bottom-color:#1F7A70}
 
 
@@ -1218,7 +1218,7 @@ html[data-theme="paper"]{color-scheme:light}
 @media (min-width:720px){.lib-cover{width:min(100%,250px)}}
 .lib-cover img{display:block;width:100%;height:auto}
 .lib-body{display:flex;flex-direction:column;flex:1 1 auto;text-align:center}
-.lib-body .kicker{display:block;margin-bottom:6px;font-size:clamp(12px,3.3vw,13px);letter-spacing:.06em;color:#2A9D8F}
+.lib-body .kicker{display:block;margin-bottom:6px;font-size:clamp(12px,3.3vw,13px);letter-spacing:.06em;color:#17807A}
 .lib-body h3{margin:0 0 8px;font-size:clamp(23px,6.2vw,29px);font-weight:700;line-height:1.28;color:#f4ecdc}
 .lib-body h3 a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
 .lib-body h3 a:hover,.lib-body h3 a:focus-visible{border-bottom-color:currentColor}
@@ -1286,3 +1286,122 @@ body[data-lang="en"] .sig-line{letter-spacing:.005em}
 
 /* the plate that belongs to the cover sits on the book's own page */
 .cover--plate{margin-top:0}
+
+/* ============================================================
+   the reading page is the book's own page
+   ------------------------------------------------------------
+   Her printed page is one sheet of papyrus: the chapter number
+   small at the top, the tale's name larger and heavier under it,
+   then the text, all of it centred on the sheet. The paper here
+   is taken from a text page of the printed book, and Mirza is
+   the face the book is set in.
+   ============================================================ */
+
+html body:has(main.reading){
+  background-color:#EFE3CB;
+  background-image:image-set(url(../book-paper.webp) type("image/webp"),
+                             url(../book-paper.jpg) type("image/jpeg"));
+  background-size:auto;
+  background-position:center top;
+  background-repeat:repeat;
+  color:#2B1A0D;
+}
+
+/* the switch belongs to the site's paper, not to the book's page */
+html body:has(main.reading) .theme-row{display:none}
+
+html body:has(main.reading) .sheet{
+  background:none;
+  padding:0;
+  margin:clamp(18px,4vw,30px) auto clamp(24px,5vw,40px);
+  max-width:26em;
+  color:#2B1A0D;
+}
+html body:has(main.reading) .sheet .tear{display:none}
+
+/* the chapter number, then the tale's name, then the text */
+html body:has(main.reading) .chapter-title{
+  font-family:'Mirza','Amiri',Georgia,serif;
+  font-weight:400;
+  font-size:clamp(15px,4.1vw,18px);
+  line-height:2;
+  letter-spacing:.01em;
+  text-align:center;
+  color:rgba(43,26,13,.86);
+  margin:0 0 .1em;
+}
+html body:has(main.reading) .chapter-title .ch-title{
+  display:block;
+  font-weight:700;
+  font-size:clamp(31px,8.6vw,43px);
+  line-height:1.7;
+  color:#2B1A0D;
+  margin:.1em 0 1.1em;
+}
+html body:has(main.reading) .chapter-count,
+html body:has(main.reading) .progress{display:none}
+
+html body:has(main.reading) .sheet p{
+  font-family:'Mirza','Amiri',Georgia,serif;
+  font-size:clamp(21px,6vw,25px);
+  line-height:2.2;
+  text-align:center;
+  text-justify:auto;
+  word-spacing:.06em;
+  color:#2B1A0D;
+  margin:0 0 1.35em;
+}
+html body:has(main.reading) .sheet p:last-child{margin-bottom:0}
+
+/* a plate is part of the page, so it keeps the page's own width */
+html body:has(main.reading) .sheet .plate{margin:2.2em 0 1.4em}
+
+/* the English edition reads in the Latin serif, set to the left */
+html body:has(main.reading)[data-lang="en"] .chapter-title,
+html body:has(main.reading)[data-lang="en"] .chapter-title .ch-title{
+  font-family:'Playfair Display',Georgia,serif;
+}
+html body:has(main.reading)[data-lang="en"] .chapter-title{font-weight:500;letter-spacing:.05em}
+html body:has(main.reading)[data-lang="en"] .chapter-title .ch-title{font-weight:600;letter-spacing:0}
+html body:has(main.reading)[data-lang="en"] .sheet p{
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:500;
+  font-size:clamp(19px,5vw,21px);
+  line-height:2.05;
+  text-align:left;
+  word-spacing:normal;
+  letter-spacing:.002em;
+  color:rgba(43,26,13,.95);
+}
+
+/* the way on, and the signature under it, sit on the same paper */
+html body:has(main.reading) .pager{margin:26px auto 34px;max-width:26em}
+html body:has(main.reading) .pager a{color:#17807A}
+html body:has(main.reading) .pager a:hover,
+html body:has(main.reading) .pager a:focus-visible{color:#0F5F5A}
+html body:has(main.reading) .foot{color:#6B5236;border-top:1px solid rgba(107,82,54,.28)}
+html body:has(main.reading) .foot a{color:#17807A}
+html body:has(main.reading) .foot .latin{color:#17807A}
+html body:has(main.reading) .bar a{color:#17807A;border-bottom-color:rgba(23,128,122,.4)}
+html body:has(main.reading) .bar a:hover,
+html body:has(main.reading) .bar a:focus-visible{color:#0F5F5A;border-bottom-color:rgba(15,95,90,.7)}
+html body:has(main.reading) .share a{color:#17807A}
+html body:has(main.reading) .share a:hover{color:#0F5F5A}
+
+/* --- library card blurb: the opening line, above the descriptive line --- */
+.lib-blurb{
+  margin:0 auto 12px;
+  max-width:30ch;
+  font-size:clamp(15.5px,4.15vw,17.5px);
+  line-height:1.92;
+  color:#e2d5bd;
+}
+html[data-theme="paper"] body .lib-blurb{color:#4a3a2a}
+/* --- the same opening line at the top of the English book page --- */
+.blurb-open{
+  margin:0 0 14px;
+  font-size:clamp(18px,4.7vw,20px);
+  line-height:1.95;
+  color:#f0e6d2;
+}
+html[data-theme="paper"] body .blurb-open{color:#3a2c1f}
