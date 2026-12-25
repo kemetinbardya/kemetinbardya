@@ -62,38 +62,38 @@
   ],
   "2": [
    {
-    "src": "assets/plates/atum-plate-06.jpg",
-    "after": 3,
-    "w": 993,
-    "h": 1501,
-    "paper": "230,218,196"
-   },
-   {
     "src": "assets/plates/atum-plate-07.jpg",
-    "after": 8,
+    "after": 1,
     "w": 975,
     "h": 1483,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-08.jpg",
-    "after": 15,
+    "after": 8,
     "w": 975,
     "h": 1487,
     "paper": "230,218,196"
    },
    {
-    "src": "assets/plates/atum-plate-09.jpg",
-    "after": 30,
-    "w": 902,
-    "h": 1409,
+    "src": "assets/plates/atum-plate-06.jpg",
+    "after": 13,
+    "w": 993,
+    "h": 1501,
     "paper": "230,218,196"
    },
    {
     "src": "assets/plates/atum-plate-10.jpg",
-    "after": 30,
+    "after": 19,
     "w": 988,
     "h": 1495,
+    "paper": "230,218,196"
+   },
+   {
+    "src": "assets/plates/atum-plate-09.jpg",
+    "after": 22,
+    "w": 902,
+    "h": 1409,
     "paper": "230,218,196"
    }
   ],
@@ -339,10 +339,6 @@
   ],
   "2": [
    {
-    "ar": "أتوم مطويّ في البيضة",
-    "en": "Atum curled inside the egg"
-   },
-   {
     "ar": "البيضة في الماء",
     "en": "The egg in the water"
    },
@@ -351,12 +347,16 @@
     "en": "Atum inside the egg in the dark"
    },
    {
-    "ar": "أتوم يخرج من قشرة البيضة",
-    "en": "Atum stepping out of the eggshell"
+    "ar": "أتوم مطويّ في البيضة",
+    "en": "Atum curled inside the egg"
    },
    {
     "ar": "البيضة تنفتح من الداخل",
     "en": "The egg opening from within"
+   },
+   {
+    "ar": "أتوم يخرج من قشرة البيضة",
+    "en": "Atum stepping out of the eggshell"
    }
   ],
   "3": [
