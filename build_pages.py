@@ -339,7 +339,9 @@ def main():
             name = os.path.basename(path)
             if re.match(r"^[a-z0-9-]+(-en)?\.html$", name) and name not in known:
                 if name in ("index.html", "about.html", "about-en.html", "firsts.html",
-                            "firsts-en.html", "admin.html", "404.html"):
+                            "firsts-en.html", "admin.html", "404.html",
+                                "hymns.html", "hymns-en.html",
+                                "downloads.html", "downloads-en.html"):
                     continue
                 os.remove(path)
                 print("  pruned", name)
