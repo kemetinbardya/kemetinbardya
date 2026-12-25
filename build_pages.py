@@ -210,14 +210,14 @@ def card(rec):
         img = '<img src="%s" width="400" height="600" alt="%s" loading="lazy" decoding="async">' % (cover, esc(alt))
     en_link = ""
     if os.path.exists(os.path.join(HERE, slug + "-en.html")):
-        en_link = ('<a href="%s-en.html" hreflang="en" lang="en">English</a>' % slug)
+        en_link = ('\n        <p class="lib-links"><a href="%s-en.html" hreflang="en" lang="en">English</a></p>' % slug)
     return """    <article class="lib-card">
       <a class="lib-cover" href="%s.html" tabindex="-1" aria-hidden="true">%s</a>
       <div class="lib-body">
         <span class="kicker">%s</span>
         <h3><a href="%s.html">%s</a></h3>
         %s<p class="lib-sub">%s</p>
-        <p class="lib-links"><a href="%s.html">اقرأ بالعربية</a>%s</p>
+        <p class="lib-actions"><a class="lib-btn" href="%s.html">اقرأ</a><a class="lib-btn lib-btn--dl" href="downloads.html">نزّل</a></p>%s
       </div>
     </article>""" % (slug, img, esc(kicker), slug, esc(title),
                      ('<p class="lib-blurb">%s</p>' % esc(blurb)) if blurb else "",
@@ -265,7 +265,10 @@ def update_sitemap(tales):
         out.append("  </url>")
         return "\n".join(out)
 
-    blocks = [block(SITE, "1.0")]
+    blocks = [block(SITE, "1.0",
+                    (("ar", SITE), ("en", SITE + "index-en.html")))]
+    blocks.append(block(SITE + "index-en.html", "1.0",
+                        (("ar", SITE), ("en", SITE + "index-en.html"))))
     blocks.append(block(SITE + "firsts.html", "0.7",
                         (("ar", SITE + "firsts.html"), ("en", SITE + "firsts-en.html"))))
     blocks.append(block(SITE + "firsts-en.html", "0.7",
@@ -341,7 +344,8 @@ def main():
                 if name in ("index.html", "about.html", "about-en.html", "firsts.html",
                             "firsts-en.html", "admin.html", "404.html",
                                 "hymns.html", "hymns-en.html",
-                                "downloads.html", "downloads-en.html"):
+                                "downloads.html", "downloads-en.html",
+                                "index-en.html"):
                     continue
                 os.remove(path)
                 print("  pruned", name)

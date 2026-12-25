@@ -6,6 +6,18 @@
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/index-en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/index-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/"/>
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/firsts.html</loc>
@@ -42,312 +54,6 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/about-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/about.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/01.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/01.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/01.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/01.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/02.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/02.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/02.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/02.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/03.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/03.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/03.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/03.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/04.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/04.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/04.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/04.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/05.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/05.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/05.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/05.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/06.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/06.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/06.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/06.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/07.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/07.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/07.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/07.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/08.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/08.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/08.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/08.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/09.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/09.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/09.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/09.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/10.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/10.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/10.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/10.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/11.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/11.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/11.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/11.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/12.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/12.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/12.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/12.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/13.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/13.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/13.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/13.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/14.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/14.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/14.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/14.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/15.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/15.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/15.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/15.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/16.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/16.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/16.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/16.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/atum.html</loc>
@@ -816,5 +522,311 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/atum/25.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/atum-en/25.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/atum/25.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/01.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/01.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/01.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/01.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/01.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/02.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/02.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/02.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/02.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/02.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/03.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/03.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/03.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/03.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/03.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/04.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/04.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/04.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/04.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/04.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/05.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/05.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/05.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/05.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/05.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/06.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/06.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/06.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/06.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/06.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/07.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/07.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/07.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/08.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/08.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/08.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/08.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/08.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/09.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/09.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/09.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/09.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/09.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/10.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/10.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/10.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/10.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/10.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/11.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/11.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/11.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/12.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/12.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/12.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/12.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/12.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/13.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/13.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/13.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/13.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/13.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/14.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/14.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/14.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/14.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/14.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/15.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/15.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/15.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/15.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/15.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun/16.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/16.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/nun-en/16.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/nun-en/16.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/nun/16.html"/>
   </url>
 </urlset>
