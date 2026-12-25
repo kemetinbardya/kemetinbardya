@@ -91,6 +91,16 @@ def remember_js(slug, lang, n):
             'JSON.stringify({n:%d}));}catch(e){}})();</script>' % (slug, lang, n))
 
 
+def _asset_v(path):
+    """Short content hash for cache-busting generated image URLs."""
+    import hashlib
+    try:
+        with open(path, "rb") as fh:
+            return hashlib.md5(fh.read(65536)).hexdigest()[:8]
+    except Exception:
+        return "1"
+
+
 def sheet_open(cls="sheet"):
     return (f'<div class="{cls}">'
             '<i class="tear tear-t" aria-hidden="true"></i>'
@@ -202,8 +212,8 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
             if after == i and src:
                 blended = src.rsplit(".", 1)[0] + "-sheet.webp"
                 style = ' style="--pp:%s"' % esc(pp) if pp else ""
-                out.append('    <figure class="plate"%s><img src="../%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></figure>'
-                           % (style, esc(blended), pw, ph, esc(alt)))
+                out.append('    <figure class="plate"%s><img src="../%s?v=%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></figure>'
+                           % (style, esc(blended), _asset_v(blended), pw, ph, esc(alt)))
     out.append("  </div>")
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:

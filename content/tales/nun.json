@@ -47,42 +47,58 @@
  "chapter_plates": {
   "1": [
    {
-    "src": "assets/plates/plate-1.jpg",
+    "src": "assets/plates/plate-1.jpg?v=2",
     "after": 2,
     "w": 1284,
     "h": 1925
    },
    {
-    "src": "assets/plates/plate-2.jpg",
+    "src": "assets/plates/plate-2.jpg?v=2",
     "after": 3,
     "w": 1284,
     "h": 1925
    },
    {
-    "src": "assets/plates/plate-3.jpg",
+    "src": "assets/plates/plate-3.jpg?v=2",
     "after": 4,
     "w": 1284,
     "h": 1925
    }
   ],
   "7": [
-   "assets/plates/plate-4.jpg"
+   {
+    "src": "assets/plates/plate-4.jpg?v=2",
+    "w": 1284,
+    "h": 1925
+   }
   ],
   "8": [
    {
-    "src": "assets/plates/plate-5.jpg",
+    "src": "assets/plates/plate-5.jpg?v=2",
     "w": 1284,
     "h": 1925
    }
   ],
   "9": [
-   "assets/plates/plate-6.jpg"
+   {
+    "src": "assets/plates/plate-6.jpg?v=2",
+    "w": 1284,
+    "h": 1925
+   }
   ],
   "10": [
-   "assets/plates/plate-7.jpg"
+   {
+    "src": "assets/plates/plate-7.jpg?v=2",
+    "w": 1284,
+    "h": 1925
+   }
   ],
   "11": [
-   "assets/plates/plate-8.jpg"
+   {
+    "src": "assets/plates/plate-8.jpg?v=2",
+    "w": 1284,
+    "h": 1925
+   }
   ]
  },
  "chapter_plate_alts": {
