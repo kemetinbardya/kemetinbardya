@@ -247,15 +247,46 @@ def _lastmod(path):
         return TODAY
 
 
+PLATE_RE = re.compile(r'<img[^>]+src="([^"]*assets/plates/[^"]+)"[^>]*>')
+
+def page_images(rel):
+    """The plates a page actually shows, with the alt text that page already gives them."""
+    path = os.path.join(HERE, rel)
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        s = fh.read()
+    out, seen = [], set()
+    for m in PLATE_RE.finditer(s):
+        src = m.group(1).split("?")[0]
+        while src.startswith("../"):
+            src = src[3:]
+        src = src.lstrip("./")
+        if not src or src in seen:
+            continue
+        seen.add(src)
+        alt = re.search(r'alt="([^"]*)"', m.group(0))
+        out.append((SITE + src, html.unescape(alt.group(1)) if alt else ""))
+    return out
+
+
 def update_sitemap(tales):
     """Every real page, with its true language pair, and a lastmod that means something."""
     path = os.path.join(HERE, "sitemap.xml")
 
-    def block(loc, prio, pair=None):
+    def block(loc, prio, pair=None, images=None):
         rel = loc[len(SITE):] or "index.html"
         lm = _lastmod(os.path.join(HERE, rel))
-        out = ["  <url>", "    <loc>%s</loc>" % loc,
-               "    <lastmod>%s</lastmod>" % lm,
+        out = ["  <url>", "    <loc>%s</loc>" % loc]
+        if images is None:
+            images = page_images(rel)
+        for src, alt in images:
+            out.append("    <image:image>")
+            out.append("      <image:loc>%s</image:loc>" % src)
+            if alt:
+                out.append("      <image:title>%s</image:title>" % esc(alt))
+            out.append("    </image:image>")
+        out += ["    <lastmod>%s</lastmod>" % lm,
                "    <changefreq>monthly</changefreq>",
                "    <priority>%s</priority>" % prio]
         if pair:
@@ -306,7 +337,8 @@ def update_sitemap(tales):
 
     new = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
-           '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+           '        xmlns:xhtml="http://www.w3.org/1999/xhtml"\n'
+           '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
            + "\n".join(blocks) + "\n</urlset>\n")
     with open(path, encoding="utf-8") as fh:
         s = fh.read()
