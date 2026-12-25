@@ -165,6 +165,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append(sheet_open())
     head_inner = esc(label)
     if ch_name:
+        head_inner += '<span class="ch-rule" aria-hidden="true"></span>'
         head_inner += f'<span class="ch-title">{esc(ch_name)}</span>'
     out.append(f'    <h1 class="chapter-title">{head_inner}<span class="chapter-count">{count}</span></h1>')
     out.append(progress_bar(n, total, lang))
