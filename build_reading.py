@@ -188,19 +188,21 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
             after = len(paras) - 1 if after is None else max(0, min(int(after), len(paras) - 1))
             pw = int(item.get("w") or pw)
             ph = int(item.get("h") or ph)
+        pp = item.get("paper") if not isinstance(item, str) else None
         a = raw_alts[k] if k < len(raw_alts) else {}
         a = (a.get("en") if lang == "en" else a.get("ar")) or (
             "Plate for this chapter" if lang == "en" else "لوحة الفصل")
-        plates.append((after, src, a, pw, ph))
+        plates.append((after, src, a, pw, ph, pp))
     verse = ch.get("verse")
     pcls = ' class="v"' if verse else ''
     for i, p in enumerate(paras):
         out.append('    <p%s>%s</p>' % (pcls, esc(p)))
-        for after, src, alt, pw, ph in plates:
+        for after, src, alt, pw, ph, pp in plates:
             if after == i and src:
                 blended = src.rsplit(".", 1)[0] + "-sheet.webp"
-                out.append('    <figure class="plate"><img src="../%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></figure>'
-                           % (esc(blended), pw, ph, esc(alt)))
+                style = ' style="--pp:%s"' % esc(pp) if pp else ""
+                out.append('    <figure class="plate"%s><img src="../%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></figure>'
+                           % (style, esc(blended), pw, ph, esc(alt)))
     out.append("  </div>")
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:

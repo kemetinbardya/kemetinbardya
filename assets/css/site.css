@@ -1425,3 +1425,45 @@ html body[data-book="atum"]:has(main.reading) .ch-rule::after{
 }
 .btn-dl:hover,.btn-dl:focus-visible{border-color:#17807A;background:rgba(23,128,122,.10)}
 .dl-size{opacity:.62;font-size:12.5px;margin-inline-start:.5em}
+
+/* ---------- Atum: the plate is the page itself, edge to edge ---------- */
+html body[data-book="atum"]:has(main.reading){overflow-x:hidden}
+html body[data-book="atum"]:has(main.reading) .sheet .plate{
+  width:100vw;
+  margin:1.9em 0 1.5em;
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+  padding:0;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:none;
+  position:relative;
+}
+html body[data-book="atum"]:has(main.reading) .sheet .plate img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:none;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  filter:none;
+}
+html body[data-book="atum"]:has(main.reading) .sheet .plate::before,
+html body[data-book="atum"]:has(main.reading) .sheet .plate::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  height:clamp(80px,13vw,180px);
+  pointer-events:none;
+}
+html body[data-book="atum"]:has(main.reading) .sheet .plate::before{
+  bottom:100%;
+  background:linear-gradient(to bottom, rgba(var(--pp,230,218,196),0), rgba(var(--pp,230,218,196),1));
+}
+html body[data-book="atum"]:has(main.reading) .sheet .plate::after{
+  top:100%;
+  background:linear-gradient(to top, rgba(var(--pp,230,218,196),0), rgba(var(--pp,230,218,196),1));
+}
