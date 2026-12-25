@@ -564,7 +564,8 @@ function taleHtml(r, first) {
     + 'function set(l){b.setAttribute("data-lang",l);b.setAttribute("dir",l==="ar"?"rtl":"ltr");b.setAttribute("lang",l);'
     + 'btns.forEach(function(x){x.classList.toggle("is-on",x.getAttribute("data-set-lang")===l);});window.scrollTo({top:0,behavior:"instant"});}'
     + 'btns.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-set-lang"));});});'
-    + 'set(b.getAttribute("data-lang")||"ar");})();<\/script>\n  <script src="assets/lang.js" defer></script>
+    + 'set(b.getAttribute("data-lang")||"ar");})();<\/script>\n
+  <script src="assets/lang.js" defer></script>
 </body>\n</html>\n';
 }
 
