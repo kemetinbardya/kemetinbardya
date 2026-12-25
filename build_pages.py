@@ -277,6 +277,14 @@ def update_sitemap(tales):
                         (("ar", SITE + "about.html"), ("en", SITE + "about-en.html"))))
     blocks.append(block(SITE + "about-en.html", "0.6",
                         (("ar", SITE + "about.html"), ("en", SITE + "about-en.html"))))
+    blocks.append(block(SITE + "downloads.html", "0.6",
+                        (("ar", SITE + "downloads.html"), ("en", SITE + "downloads-en.html"))))
+    blocks.append(block(SITE + "downloads-en.html", "0.6",
+                        (("ar", SITE + "downloads.html"), ("en", SITE + "downloads-en.html"))))
+    blocks.append(block(SITE + "hymns.html", "0.5",
+                        (("ar", SITE + "hymns.html"), ("en", SITE + "hymns-en.html"))))
+    blocks.append(block(SITE + "hymns-en.html", "0.5",
+                        (("ar", SITE + "hymns.html"), ("en", SITE + "hymns-en.html"))))
     for t in tales:
         pair = (("ar", SITE + t["slug"] + ".html"), ("en", SITE + t["slug"] + "-en.html"))
         blocks.append(block(pair[0][1], "0.9", pair))

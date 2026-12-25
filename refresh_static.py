@@ -28,6 +28,18 @@ PAGES = {
     "firsts-en.html": dict(lang="en", canon=SITE + "firsts-en.html", alt="firsts.html", alt_lang="ar",
                            share="assets/share/og-site-en.jpg", og_type="website",
                            switch=False, theme="paper", kind="collection"),
+    "downloads.html": dict(lang="ar", canon=SITE + "downloads.html", alt="downloads-en.html", alt_lang="en",
+                          share="assets/share/og-site-ar.jpg", og_type="website",
+                          switch=False, theme="brown", kind="collection"),
+    "downloads-en.html": dict(lang="en", canon=SITE + "downloads-en.html", alt="downloads.html", alt_lang="ar",
+                              share="assets/share/og-site-en.jpg", og_type="website",
+                              switch=False, theme="brown", kind="collection"),
+    "hymns.html": dict(lang="ar", canon=SITE + "hymns.html", alt="hymns-en.html", alt_lang="en",
+                       share="assets/share/og-site-ar.jpg", og_type="website",
+                       switch=False, theme="brown", kind="collection"),
+    "hymns-en.html": dict(lang="en", canon=SITE + "hymns-en.html", alt="hymns.html", alt_lang="ar",
+                          share="assets/share/og-site-en.jpg", og_type="website",
+                          switch=False, theme="brown", kind="collection"),
 }
 
 
