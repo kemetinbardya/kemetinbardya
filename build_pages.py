@@ -217,11 +217,11 @@ def card(rec):
         <span class="kicker">%s</span>
         <h3><a href="%s.html">%s</a></h3>
         %s<p class="lib-sub">%s</p>
-        <p class="lib-actions"><a class="lib-btn" href="%s.html">اقرأ</a><a class="lib-btn lib-btn--dl" href="downloads.html">نزّل</a></p>%s
+        <p class="lib-actions"><a class="lib-btn" href="%s.html">اقرأ</a><a class="lib-btn lib-btn--dl" href="%s.html#download">نزّل</a></p>%s
       </div>
     </article>""" % (slug, img, esc(kicker), slug, esc(title),
                      ('<p class="lib-blurb">%s</p>' % esc(blurb)) if blurb else "",
-                     esc(sub), slug, en_link)
+                     esc(sub), slug, slug, en_link)
 
 
 def update_index(tales):

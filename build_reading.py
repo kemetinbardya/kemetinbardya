@@ -376,12 +376,58 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
         if note:
             out.append(f'    <p>{esc(note)}</p>')
         out.append("  </div>")
+    out.extend(downloads_sheet(rec, en))
     out.append(footer(lang, up, rec))
     out.append("</div>")
     out.append(THEME_JS)
     out.append(resume_js(slug, lang))
     out.append("</body>\n</html>")
     return "\n".join(out)
+
+
+
+def _pdf_pages(path):
+    """How many pages a PDF has, read from the file itself."""
+    import re
+    try:
+        data = open(path, 'rb').read()
+        n = len(re.findall(rb'/Type\s*/Page[^s]', data))
+        if n:
+            return n
+    except OSError:
+        pass
+    return None
+
+
+def downloads_sheet(rec, en):
+    """The book as a file: both editions, with pages and weight."""
+    rows = []
+    for code in ('ar', 'en'):
+        rel = rec.get('pdf_' + code) or ''
+        if not rel or not os.path.exists(os.path.join(HERE, rel)):
+            continue
+        pages = _pdf_pages(os.path.join(HERE, rel))
+        mb = os.path.getsize(os.path.join(HERE, rel)) / 1000000.0
+        raw = '%.1f' % mb
+        weight = (raw + ' MB') if en else (''.join(AR_DIGITS[int(c)] if c.isdigit() else ('\u066b' if c == '.' else c) for c in raw) + ' ميجا')
+        count = (('%d pages' % pages) if pages else '') if en else (('%s صفحة' % arnum(pages)) if pages else '')
+        edition = ('English' if code == 'en' else 'Arabic') if en else ('الإنجليزية' if code == 'en' else 'العربية')
+        meta = ' · '.join(x for x in (count, weight) if x)
+        rows.append('      <li><a href="%s" download><span class="dl-title">%s — %s</span>'
+                    '<span class="dl-size">%s</span></a></li>'
+                    % (esc(rel), esc(rec.get('title_en' if en else 'title_ar') or ''), esc(edition), esc(meta)))
+    if not rows:
+        return []
+    out = [sheet_open()]
+    out.append('    <h2 class="sheet-head" id="download">%s</h2>' % ('Download' if en else 'نزّل'))
+    out.append('    <p class="dl-note">%s</p>' % (
+        'The whole book as a PDF, in both editions.' if en
+        else 'الكتاب كامل PDF، بالنسختين.'))
+    out.append('    <ul class="dl-list">')
+    out.extend(rows)
+    out.append('    </ul>')
+    out.append('  </div>')
+    return out
 
 
 def resume_js(slug, lang):
