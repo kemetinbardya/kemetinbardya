@@ -323,6 +323,14 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     out.append(f'    <p class="blurb">{esc(rec.get("blurb_en" if en else "blurb_ar") or rec.get("summary_en" if en else "summary_ar") or "")}</p>')
     if rec.get("pair_note_en" if en else "pair_note_ar"):
         out.append(f'    <p class="pair-note">{esc(rec["pair_note_en" if en else "pair_note_ar"])}</p>')
+    # the book as a PDF, when the file is in the repo
+    pdf = rec.get("pdf_en" if en else "pdf_ar") or ""
+    if pdf and os.path.exists(os.path.join(HERE, pdf)):
+        kb = os.path.getsize(os.path.join(HERE, pdf)) // 1024
+        size = ("%d MB" % round(kb / 1024)) if kb >= 1024 else ("%d KB" % kb)
+        label = ("Download the book as a PDF" if en else "حمّل الكتاب PDF")
+        out.append('    <p class="dl"><a class="btn-dl" href="%s" download>%s <span class="dl-size">%s</span></a></p>'
+                   % (esc(pdf), esc(label), esc(size)))
     out.append("  </div>")
     # the plate that belongs to the cover
     front = rec.get("front_plate")

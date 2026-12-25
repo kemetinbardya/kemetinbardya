@@ -1415,3 +1415,13 @@ html body[data-book="atum"]:has(main.reading) .ch-rule::after{
   content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;
   margin:-3px 0 0 -3px;background:rgba(43,26,13,.42);transform:rotate(45deg);
 }
+
+/* the book as a PDF */
+.dl{margin:22px 0 4px;text-align:center}
+.btn-dl{
+  display:inline-block;padding:11px 22px;border:1px solid rgba(20,98,94,.55);
+  border-radius:999px;color:#17807A;text-decoration:none;font-size:15px;
+  line-height:1.4;background:rgba(255,255,255,.28);
+}
+.btn-dl:hover,.btn-dl:focus-visible{border-color:#17807A;background:rgba(23,128,122,.10)}
+.dl-size{opacity:.62;font-size:12.5px;margin-inline-start:.5em}

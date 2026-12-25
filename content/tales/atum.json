@@ -36,5 +36,7 @@
  "card_blurb_ar": "خرج من الماء ووقف على أول أرض. لم يكن له أب ولا أم، ولم يكن هناك من يراه.",
  "card_blurb_en": "He came out of the water and stood on the first land. He had no father and no mother, and there was no one to see him.",
  "card_alt_ar": "غلاف كتاب أتوم الذي خلق نفسه",
- "card_cover": "assets/img/atum-cover-720.jpg"
+ "card_cover": "assets/img/atum-cover-720.jpg",
+ "pdf_ar": "assets/books/atum-ar.pdf",
+ "pdf_en": "assets/books/atum-en.pdf"
 }
