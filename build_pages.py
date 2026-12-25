@@ -175,42 +175,49 @@ set(b.getAttribute("data-lang")||"ar");})();</script>
                       extra_leaf(rec, "ar"), extra_leaf(rec, "en"),
                       foot]).replace("\n\n\n", "\n\n")
 
+def _small(cover, w):
+    """The same cover at a phone width, if it has been cut: next to the file,
+    or in assets/img where the tale covers live."""
+    stem = re.sub(r"-\d{3}$", "", cover[:-4] if cover.endswith(".jpg") else cover)
+    rel = "%s-%d.jpg" % (stem, w)
+    for cand in (rel, "assets/img/" + os.path.basename(rel)):
+        if os.path.exists(os.path.join(HERE, cand)):
+            return cand
+    return None
+
+
 def card(rec):
-    plates = rec.get("plates") or []
+    """One book on the library shelf. Both books get the same shape and weight:
+    the cover, the name, one line about it, and the two editions."""
+    slug = rec["slug"]
     cover = rec.get("card_cover") or "assets/cover-thumb.jpg"
-    if plates and not rec.get("card_cover"):
-        first = plates[0]
-        thumb = first.replace(".jpg", "-thumb.jpg")
-        cover = thumb if os.path.exists(os.path.join(HERE, thumb)) else first
-    sub = rec.get("card_sub_ar") or rec.get("subtitle_ar") or rec.get("title_en") or ""
-    title = rec.get("card_ar") or ("بردية " + (rec.get("title_ar") or rec.get("title_en") or rec["slug"]))
-    alt = rec.get("card_alt_ar") or ("غلاف بردية " + (rec.get("title_ar") or ""))  # verbatim when the record sets one
-    en_link = ""
-    if os.path.exists(os.path.join(HERE, rec["slug"] + "-en.html")):
-        en_link = ('\n        <a class="cta cta--en" href="%s-en.html" hreflang="en" lang="en">English edition</a>'
-                   % rec["slug"])
-    # the same cover at phone sizes, so the card does not pull a 400px image for a 117px slot
-    thumb_360 = cover.replace(".jpg", "-360.jpg")
-    thumb_540 = cover.replace(".jpg", "-540.jpg")
-    if os.path.exists(os.path.join(HERE, "assets", "img", os.path.basename(thumb_360))):
-        thumb_360 = "assets/img/" + os.path.basename(thumb_360)
-        thumb_540 = "assets/img/" + os.path.basename(thumb_540)
-        img = ('<img src="%s" srcset="%s 360w, %s 540w" sizes="150px" width="360" height="540" '
-               'alt="%s" loading="lazy" decoding="async">' % (thumb_360, thumb_360, thumb_540, esc(alt)))
+    title = rec.get("card_ar") or rec.get("title_ar") or rec["slug"]
+    sub = rec.get("card_sub_ar") or rec.get("subtitle_ar") or ""
+    alt = rec.get("card_alt_ar") or title
+    kicker = rec.get("kicker_ar") or ""
+    small, big = _small(cover, 360), _small(cover, 540)
+    if small and big:
+        img = ('<img src="%s" srcset="%s 360w, %s 540w" sizes="(max-width:720px) 208px, 250px" '
+               'width="360" height="540" alt="%s" loading="lazy" decoding="async">'
+               % (small, small, big, esc(alt)))
+    elif small:
+        img = ('<img src="%s" width="360" height="540" alt="%s" loading="lazy" decoding="async">'
+               % (small, esc(alt)))
     else:
         img = '<img src="%s" width="400" height="600" alt="%s" loading="lazy" decoding="async">' % (cover, esc(alt))
-    return """    <div class="tale-card-wrap">
-    <a class="tale-card" href="%s.html">
-      %s
-      <div class="tale-body">
+    en_link = ""
+    if os.path.exists(os.path.join(HERE, slug + "-en.html")):
+        en_link = ('<a href="%s-en.html" hreflang="en" lang="en">English</a>' % slug)
+    return """    <article class="lib-card">
+      <a class="lib-cover" href="%s.html" tabindex="-1" aria-hidden="true">%s</a>
+      <div class="lib-body">
         <span class="kicker">%s</span>
-        <h3>%s</h3>
-        <p class="tale-sub">%s</p>
-        <span class="cta">اقرأ البردية</span>
+        <h3><a href="%s.html">%s</a></h3>
+        <p class="lib-sub">%s</p>
+        <p class="lib-links"><a href="%s.html">اقرأ بالعربية</a>%s</p>
       </div>
-    </a>%s
-    </div>""" % (rec["slug"], img,
-               esc(rec.get("kicker_ar") or ""), esc(title), esc(sub), en_link)
+    </article>""" % (slug, img, esc(kicker), slug, esc(title), esc(sub), slug, en_link)
+
 
 def update_index(tales):
     path = os.path.join(HERE, "index.html")
@@ -220,7 +227,7 @@ def update_index(tales):
     if not m:
         print("  index.html: no TALES markers, skipped")
         return False
-    body = "\n".join(card(t) for t in tales)
+    body = '<div class="library">\n' + "\n".join(card(t) for t in tales) + "\n    </div>"
     new = s[:m.start(2)] + "\n" + body + "\n    " + s[m.start(3):]
     if new != s:
         with open(path, "w", encoding="utf-8") as fh:
@@ -266,11 +273,15 @@ def update_sitemap(tales):
         pair = (("ar", SITE + t["slug"] + ".html"), ("en", SITE + t["slug"] + "-en.html"))
         blocks.append(block(pair[0][1], "0.9", pair))
         blocks.append(block(pair[1][1], "0.9", pair))
-        # the papyrus reading pages: one per chapter, both languages
-        slug_dir = os.path.join(HERE, t["slug"])
-        if os.path.isdir(slug_dir):
-            nums = sorted(f[:-5] for f in os.listdir(slug_dir)
-                          if f.endswith(".html") and f[:-5].isdigit())
+        # the papyrus reading pages: one per chapter, both languages.
+        # The count comes from the reading source, so the sitemap is right even
+        # on the run that first creates the chapter pages.
+        src = os.path.join(HERE, "content", "reading", t["slug"] + "-ar.json")
+        nums = []
+        if os.path.exists(src):
+            with open(src, encoding="utf-8") as fh:
+                nums = ["%02d" % i for i in range(1, len(json.load(fh)) + 1)]
+        if nums:
             for n in nums:
                 ch = (("ar", SITE + t["slug"] + "/" + n + ".html"),
                       ("en", SITE + t["slug"] + "-en/" + n + ".html"))
@@ -323,7 +334,7 @@ def main():
             name = os.path.basename(path)
             if re.match(r"^[a-z0-9-]+(-en)?\.html$", name) and name not in known:
                 if name in ("index.html", "about.html", "about-en.html", "firsts.html",
-                            "firsts-en.html", "admin.html"):
+                            "firsts-en.html", "admin.html", "404.html"):
                     continue
                 os.remove(path)
                 print("  pruned", name)

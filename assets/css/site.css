@@ -1204,3 +1204,85 @@ html[data-theme="paper"]{color-scheme:light}
 .share{margin:2px 0 6px;text-align:center}
 .share a{display:inline-block;font-size:clamp(14px,3.7vw,15px);color:#2A9D8F;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.4);padding-bottom:3px;transition:color .15s ease,border-bottom-color .15s ease}
 .share a:hover,.share a:focus-visible{color:#1F7A70;border-bottom-color:#1F7A70}
+
+
+/* ============================================================
+   the library: two books, the same weight on the shelf
+   ============================================================ */
+.library{display:grid;grid-template-columns:1fr;gap:clamp(30px,7vw,44px)}
+@media (min-width:720px){
+  .library{grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,40px);align-items:start}
+}
+.lib-card{display:flex;flex-direction:column;height:100%;border-top:1px solid rgba(20,98,94,.28);padding-top:clamp(16px,4.2vw,22px)}
+.lib-cover{display:block;width:min(62%,208px);margin:0 auto clamp(14px,3.6vw,18px);box-shadow:0 16px 30px rgba(0,0,0,.5)}
+@media (min-width:720px){.lib-cover{width:min(100%,250px)}}
+.lib-cover img{display:block;width:100%;height:auto}
+.lib-body{display:flex;flex-direction:column;flex:1 1 auto;text-align:center}
+.lib-body .kicker{display:block;margin-bottom:6px;font-size:clamp(12px,3.3vw,13px);letter-spacing:.06em;color:#2A9D8F}
+.lib-body h3{margin:0 0 8px;font-size:clamp(23px,6.2vw,29px);font-weight:700;line-height:1.28;color:#f4ecdc}
+.lib-body h3 a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+.lib-body h3 a:hover,.lib-body h3 a:focus-visible{border-bottom-color:currentColor}
+.lib-sub{margin:0 auto;max-width:27ch;font-size:clamp(15px,4vw,16.5px);line-height:1.85;color:#c3b6a0}
+.lib-links{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin:auto 0 0;padding-top:14px;font-size:clamp(14px,3.8vw,15.5px)}
+.lib-links a{text-decoration:none;border-bottom:1px solid rgba(23,128,122,.45);padding-bottom:2px}
+html[data-theme="paper"] body .lib-body h3{color:#2B2118}
+html[data-theme="paper"] body .lib-sub{color:#6B5B4A}
+
+/* ---------- one link colour on every page: the colophon's turquoise ---------- */
+html[data-theme] body a,
+html[data-theme] body .bar a,
+html[data-theme] body .foot a,
+html[data-theme] body .sheet a,
+html[data-theme] body .pager a,
+html[data-theme] body .resume a,
+html[data-theme] body .share a,
+html[data-theme] body .bar .lang-switch-link,
+html[data-theme] body .tale-card .cta,
+html[data-theme] body .tale-card-wrap .cta--en,
+html[data-theme] body .lib-links a,
+html[data-theme] body .chapter-list a,
+html[data-theme] body .chapter-list .ch-no{color:#17807A}
+html:not([data-theme="paper"]) body a:hover,
+html:not([data-theme="paper"]) body a:focus-visible,
+html:not([data-theme="paper"]) body .bar a:hover,
+html:not([data-theme="paper"]) body .foot a:hover,
+html:not([data-theme="paper"]) body .sheet a:hover,
+html:not([data-theme="paper"]) body .pager a:hover,
+html:not([data-theme="paper"]) body .resume a:hover,
+html:not([data-theme="paper"]) body .share a:hover,
+html:not([data-theme="paper"]) body .bar .lang-switch-link:hover,
+html:not([data-theme="paper"]) body .tale-card:hover .cta,
+html:not([data-theme="paper"]) body .tale-card-wrap .cta--en:hover,
+html:not([data-theme="paper"]) body .lib-links a:hover{color:#4FC3B6}
+html[data-theme="paper"] body a:hover,
+html[data-theme="paper"] body a:focus-visible,
+html[data-theme="paper"] body .bar a:hover,
+html[data-theme="paper"] body .foot a:hover,
+html[data-theme="paper"] body .sheet a:hover,
+html[data-theme="paper"] body .pager a:hover,
+html[data-theme="paper"] body .resume a:hover,
+html[data-theme="paper"] body .share a:hover,
+html[data-theme="paper"] body .lib-links a:hover{color:#0F5F5A}
+
+/* ---------- a chapter that carries its own name ---------- */
+.chapter-title .ch-title{display:block;margin-top:.3em;font-size:clamp(23px,6vw,27px);letter-spacing:0}
+
+/* ---------- the progress line under the chapter title ---------- */
+.progress{position:relative;height:4px;margin:-.3em auto 2.1em;max-width:240px;background:rgba(43,33,24,.22);border-radius:2px;overflow:hidden}
+.progress span{display:block;height:100%;background:#17807A;border-radius:2px}
+
+/* ---------- verse on the sheet: the eye's lament, his broken song ---------- */
+.sheet p.v{margin:0 0 .55em;text-align:center;text-justify:auto;font-size:clamp(19px,5.2vw,21px);line-height:1.95}
+.sheet p.v:first-of-type{margin-top:1.1em}
+.sheet p.v:last-of-type{margin-bottom:1.1em}
+
+/* ---------- the signature on a book's title leaf ---------- */
+.sheet p.signature{margin:1.7em 0 0;text-align:center}
+.signature{margin:1.7em 0 0;text-align:center}
+.sig-name{display:block;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(17px,4.6vw,19px);color:rgba(43,33,24,.9)}
+.sig-line{display:block;margin-top:.55em;font-size:clamp(15px,4.1vw,16.5px);line-height:1.95;color:rgba(43,33,24,.72)}
+body[data-lang="en"] .sig-name,body[data-lang="en"] .sig-line{font-family:'Playfair Display',Georgia,serif}
+body[data-lang="en"] .sig-line{letter-spacing:.005em}
+
+/* the plate that belongs to the cover sits on the book's own page */
+.cover--plate{margin-top:0}
