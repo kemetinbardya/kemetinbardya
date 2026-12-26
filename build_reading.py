@@ -234,7 +234,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append("</div>")
     out.append(THEME_JS)
     out.append(remember_js(slug, lang, n))
-    out.append(f'<script src="{up}assets/nav-mobile.js?v=1" defer></script>')
+    out.append(f'<script src="{up}assets/nav-mobile.js?v=3" defer></script>')
     out.append("</body>\n</html>")
     return "\n".join(out)
 
@@ -394,7 +394,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     out.append("</div>")
     out.append(THEME_JS)
     out.append(resume_js(slug, lang))
-    out.append(f'<script src="{up}assets/nav-mobile.js?v=1" defer></script>')
+    out.append(f'<script src="{up}assets/nav-mobile.js?v=3" defer></script>')
     out.append("</body>\n</html>")
     return "\n".join(out)
 

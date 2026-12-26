@@ -119,7 +119,7 @@ def tale_page(rec, first):
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="%s">
-<link rel="stylesheet" href="assets/css/nav-mobile.css?v=1">
+<link rel="stylesheet" href="assets/css/nav-mobile.css?v=3">
 <link rel="alternate" hreflang="%s" href="%s">
 <link rel="canonical" href="%s">
 <meta property="og:site_name" content="KEMET IN BARDYA">
@@ -166,7 +166,7 @@ function set(l){b.setAttribute("data-lang",l);b.setAttribute("dir",l==="ar"?"rtl
 btns.forEach(function(x){x.classList.toggle("is-on",x.getAttribute("data-set-lang")===l);});window.scrollTo({top:0,behavior:"instant"});}
 btns.forEach(function(x){x.addEventListener("click",function(){set(x.getAttribute("data-set-lang"));});});
 set(b.getAttribute("data-lang")||"ar");})();</script>
-<script src="assets/nav-mobile.js?v=1" defer></script>
+<script src="assets/nav-mobile.js?v=3" defer></script>
 </body>
 </html>
 """ % ("بقلم أمنية" if ar else "by Omnia")

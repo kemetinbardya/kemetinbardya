@@ -145,7 +145,7 @@ def page_head(lang, title, desc, canon, alt_href=None, alt_lang=None,
     parts += [
         f'<link rel="stylesheet" href="{up}assets/fonts.css">',
         f'<link rel="stylesheet" href="{up}{CSSV}">',
-        f'<link rel="stylesheet" href="{up}assets/css/nav-mobile.css?v=1">',
+        f'<link rel="stylesheet" href="{up}assets/css/nav-mobile.css?v=3">',
         f'<link rel="canonical" href="{canon}">',
     ]
     if alt_href:
