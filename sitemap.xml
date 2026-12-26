@@ -92,7 +92,17 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/hymns.html</loc>
+        <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-rif-nut-v2.webp</image:loc>
+      <image:title>بردية «رفع نوت» — نص الترنيمة كامل على ورق البردي</image:title>
+      <image:caption>الورقة العربية لترنيمة «رفع نوت»: العنوان بالخط العربي في الأعلى، وسطر بالهيروغليفية فوقه، ونص الترنيمة كامل على ورق البردي مع سطور مظللة بقلم أصفر.</image:caption>
+    </image:image>
     <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-rif-nut-v2-2400.webp</image:loc>
+      <image:title>بردية «رفع نوت» — نص الترنيمة كامل على ورق البردي</image:title>
+      <image:caption>الورقة العربية لترنيمة «رفع نوت»: العنوان بالخط العربي في الأعلى، وسطر بالهيروغليفية فوقه، ونص الترنيمة كامل على ورق البردي مع سطور مظللة بقلم أصفر.</image:caption>
+    </image:image>
+<image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-rif-nut-v2.webp</image:loc>
       <image:title>بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر</image:title>
     </image:image>
@@ -109,7 +119,17 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/hymns-en.html</loc>
+        <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-raising-of-nut-en-1200.webp</image:loc>
+      <image:title>The Raising of Nut — the whole hymn on papyrus</image:title>
+      <image:caption>The English sheet of the hymn «The Raising of Nut»: the title at the top with a line of hieroglyphs above it, and the whole hymn written out on papyrus, some lines highlighted in yellow.</image:caption>
+    </image:image>
     <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-raising-of-nut-en-2400.webp</image:loc>
+      <image:title>The Raising of Nut — the whole hymn on papyrus</image:title>
+      <image:caption>The English sheet of the hymn «The Raising of Nut»: the title at the top with a line of hieroglyphs above it, and the whole hymn written out on papyrus, some lines highlighted in yellow.</image:caption>
+    </image:image>
+<image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-raising-of-nut-en-1200.webp</image:loc>
       <image:title>The Raising of Nut: the whole English sheet, the title over a line of hieroglyphs, and the hymn written out in English on papyrus, with some lines highlighted in yellow</image:title>
     </image:image>

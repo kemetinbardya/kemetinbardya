@@ -1,19 +1,23 @@
 /* Print: a reading page becomes a book page — same paper, same type, nothing else. */
 @page{size:7.2in 12.8in;margin:0}
 @media print{
-  html,body{
+  html{
     margin:0 !important;padding:0 !important;width:7.2in !important;height:auto !important;
     background:#EFE7D8 !important;
   }
+  body{
+    margin:0 !important;padding:0 !important;width:7.2in !important;height:auto !important;
+    background:transparent !important;
+  }
   .print-paper{
-    position:fixed;inset:0;z-index:-1;
+    position:fixed;inset:0;z-index:0;
     background-image:url(../print-paper.webp) !important;
     background-size:7.2in 12.8in !important;
     background-position:left top !important;
     background-repeat:repeat-y !important;
   }
   .theme-row,.bar,.pager,.progress,.share,.chapter-count,footer,.foot,.skip-link{display:none !important}
-  .wrap{max-width:none !important;margin:0 !important;padding:0 !important;width:7.2in !important;background:none !important}
+  .wrap{position:relative !important;z-index:1 !important;max-width:none !important;margin:0 !important;padding:0 !important;width:7.2in !important;background:none !important}
   main.reading{display:block !important;margin:0 !important;padding:0 !important;max-width:none !important;width:7.2in !important;background:none !important}
   .sheet{
     background:none !important;

@@ -44,7 +44,7 @@ def build(slug, lang):
 <link rel="stylesheet" href="assets/css/print.css">
 </head>
 <body class="warm" data-lang="%s">
-<div class="print-paper" aria-hidden="true"></div>
+<div aria-hidden="true" style="position:fixed;inset:0;z-index:0;background:url(assets/print-paper.webp) left top/7.2in 12.8in repeat-y"></div>
 <div class="wrap"><main class="reading">
 %s
 </main></div>
