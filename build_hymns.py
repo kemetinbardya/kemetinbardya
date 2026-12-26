@@ -1,29 +1,24 @@
 import json, os, html, io
 
 SITE = "https://kemetinbardya.github.io/kemetinbardya/"
-VOICE = {"man": ("راجل", "Man"), "woman": ("ست", "Woman"), "duet": ("دويتو", "Duet")}
 
 def page(lang, items):
     ar = lang == "ar"
     other = "hymns-en.html" if ar else "hymns.html"
     title = "الترانيم" if ar else "Hymns"
-    lead = ("كل ترنيمة بتتعمل على الموقع، باسمها ومين بيغنيها ومدتها. المدة كلها دقيقة أو أقل."
+    lead = ("كل ترنيمة بتتعمل على الموقع: اسمها، وحكايتها، وترجمتها بالعربي أو الإنجليزي."
             if ar else
-            "Every hymn made for this site: its name, who sings it, and how long it runs. Each one is a minute or less.")
+            "Every hymn made for this site: its name, its story, and its translation.")
     empty = ("لسه مفيش ترنيمة مرفوعة. أول ما تخلص، بتتنزل هنا بملفها الصوتي."
              if ar else
              "No hymn is up yet. Each one lands here with its audio as soon as it is finished.")
     rows = []
     for h in items:
         name = h.get("name_ar" if ar else "name_en") or h.get("name_ar") or h.get("name_en") or ""
-        voice = VOICE.get(h.get("voice", ""), ("", ""))[0 if ar else 1]
-        dur = h.get("duration") or ""
         src = h.get("src") or ""
         dl = h.get("download") or src
-        meta = " · ".join([x for x in (voice, dur) if x])
         rows.append(f"""      <li class="hymn">
         <h3 class="hymn-name">{html.escape(name)}</h3>
-        <p class="hymn-meta">{html.escape(meta)}</p>
         <audio class="hymn-audio" controls preload="none" src="{html.escape(src)}"></audio>
         <p class="hymn-dl"><a href="{html.escape(dl)}" download>{"حمّل MP3" if ar else "Download the MP3"}</a></p>
       </li>""")
