@@ -39,11 +39,13 @@
   body[data-book="nun"][data-lang="ar"] .sheet p.v{font-size:25px !important;line-height:1.85 !important}
   body[data-book="nun"][data-lang="ar"] .chapter-title{font-size:31px !important}
   body[data-book="nun"][data-lang="ar"] .sheet .plate{
-    margin:-0.7in -0.62in 0 -0.62in !important;
-    width:7.2in !important;height:12.02in !important;overflow:hidden !important;
+    margin:-0.7in -0.62in -0.78in -0.62in !important;
+    width:7.2in !important;height:12.02in !important;
+    break-before:page !important;break-after:page !important;
+    display:flex !important;align-items:center !important;justify-content:center !important;
   }
   body[data-book="nun"][data-lang="ar"] .sheet .plate img{
-    display:block !important;width:7.2in !important;height:12.02in !important;
-    max-width:none !important;object-fit:cover !important;object-position:center !important;
+    display:block !important;width:5.96in !important;height:auto !important;
+    max-width:none !important;
   }
 }

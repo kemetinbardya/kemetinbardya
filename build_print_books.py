@@ -37,8 +37,11 @@ def build(slug, lang):
     sheets = [sheet_of(f) for f in files]
     if slug == "nun" and lang == "ar":
         # the plates print as whole pages: the sheet's own papyrus fills the page edge to edge
-        sheets = [re.sub(r'(<img[^>]+src=")assets/plates/(plate-\d+)-sheet\.webp(\?[^"]*)?"',
-                         r'\1assets/print/\2-page.webp"', sh) for sh in sheets]
+        def swap(sh):
+            sh = re.sub(r'(<img[^>]+src=")assets/plates/(plate-\d+)-sheet\.webp(\?[^"]*)?"',
+                        r'\1assets/print/\2-soft.webp"', sh)
+            return re.sub(r'(<img[^>]+src="assets/print/plate-\d+-soft\.webp")[^>]*>', r'\1>', sh)
+        sheets = [swap(sh) for sh in sheets]
     os.makedirs(BUILD, exist_ok=True)
     html = """<!doctype html>
 <html lang="%s" dir="%s" data-theme="paper">
@@ -64,7 +67,7 @@ def build(slug, lang):
     print_cdp.pdf_of(src, raw)
     subprocess.run(["gs", "-q", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.7",
                     "-dPDFSETTINGS=/ebook", "-dDetectDuplicateImages=true",
-                    "-dJPEGQ=90", "-dColorImageResolution=150", "-dColorImageDownsampleType=/Bicubic",
+                    "-dJPEGQ=92", "-dColorImageResolution=300", "-dColorImageDownsampleType=/Bicubic",
                     "-dNOPAUSE", "-dBATCH", "-sOutputFile=" + out, raw], check=True,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     size = os.path.getsize(out)
