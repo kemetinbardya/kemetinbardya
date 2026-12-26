@@ -1,0 +1,50 @@
+name: english hymn sheet
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sheet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The English page gets the English sheet
+        run: |
+          python3 - <<'PY'
+          p = "hymns-en.html"
+          s = open(p, encoding="utf-8").read()
+          old_card = '''        <a class="hymn-card-art-link" href="assets/img/papyrus-rif-nut-v2-2400.webp" aria-label="Open the «رفع نوت» papyrus at full size">
+                    <img src="assets/img/papyrus-rif-nut-v2.webp" width="1200" height="880" alt="The «رفع نوت» papyrus: an Arabic title at the top, a line of hieroglyphs above it, and the whole hymn written out on the papyrus below, with some lines highlighted in yellow" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>The «رفع نوت» papyrus — the words of the hymn written on papyrus.</figcaption>'''
+          new_card = '''        <a class="hymn-card-art-link" href="assets/img/papyrus-raising-of-nut-en-2400.webp" aria-label="Open the English sheet, «The Raising of Nut», at full size">
+                    <img src="assets/img/papyrus-raising-of-nut-en-1200.webp" width="1200" height="880" alt="The whole English sheet, «The Raising of Nut»: the title at the top over a line of hieroglyphs, and the hymn written out in English below it on papyrus, with some lines highlighted in yellow" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>The English sheet, «The Raising of Nut» — the words of the hymn written on papyrus.</figcaption>'''
+          old_section = '''    <section class="papyrus-sheet">
+                <h3 class="papyrus-sheet-title">The Raising of Nut: the full sheet</h3>
+                <a href="assets/img/papyrus-raising-of-nut-en-2400.webp">
+                  <img src="assets/img/papyrus-raising-of-nut-en-1200.webp" width="1200" height="880" alt="The whole English sheet, «The Raising of Nut»: the title at the top over a line of hieroglyphs, and the hymn written out in English below it on papyrus, with some lines highlighted in yellow" loading="lazy" decoding="async">
+                </a>
+                <p class="papyrus-sheet-link"><a href="assets/img/papyrus-raising-of-nut-en-2400.webp">Open the sheet at full size</a></p>
+                <p class="papyrus-sheet-audio"><audio class="hymn-audio" controls preload="metadata" src="assets/audio/gebnut_90s_v1-male-69fc551a.mp3"></audio></p>
+              </section>
+          '''
+          if old_card in s:
+              s = s.replace(old_card, new_card, 1)
+          if old_section in s:
+              s = s.replace(old_section, "", 1)
+          open(p, "w", encoding="utf-8").write(s)
+          print("papyrus-rif-nut left:", s.count("papyrus-rif-nut"), "| en sheet:", s.count("papyrus-raising-of-nut-en"))
+          PY
+          rm -f .github/workflows/en-sheet.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing"; else
+            git commit -m "Hymns (English): the card shows the English sheet, not the Arabic one"
+            git push
+          fi
