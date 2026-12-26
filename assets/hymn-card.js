@@ -24,6 +24,7 @@
     '.hymn-card-art{margin:0;position:relative;background:#e9dcc2}',
     '.hymn-card-art img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain;margin:0 auto}',
     '.hymn-card-art figcaption{padding:10px 16px 0;font-size:.86rem;line-height:1.6;color:#4a3a28}',
+    '.hymn-card-note{margin:9px 16px 13px;padding:9px 11px;border:1px solid rgba(43,29,19,.3);border-inline-start:3px solid rgba(43,29,19,.55);border-radius:2px;background:rgba(43,29,19,.06);font-size:.85rem;font-weight:600;line-height:1.7;color:#2b1d13}',
     '.hymn-card-body{padding:14px 16px 18px}',
     '.hymn-card-title{margin:0 0 3px;font-size:1.06rem;line-height:1.4;color:#2b1d13}',
     '.hymn-card-meta{margin:0 0 13px;font-size:.85rem;color:#5a4832}',
