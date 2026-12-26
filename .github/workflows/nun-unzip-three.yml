@@ -1,0 +1,26 @@
+name: nun unzip three
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip the new book into place
+        run: |
+          unzip -o nun-final.zip -d .
+          rm nun-final.zip
+          md5sum assets/books/nun-ar.pdf
+      - name: Commit
+        run: |
+          rm -f .github/workflows/nun-unzip-three.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          git commit -m "نون: اللوحات كاملة وحادة، حافة ناعمة بس"
+          git push
