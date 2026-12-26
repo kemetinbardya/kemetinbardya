@@ -1,0 +1,93 @@
+name: nav link to the hymns pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the hymns link to the main nav of every page
+        run: |
+          python3 - <<'PY'
+          import glob, os, re
+
+          ROOT = "."
+
+          def patch_file(path):
+              rel = os.path.relpath(path, ROOT)
+              if os.path.basename(path) == "admin.html":
+                  return "skip-admin"
+              html = open(path, encoding="utf-8").read()
+              if '<nav class="bar">' not in html:
+                  return "no-nav"
+              sub = os.path.dirname(rel) != ""
+              en = rel.endswith("-en.html") or rel.split(os.sep)[0].endswith("-en")
+              if rel == "404.html":
+                  prefix = "/kemetinbardya/"
+              elif sub:
+                  prefix = "../"
+              else:
+                  prefix = ""
+              href = prefix + ("hymns-en.html" if en else "hymns.html")
+              label = "Hymns" if en else "الترانيم"
+              start = html.index('<nav class="bar">')
+              end = html.index("</nav>", start)
+              nav = html[start:end]
+              if 'href="%s"' % href in nav:
+                  return "already"
+              firsts = prefix + ("firsts-en.html" if en else "firsts.html")
+              dl = [prefix + "downloads-en.html", prefix + "downloads.html"]
+              anchor = '<a href="%s">%s</a>' % (href, label)
+              m = re.search(r'<a [^>]*href="%s"[^>]*>.*?</a>' % re.escape(firsts), nav)
+              if m:
+                  at = start + m.end()
+              else:
+                  at = None
+                  for d in dl:
+                      m2 = re.search(r'\n[ \t]*<a [^>]*href="%s"[^>]*>' % re.escape(d), nav)
+                      if m2:
+                          at = start + m2.start()
+                          break
+                  if at is None:
+                      at = start + nav.rindex("\n")
+              new = html[:at] + "\n    " + anchor + html[at:]
+              open(path, "w", encoding="utf-8").write(new)
+              return "patched"
+
+          counts = {}
+          for path in sorted(glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True)):
+              r = patch_file(path)
+              counts[r] = counts.get(r, 0) + 1
+          print(counts)
+
+          gen = "build_reading.py"
+          src = open(gen, encoding="utf-8").read()
+          if "hymns" not in src:
+              a = "    <a href=\"{up}{'downloads-en.html' if lang == 'en' else 'downloads.html'}\">"
+              b = "    <a href=\"{up}{'hymns-en.html' if lang == 'en' else 'hymns.html'}\">{'Hymns' if lang == 'en' else 'الترانيم'}</a>\n"
+              c = "    <a href=\"{'downloads-en.html' if en else 'downloads.html'}\">"
+              d = "    <a href=\"{'hymns-en.html' if en else 'hymns.html'}\">{'Hymns' if en else 'الترانيم'}</a>\n"
+              if a in src and c in src:
+                  src = src.replace(a, b + a, 1).replace(c, d + c, 1)
+                  open(gen, "w", encoding="utf-8").write(src)
+                  print("build_reading.py: nav templates patched")
+              else:
+                  print("build_reading.py: template not found, left alone")
+          PY
+      - name: Commit and push
+        run: |
+          rm -f .github/workflows/nav-link.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to change"
+          else
+            git commit -m "Nav: a link to the hymns pages from every page"
+            git push
+          fi
