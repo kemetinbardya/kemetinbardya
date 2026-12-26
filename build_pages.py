@@ -247,7 +247,9 @@ def _lastmod(path):
         return TODAY
 
 
-PLATE_RE = re.compile(r'<img[^>]+src="([^"]*assets/plates/[^"]+)"[^>]*>')
+PLATE_RE = re.compile(r'<img[^>]+src="([^"]*assets/(?:plates|img)/[^"]+)"[^>]*>')
+# temporary art is not worth telling Google about
+SKIP_IMAGE = ('placeholder',)
 
 def page_images(rel):
     """The plates a page actually shows, with the alt text that page already gives them."""
@@ -263,6 +265,8 @@ def page_images(rel):
             src = src[3:]
         src = src.lstrip("./")
         if not src or src in seen:
+            continue
+        if any(tag in src for tag in SKIP_IMAGE):
             continue
         seen.add(src)
         alt = re.search(r'alt="([^"]*)"', m.group(0))
