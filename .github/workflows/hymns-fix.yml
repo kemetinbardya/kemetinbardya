@@ -1,0 +1,38 @@
+name: hymns fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clean the hymn cards
+        run: |
+          python3 - <<'PY'
+          import re
+
+          for path in ("hymns.html", "hymns-en.html"):
+              s = open(path, encoding="utf-8").read()
+              s = s.replace("assets/img/shu-placeholder-v4.jpg", "assets/img/shu-placeholder-v5.jpg")
+              s, n_ar = re.subn(r'\n[ \t]*<p class="hymn-words-ar">.*?</p>', '', s, flags=re.S)
+              s, n_tr = re.subn(r'\n[ \t]*<p class="hymn-words-tr">.*?</p>', '', s, flags=re.S)
+              open(path, "w", encoding="utf-8").write(s)
+              print(path, "words-ar removed:", n_ar, "words-tr removed:", n_tr)
+          PY
+      - name: Commit and push
+        run: |
+          rm -f .github/workflows/hymns-fix.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to change"
+          else
+            git commit -m "Hymns: drop the Egyptian line and the transliteration, and a clean Shu placeholder card"
+            git push
+          fi
