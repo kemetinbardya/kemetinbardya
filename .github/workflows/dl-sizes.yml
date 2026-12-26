@@ -1,0 +1,37 @@
+name: downloads sizes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sizes from the published files
+        run: |
+          python3 - <<'PY'
+          pairs = {
+              'downloads.html': [('٢٤ صفحة · ٢٫٤', '٢٤ صفحة · ٢٫٦'), ('٢٦ صفحة · ٢٫٥', '٢٦ صفحة · ٢٫٦'), ('١١٢ صفحة · ٥٫٥', '١١٢ صفحة · ٥٫٩')],
+              'downloads-en.html': [('24 pages · 2.4', '24 pages · 2.6'), ('26 pages · 2.5', '26 pages · 2.6'), ('112 pages · 5.5', '112 pages · 5.9')],
+          }
+          for path, subs in pairs.items():
+              s = open(path, encoding='utf-8').read()
+              for old, new in subs:
+                  assert s.count(old) == 1, (path, old, s.count(old))
+                  s = s.replace(old, new)
+              open(path, 'w', encoding='utf-8').write(s)
+              print(path, 'ok')
+          PY
+          grep -o 'dl-size">[^<]*' downloads.html downloads-en.html
+      - name: Commit
+        run: |
+          rm -f .github/workflows/dl-sizes.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          git commit -m "Downloads: sizes taken from the published files"
+          git push
