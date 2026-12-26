@@ -169,6 +169,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append(f'''  <nav class="bar">
     <a class="wordmark" href="{up}index.html">KEMET IN BARDYA</a>
     <a href="{up}{slug}{'-en' if lang == 'en' else ''}.html">{esc(bar_back)}</a>
+    <a href="{up}{'hymns-en.html' if lang == 'en' else 'hymns.html'}">{'Hymns' if lang == 'en' else 'الترانيم'}</a>
     <a href="{up}{'downloads-en.html' if lang == 'en' else 'downloads.html'}">{'Downloads' if lang == 'en' else 'تحميل'}</a>
     <a class="lang-switch-link" href="{other_href}" hreflang="{'en' if lang == 'ar' else 'ar'}">{alt_lbl}</a>
   </nav>''')
@@ -317,6 +318,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     out.append(f'''  <nav class="bar">
     <a class="wordmark" href="index.html">KEMET IN BARDYA</a>
     <a href="{'firsts-en.html' if en else 'firsts.html'}">The First Time in History</a>
+    <a href="{'hymns-en.html' if en else 'hymns.html'}">{'Hymns' if en else 'الترانيم'}</a>
     <a href="{'downloads-en.html' if en else 'downloads.html'}">{'Downloads' if en else 'تحميل'}</a>
     <a class="lang-switch-link" href="{alt}" hreflang="{'en' if not en else 'ar'}">{'English' if not en else 'Arabic'}</a>
   </nav>''')
