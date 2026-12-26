@@ -1507,3 +1507,18 @@ html body[data-book]:has(main.reading) .sheet .plate::after{content:none;display
 .hymn-dl{margin:.7em 0 0;font-size:clamp(15px,4vw,16.5px)}
 .hymn-dl a{color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:2px}
 .hymn-empty{font-size:clamp(16px,4.2vw,18px);line-height:1.9;color:rgba(43,33,24,.8)}
+
+/* ---- downloads: cover cards ---- */
+.dl-books{display:grid;gap:30px;margin:28px 0 0}
+.dl-book{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start}
+.dl-book + .dl-book{padding-top:30px;border-top:1px solid rgba(43,33,24,.16)}
+.dl-cover{display:block}
+.dl-cover img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 8px 20px rgba(40,25,10,.26)}
+.dl-ordinal{margin:0 0 .35em !important;font-size:13px !important;letter-spacing:.08em;color:#17807A;text-align:start !important}
+.dl-book-title{font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(20px,5.2vw,24px);line-height:1.5;margin:0 0 .5em}
+.dl-book .dl-list{margin:0}
+.dl-book .dl-list a{padding:10px 0}
+@media (max-width:520px){
+  .dl-book{grid-template-columns:104px 1fr;gap:14px}
+  .dl-ordinal{font-size:12px !important}
+}

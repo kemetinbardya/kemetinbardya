@@ -1,0 +1,27 @@
+/* Print: a reading page becomes a book page — same paper, same type, nothing else. */
+@page{size:7.2in 12.8in;margin:0}
+@media print{
+  html,body{
+    margin:0 !important;padding:0 !important;width:7.2in !important;height:auto !important;
+    background-color:#EFE3CB !important;
+    background-image:image-set(url(../book-paper.webp) type("image/webp"),
+                               url(../book-paper.jpg) type("image/jpeg")) !important;
+    background-size:100% 100% !important;
+    background-position:center top !important;
+    background-repeat:no-repeat !important;
+  }
+  .theme-row,.bar,.pager,.progress,.share,.chapter-count,footer,.foot,.skip-link{display:none !important}
+  .wrap{max-width:none !important;margin:0 !important;padding:0 !important;width:7.2in !important}
+  main.reading{display:block !important;margin:0 !important;padding:0 !important;max-width:none !important;width:7.2in !important}
+  .sheet{
+    background:none !important;
+    max-width:none !important;
+    width:7.2in !important;min-height:12.8in !important;box-sizing:border-box;
+    margin:0 !important;padding:0.7in 0.62in 0.78in !important;
+    break-after:page;page-break-after:always;
+  }
+  .sheet .tear{display:none !important}
+  .sheet:last-of-type{break-after:auto;page-break-after:auto}
+  .sheet p{orphans:2;widows:2}
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+}
