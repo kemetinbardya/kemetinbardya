@@ -31,3 +31,19 @@
   .sheet p{orphans:2;widows:2}
   *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
 }
+
+/* نون: one gold papyrus for the whole book, plates as whole pages, larger type */
+@media print{
+  body[data-book="nun"][data-lang="ar"] .sheet{background:none !important}
+  body[data-book="nun"][data-lang="ar"] .sheet p{font-size:26px !important;line-height:1.9 !important}
+  body[data-book="nun"][data-lang="ar"] .sheet p.v{font-size:25px !important;line-height:1.85 !important}
+  body[data-book="nun"][data-lang="ar"] .chapter-title{font-size:31px !important}
+  body[data-book="nun"][data-lang="ar"] .sheet .plate{
+    margin:-0.7in -0.62in 0 -0.62in !important;
+    width:7.2in !important;height:12.02in !important;overflow:hidden !important;
+  }
+  body[data-book="nun"][data-lang="ar"] .sheet .plate img{
+    display:block !important;width:7.2in !important;height:12.02in !important;
+    max-width:none !important;object-fit:cover !important;object-position:center !important;
+  }
+}

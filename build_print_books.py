@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CHROME = "google-chrome"
 BOOKS = os.path.join(HERE, "assets", "books")
 BUILD = os.path.join(HERE, ".printbuild")
+PAPER = {"nun-ar": "assets/print/nun-paper.webp"}
 
 
 def chapter_dir(slug, lang):
@@ -34,6 +35,10 @@ def build(slug, lang):
     files = sorted(glob.glob(os.path.join(chapter_dir(slug, lang), "*.html")),
                    key=lambda p: int(re.sub(r"\D", "", os.path.basename(p)) or 0))
     sheets = [sheet_of(f) for f in files]
+    if slug == "nun" and lang == "ar":
+        # the plates print as whole pages: the sheet's own papyrus fills the page edge to edge
+        sheets = [re.sub(r'(<img[^>]+src=")assets/plates/(plate-\d+)-sheet\.webp(\?[^"]*)?"',
+                         r'\1assets/print/\2-page.webp"', sh) for sh in sheets]
     os.makedirs(BUILD, exist_ok=True)
     html = """<!doctype html>
 <html lang="%s" dir="%s" data-theme="paper">
@@ -43,14 +48,14 @@ def build(slug, lang):
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/print.css">
 </head>
-<body class="warm" data-lang="%s">
-<div aria-hidden="true" style="position:fixed;inset:0;z-index:0;background:url(assets/print-paper.webp) left top/7.2in 12.8in repeat-y"></div>
+<body class="warm" data-lang="%s" data-book="%s">
+<div aria-hidden="true" style="position:fixed;inset:0;z-index:0;background:url(%s) left top/7.2in 12.8in repeat-y"></div>
 <div class="wrap"><main class="reading">
 %s
 </main></div>
 </body>
 </html>
-""" % (lang, "rtl" if lang == "ar" else "ltr", lang, "\n".join(sheets))
+""" % (lang, "rtl" if lang == "ar" else "ltr", lang, slug, PAPER.get("%s-%s" % (slug, lang), "assets/print-paper.webp"), "\n".join(sheets))
     src = os.path.join(HERE, "_print-%s-%s.html" % (slug, lang))
     open(src, "w", encoding="utf-8").write(html)
     out = os.path.join(BOOKS, "%s-%s.pdf" % (slug, lang))
