@@ -59,6 +59,7 @@ def build(slug, lang):
     print_cdp.pdf_of(src, raw)
     subprocess.run(["gs", "-q", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.7",
                     "-dPDFSETTINGS=/ebook", "-dDetectDuplicateImages=true",
+                    "-dJPEGQ=90", "-dColorImageResolution=150", "-dColorImageDownsampleType=/Bicubic",
                     "-dNOPAUSE", "-dBATCH", "-sOutputFile=" + out, raw], check=True,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     size = os.path.getsize(out)
