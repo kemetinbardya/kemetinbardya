@@ -1,0 +1,31 @@
+name: nun size three
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Size from the published file
+        run: |
+          python3 - <<'PY'
+          for path, old, new in [('downloads.html', '\u0662\u0668 \u0635\u0641\u062d\u0629 \u00b7 \u0661\u066b\u0666', '\u0662\u0668 \u0635\u0641\u062d\u0629 \u00b7 \u0663\u066b\u0663'), ('downloads-en.html', '28 pages \u00b7 1.6 MB', '28 pages \u00b7 3.3 MB')]:
+              s = open(path, encoding='utf-8').read()
+              assert s.count(old) == 1, (path, s.count(old))
+              open(path, 'w', encoding='utf-8').write(s.replace(old, new))
+              print(path, 'ok')
+          PY
+          grep -o 'dl-size">[^<]*' downloads.html downloads-en.html
+      - name: Commit
+        run: |
+          rm -f .github/workflows/nun-size-three.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          git commit -m "Downloads: nun is 28 pages, 3.3 MB"
+          git push
