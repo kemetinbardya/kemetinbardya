@@ -1,0 +1,24 @@
+/* Mobile nav: the wordmark and the language link stay in the bar,
+   everything else moves into a menu behind the button. */
+.nav-m-btn{display:none}
+.nav-m{display:none}
+@media (max-width:759px){
+  .bar{position:relative;flex-wrap:nowrap;justify-content:flex-start;gap:12px;padding:14px 2px 9px}
+  .bar>a:not(.wordmark):not([data-lang-link]){display:none}
+  .nav-m-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+    width:44px;height:44px;margin:0;margin-inline-start:auto;padding:0;background:transparent;
+    border:1px solid rgba(20,98,94,.45);border-radius:8px;cursor:pointer}
+  .nav-m-btn .nav-m-bar{display:block;width:20px;height:2px;background:var(--turq);border-radius:2px}
+  .nav-m-btn:hover{border-color:rgba(20,98,94,.8)}
+  .nav-m-btn:focus-visible{outline:2px solid var(--turq-dim);outline-offset:2px}
+  .nav-m-btn[aria-expanded="true"]{background:rgba(20,98,94,.14)}
+  .nav-m{display:none;position:absolute;top:calc(100% + 6px);inset-inline-start:0;inset-inline-end:0;z-index:40;
+    background:#e9dcc2;border:1px solid rgba(43,29,19,.25);border-radius:3px;overflow:hidden;
+    box-shadow:0 10px 26px rgba(0,0,0,.4)}
+  .bar.is-open .nav-m{display:block}
+  .nav-m a{display:block;padding:14px 18px;font-size:15px;line-height:1.5;color:#2b1d13;text-decoration:none;
+    border-bottom:1px solid rgba(43,29,19,.14)}
+  .nav-m a:last-child{border-bottom:0}
+  .nav-m a:hover,.nav-m a:focus-visible{background:#f7efdb;color:#14625e}
+  .nav-m a:focus-visible{outline:2px solid #14625e;outline-offset:-2px}
+}

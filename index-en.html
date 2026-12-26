@@ -15,6 +15,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/amiri-Amiri-400-normal-0.woff2">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/css/site.css?v=ce25215642">
+<link rel="stylesheet" href="assets/css/nav-mobile.css?v=1">
 <link rel="canonical" href="https://kemetinbardya.github.io/kemetinbardya/index-en.html">
 <link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/">
 <link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/index-en.html">
@@ -44,7 +45,7 @@
 <div class="theme-row"><div class="theme-switch" role="group" aria-label="Paper colour"><button type="button" data-set="brown" aria-pressed="true">Brown</button><button type="button" data-set="paper" aria-pressed="false">Cream</button></div></div>
 
   <nav class="bar">
-    <a href="index.html" hreflang="ar" lang="ar" dir="rtl">Arabic</a>
+    <a data-lang-link href="index.html" hreflang="ar" lang="ar" dir="rtl">Arabic</a>
     <a href="about-en.html">About</a>
     <a href="firsts-en.html">The First Time in History</a>
     <a href="hymns-en.html">Hymns</a>
@@ -114,5 +115,6 @@
 <script>(function(){var s=document.querySelector(".theme-switch");if(!s)return;s.addEventListener("click",function(e){var b=e.target.closest("button[data-set]");if(!b)return;var t=b.getAttribute("data-set");document.documentElement.setAttribute("data-theme",t);try{localStorage.setItem("kemet-theme",t)}catch(err){}var bs=s.querySelectorAll("button");for(var i=0;i<bs.length;i++){bs[i].setAttribute("aria-pressed",bs[i]===b?"true":"false");}});})();</script>
 <script>(function(){var s=document.querySelector(".theme-switch");if(!s)return;function paint(t){document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="paper"?"#DCCFB6":"#2b1d13");}s.addEventListener("click",function(e){var b=e.target.closest("button[data-set]");if(!b)return;var t=b.getAttribute("data-set");paint(t);try{localStorage.setItem("kemet-theme",t)}catch(err){}var bs=s.querySelectorAll("button");for(var i=0;i<bs.length;i++){bs[i].setAttribute("aria-pressed",bs[i]===b?"true":"false");}});})();</script>
   <script src="assets/lang.js" defer></script>
+  <script src="assets/nav-mobile.js?v=1" defer></script>
 </body>
 </html>

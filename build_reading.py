@@ -171,7 +171,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     <a href="{up}{slug}{'-en' if lang == 'en' else ''}.html">{esc(bar_back)}</a>
     <a href="{up}{'hymns-en.html' if lang == 'en' else 'hymns.html'}">{'Hymns' if lang == 'en' else 'الترانيم'}</a>
     <a href="{up}{'downloads-en.html' if lang == 'en' else 'downloads.html'}">{'Downloads' if lang == 'en' else 'تحميل'}</a>
-    <a class="lang-switch-link" href="{other_href}" hreflang="{'en' if lang == 'ar' else 'ar'}">{alt_lbl}</a>
+    <a data-lang-link class="lang-switch-link" href="{other_href}" hreflang="{'en' if lang == 'ar' else 'ar'}">{alt_lbl}</a>
   </nav>''')
     out.append('  <main class="reading">')
     out.append(sheet_open())
@@ -234,6 +234,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append("</div>")
     out.append(THEME_JS)
     out.append(remember_js(slug, lang, n))
+    out.append(f'<script src="{up}assets/nav-mobile.js?v=1" defer></script>')
     out.append("</body>\n</html>")
     return "\n".join(out)
 
@@ -320,7 +321,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     <a href="{'firsts-en.html' if en else 'firsts.html'}">The First Time in History</a>
     <a href="{'hymns-en.html' if en else 'hymns.html'}">{'Hymns' if en else 'الترانيم'}</a>
     <a href="{'downloads-en.html' if en else 'downloads.html'}">{'Downloads' if en else 'تحميل'}</a>
-    <a class="lang-switch-link" href="{alt}" hreflang="{'en' if not en else 'ar'}">{'English' if not en else 'Arabic'}</a>
+    <a data-lang-link class="lang-switch-link" href="{alt}" hreflang="{'en' if not en else 'ar'}">{'English' if not en else 'Arabic'}</a>
   </nav>''')
     out.append(cover_figure(rec, lang))
     # title leaf, signed
@@ -393,6 +394,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     out.append("</div>")
     out.append(THEME_JS)
     out.append(resume_js(slug, lang))
+    out.append(f'<script src="{up}assets/nav-mobile.js?v=1" defer></script>')
     out.append("</body>\n</html>")
     return "\n".join(out)
 
