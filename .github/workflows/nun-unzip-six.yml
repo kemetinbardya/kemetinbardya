@@ -1,0 +1,27 @@
+name: nun unzip six
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip
+        run: |
+          for z in *.zip; do unzip -o "$z" -d . ; rm -f "$z"; done
+          rm -f assets/print/plate-*-page.webp
+          md5sum assets/books/nun-ar.pdf assets/img/shu-plate-v1.jpg
+          grep -c shu-plate-v1 hymns.html hymns-en.html
+      - name: Commit
+        run: |
+          rm -f .github/workflows/nun-unzip-six.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          git commit -m "نون: حواف اللوحات مدموجة مع الورق؛ لوحة شو في كارت الترانيم" || echo nothing
+          git push
