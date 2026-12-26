@@ -6,25 +6,31 @@
   if (!bar) return;
   var isAr = (document.documentElement.lang || 'ar').indexOf('ar') === 0;
   var ORDER = ['book', 'hymns', 'firsts', 'about', 'downloads'];
+  var LABELS = {
+    hymns: isAr ? 'الترانيم' : 'Hymns',
+    firsts: 'The First Time in History',
+    about: isAr ? 'عن الموقع' : 'About',
+    downloads: 'Downloads'
+  };
+  var SLUG = { hymns: 'hymns', firsts: 'firsts', about: 'about', downloads: 'downloads' };
 
   function kindOf(a) {
     var h = (a.getAttribute('href') || '').split('#')[0].split('?')[0];
     var m = h.match(/([a-z0-9-]+)\.html$/i);
     if (!m) return null;
     var slug = m[1].replace(/-en$/, '');
-    if (slug === 'hymns' || slug === 'firsts' || slug === 'about' || slug === 'downloads') return slug;
     if (slug === 'nun' || slug === 'atum') return 'book';
     return null;
   }
 
-  var found = {};
-  var kids = bar.children;
+  var kids = bar.children, book = null, prefix = '';
   for (var i = 0; i < kids.length; i++) {
     var a = kids[i];
     if (a.tagName !== 'A') continue;
+    var h = a.getAttribute('href') || '';
+    if (!prefix && h.indexOf('/') !== -1) prefix = h.slice(0, h.lastIndexOf('/') + 1);
     if (a.hasAttribute('data-lang-link') || a.className.indexOf('wordmark') !== -1) continue;
-    var k = kindOf(a);
-    if (k && !found[k]) found[k] = a;
+    if (!book && kindOf(a) === 'book') book = a;
   }
 
   var btn = document.createElement('button');
@@ -34,21 +40,27 @@
   btn.setAttribute('aria-controls', 'nav-m-menu');
   btn.setAttribute('aria-label', isAr ? 'القائمة' : 'Menu');
   for (var b = 0; b < 3; b++) {
-    var s = document.createElement('span');
-    s.className = 'nav-m-bar';
-    s.setAttribute('aria-hidden', 'true');
-    btn.appendChild(s);
+    var bar1 = document.createElement('span');
+    bar1.className = 'nav-m-bar';
+    bar1.setAttribute('aria-hidden', 'true');
+    btn.appendChild(bar1);
   }
 
   var panel = document.createElement('div');
   panel.className = 'nav-m';
   panel.id = 'nav-m-menu';
   for (var j = 0; j < ORDER.length; j++) {
-    var src = found[ORDER[j]];
-    if (!src) continue;
+    var k = ORDER[j], href = null, label = LABELS[k];
+    if (k === 'book') {
+      if (!book) continue;
+      href = book.getAttribute('href');
+      label = (book.textContent || '').trim();
+    } else {
+      href = prefix + SLUG[k] + (isAr ? '' : '-en') + '.html';
+    }
     var link = document.createElement('a');
-    link.setAttribute('href', src.getAttribute('href'));
-    link.textContent = ORDER[j] === 'downloads' ? 'Downloads' : (src.textContent || '').trim();
+    link.setAttribute('href', href);
+    link.textContent = label;
     panel.appendChild(link);
   }
   if (!panel.children.length) return;
