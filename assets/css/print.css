@@ -3,17 +3,20 @@
 @media print{
   html,body{
     margin:0 !important;padding:0 !important;width:7.2in !important;height:auto !important;
-    background:#EFE7D8 !important;background-image:none !important;
+    background:#EFE7D8 !important;
   }
-  .theme-row,.bar,.pager,.progress,.share,.chapter-count,footer,.foot,.skip-link{display:none !important}
-  .wrap{max-width:none !important;margin:0 !important;padding:0 !important;width:7.2in !important}
-  main.reading{display:block !important;margin:0 !important;padding:0 !important;max-width:none !important;width:7.2in !important}
-  .sheet{
-    background-color:#EFE7D8 !important;
-    background-image:image-set(url(../print-paper.webp) type("image/webp")) !important;
+  .print-paper{
+    position:fixed;inset:0;z-index:-1;
+    background-image:url(../print-paper.webp) !important;
     background-size:7.2in 12.8in !important;
     background-position:left top !important;
     background-repeat:repeat-y !important;
+  }
+  .theme-row,.bar,.pager,.progress,.share,.chapter-count,footer,.foot,.skip-link{display:none !important}
+  .wrap{max-width:none !important;margin:0 !important;padding:0 !important;width:7.2in !important;background:none !important}
+  main.reading{display:block !important;margin:0 !important;padding:0 !important;max-width:none !important;width:7.2in !important;background:none !important}
+  .sheet{
+    background:none !important;
     max-width:none !important;
     width:7.2in !important;min-height:12.8in !important;box-sizing:border-box;
     margin:0 !important;padding:0.7in 0.62in 0.78in !important;
