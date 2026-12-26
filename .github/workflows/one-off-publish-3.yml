@@ -1,0 +1,64 @@
+name: one off publish three
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore print_cdp
+        run: |
+          echo 'IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiJQcmludHMgb25lIEhUTUwgZmlsZSB0byBQREYgYXQgdGhlIENTUyBwYWdlIHNpemUsIHRocm91Z2ggQ2hyb21lJ3MgQ0RQLiIiIgppbXBvcnQgYmFzZTY0LCBqc29uLCBvcywgc3VicHJvY2Vzcywgc3lzLCB0aW1lLCB1cmxsaWIucmVxdWVzdAppbXBvcnQgd2Vic29ja2V0CgpDSFJPTUUgPSAiZ29vZ2xlLWNocm9tZSIKUE9SVCA9IDkyMjMKCgpkZWYgcGRmX29mKGh0bWxfcGF0aCwgb3V0X3BhdGgsIHRpbWVvdXQ9NDApOgogICAgdXJsID0gImZpbGU6Ly8iICsgb3MucGF0aC5hYnNwYXRoKGh0bWxfcGF0aCkKICAgIHByb2MgPSBzdWJwcm9jZXNzLlBvcGVuKFtDSFJPTUUsICItLWhlYWRsZXNzPW5ldyIsICItLWRpc2FibGUtZ3B1IiwgIi0tbm8tc2FuZGJveCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAiLS1yZW1vdGUtZGVidWdnaW5nLXBvcnQ9JWQiICUgUE9SVCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAiLS13aW5kb3ctc2l6ZT0xMjgwLDkwMCIsIHVybF0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGRvdXQ9c3VicHJvY2Vzcy5ERVZOVUxMLCBzdGRlcnI9c3VicHJvY2Vzcy5ERVZOVUxMKQogICAgdHJ5OgogICAgICAgIHRhcmdldCA9IE5vbmUKICAgICAgICBmb3IgXyBpbiByYW5nZSg2MCk6CiAgICAgICAgICAgIHRyeToKICAgICAgICAgICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3BlbigiaHR0cDovLzEyNy4wLjAuMTolZC9qc29uIiAlIFBPUlQsIHRpbWVvdXQ9MSkgYXMgcjoKICAgICAgICAgICAgICAgICAgICB0YWJzID0ganNvbi5sb2FkKHIpCiAgICAgICAgICAgICAgICBmb3IgdCBpbiB0YWJzOgogICAgICAgICAgICAgICAgICAgIGlmIHQuZ2V0KCJ0eXBlIikgPT0gInBhZ2UiIGFuZCB0LmdldCgid2ViU29ja2V0RGVidWdnZXJVcmwiKToKICAgICAgICAgICAgICAgICAgICAgICAgdGFyZ2V0ID0gdAogICAgICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgaWYgdGFyZ2V0OgogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgICAgICBwYXNzCiAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4zKQogICAgICAgIGlmIG5vdCB0YXJnZXQ6CiAgICAgICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoIm5vIGNocm9tZSB0YXJnZXQiKQogICAgICAgIHdzID0gd2Vic29ja2V0LmNyZWF0ZV9jb25uZWN0aW9uKHRhcmdldFsid2ViU29ja2V0RGVidWdnZXJVcmwiXSwgdGltZW91dD10aW1lb3V0KQogICAgICAgIG4gPSBbMF0KCiAgICAgICAgZGVmIGNhbGwobWV0aG9kLCBwYXJhbXM9Tm9uZSk6CiAgICAgICAgICAgIG5bMF0gKz0gMQogICAgICAgICAgICB3cy5zZW5kKGpzb24uZHVtcHMoeyJpZCI6IG5bMF0sICJtZXRob2QiOiBtZXRob2QsICJwYXJhbXMiOiBwYXJhbXMgb3Ige319KSkKICAgICAgICAgICAgd2hpbGUgVHJ1ZToKICAgICAgICAgICAgICAgIG1zZyA9IGpzb24ubG9hZHMod3MucmVjdigpKQogICAgICAgICAgICAgICAgaWYgbXNnLmdldCgiaWQiKSA9PSBuWzBdOgogICAgICAgICAgICAgICAgICAgIHJldHVybiBtc2cKCiAgICAgICAgY2FsbCgiUGFnZS5lbmFibGUiKQogICAgICAgIHRpbWUuc2xlZXAoOS4wKSAgICAgICAgICAjIGZvbnRzIGFuZCB0aGUgcGFwZXIKICAgICAgICByZXMgPSBjYWxsKCJQYWdlLnByaW50VG9QREYiLCB7CiAgICAgICAgICAgICJwcmludEJhY2tncm91bmQiOiBUcnVlLAogICAgICAgICAgICAicHJlZmVyQ1NTUGFnZVNpemUiOiBUcnVlLAogICAgICAgICAgICAibWFyZ2luVG9wIjogMCwgIm1hcmdpbkJvdHRvbSI6IDAsICJtYXJnaW5MZWZ0IjogMCwgIm1hcmdpblJpZ2h0IjogMCwKICAgICAgICAgICAgImRpc3BsYXlIZWFkZXJGb290ZXIiOiBGYWxzZSwKICAgICAgICB9KQogICAgICAgIGRhdGEgPSByZXMuZ2V0KCJyZXN1bHQiLCB7fSkuZ2V0KCJkYXRhIikKICAgICAgICBpZiBub3QgZGF0YToKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgicHJpbnRUb1BERiBmYWlsZWQ6ICVzIiAlIHJlcykKICAgICAgICBvcGVuKG91dF9wYXRoLCAid2IiKS53cml0ZShiYXNlNjQuYjY0ZGVjb2RlKGRhdGEpKQogICAgICAgIHdzLmNsb3NlKCkKICAgIGZpbmFsbHk6CiAgICAgICAgcHJvYy50ZXJtaW5hdGUoKQogICAgICAgIHRyeToKICAgICAgICAgICAgcHJvYy53YWl0KHRpbWVvdXQ9MTApCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICAgICAgcHJvYy5raWxsKCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcGRmX29mKHN5cy5hcmd2WzFdLCBzeXMuYXJndlsyXSkKICAgIHByaW50KCJ3cml0dGVuIiwgc3lzLmFyZ3ZbMl0pCg==' | base64 -d > print_cdp.py
+          python3 - <<'PY'
+          lines = open('print_cdp.py').read().splitlines()
+          lines[13] = ' ' * 29 + '"--remote-debugging-port=%d" % PORT,'
+          open('print_cdp.py', 'w').write(chr(10).join(lines) + chr(10))
+          PY
+          md5sum print_cdp.py
+          python3 -c "import ast;ast.parse(open('print_cdp.py').read());print('print_cdp ok')"
+      - name: One Geb card per page
+        run: |
+          python3 - <<'PY'
+          for path, marker in [('hymns.html', 'gebnut-male_60s_v1'), ('hymns-en.html', 'gebnut_90s_v1-male')]:
+              s = open(path, encoding='utf-8').read()
+              parts = s.split('<div class="hymn-card">')
+              keep = [parts[0]]
+              removed = 0
+              for p in parts[1:]:
+                  if marker in p and not removed:
+                      removed = 1
+                      continue
+                  keep.append(p)
+              assert removed, path
+              open(path, 'w', encoding='utf-8').write('<div class="hymn-card">'.join(keep))
+              print(path, 'cards', len(keep) - 1)
+          PY
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ghostscript poppler-utils
+          pip install --quiet websocket-client
+          google-chrome --version
+      - name: Books
+        run: |
+          python3 build_print_books.py atum-ar
+          python3 build_print_books.py atum-en
+          python3 build_print_books.py nun-ar
+          python3 build_print_books.py nun-en
+          ls -l assets/books
+      - name: Commit
+        run: |
+          rm -f .github/workflows/one-off-publish-2.yml .github/workflows/one-off-publish.yml
+          git config user.name "KEMET IN BARDYA"
+          git config user.email "kemetinbardya@users.noreply.github.com"
+          git add -A
+          git commit -m "One Geb card per page; the four books printed with the site's papyrus full bleed"
+          git push
