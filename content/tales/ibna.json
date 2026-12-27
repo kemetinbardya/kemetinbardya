@@ -5,8 +5,8 @@
   "kicker_en": "The Fourth Papyrus",
   "title_ar": "الابنة البعيدة",
   "title_en": "The Distant Daughter",
-  "subtitle_ar": "العين التي ذهبت بعيدًا، والطريق إليها",
-  "subtitle_en": "The Eye That Went Far, and the Road Back to Her",
+  "subtitle_ar": "قصة تفنوت · العين التي ذهبت بعيدًا، والطريق إليها",
+  "subtitle_en": "The Story of Tefnut · The Eye That Went Far, and the Road Back to Her",
   "date_ar": "ديسمبر ٢٠٢٦",
   "date_en": "December 2026",
   "cover_ar_img": "cover-ibna-ar",
@@ -54,5 +54,6 @@
   "date_published": "2026-12",
   "card_alt_en": "The Distant Daughter — The Story of Tefnut, cover",
   "about_ar": "تفنوت",
-  "about_en": "Tefnut"
+  "about_en": "Tefnut",
+  "about_tale": true
 }

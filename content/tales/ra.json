@@ -47,5 +47,6 @@
   "chapter_plates": {},
   "chapter_plate_alts": {},
   "pdf_ar": "",
-  "pdf_en": "assets/books/ra-en.pdf"
+  "pdf_en": "assets/books/ra-en.pdf",
+  "about_tale": true
 }
