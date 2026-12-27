@@ -291,6 +291,20 @@ def cover_figure(rec, lang):
   </picture></figure>'''
 
 
+def about_tale(lang):
+    """The closing note the reader sees after the sources: it is a retelling,
+    and the paintings are new drawings, not antiquities."""
+    if lang == "en":
+        return ['    <h2 class="sheet-head" id="about-the-tale">About the Tale</h2>',
+                '    <p>The tale is built on the ancient Egyptian myth and on the texts of it that reached us, and we changed no event in it. We were careful with names, titles and rituals, and we kept to what the sources say. What the sources did not say — a line of dialogue, a detail, a gap — we wrote with care, adding nothing to the myth and distorting nothing in it.</p>',
+                '    <p>The paintings on these pages are not antiquities, and not copies of antiquities. They are new drawings made for the tales, inspired by the dress and colours of the Egyptian wall paintings, and not copied from any single piece.</p>',
+                '    <p>The sources are named at the end of the book.</p>']
+    return ['    <h2 class="sheet-head" id="hekaya">عن الحكاية</h2>',
+            '    <p>الحكاية مبنية على الأسطورة المصرية القديمة وعلى نصوصها التي وصلتنا، ولم نغيّر فيها حدثًا. تحرّينا الدقة في الأسماء والألقاب والطقوس، والتزمنا بما تقوله المصادر. وما لم تقله المصادر — حوارٌ أو تفصيلٌ أو فراغ — كتبناه بروية، بلا زيادة على الأسطورة ولا تحريف لها.</p>',
+            '    <p>اللوحات في هذه الصفحات ليست آثارًا، ولا نسخًا لآثار. هي رسوم جديدة صُنعت للحكايات، مستوحاة من اللبس والألوان في الجداريات المصرية، وليست منقولة عن قطعة بعينها.</p>',
+            '    <p>المصادر مذكورة في آخر الكتاب.</p>']
+
+
 def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     """The book's own page: cover, title, blurb, contents, front plate, sources."""
     up = ""
@@ -417,6 +431,10 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
         note = rec.get("source_note_en" if en else "source_note_ar")
         if note:
             out.append(f'    <p>{esc(note)}</p>')
+        out.append("  </div>")
+    if rec.get("about_tale"):
+        out.append(sheet_open())
+        out.extend(about_tale(lang))
         out.append("  </div>")
     out.extend(downloads_sheet(rec, en))
     out.append(footer(lang, up, rec))
