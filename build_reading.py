@@ -422,7 +422,8 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     items = rec.get("sources_en" if en else "sources_ar") or []
     if items:
         out.append(sheet_open())
-        out.append(f'    <h2 class="sheet-head">{"Sources" if en else "المصدر"}</h2>')
+        head = rec.get("source_head_en" if en else "source_head_ar") or ("Sources" if en else "المصدر")
+        out.append(f'    <h2 class="sheet-head">{esc(head)}</h2>')
         out.append(f'    <p>{esc(rec.get("source_intro_en" if en else "source_intro_ar") or ("The myth as it reached us in the texts of ancient Egypt; this telling is drawn from them:" if en else "الأسطورة كما وصلت إلينا من نصوص مصر القديمة، ومنها أُعيد سرد هذه الحكاية:"))}</p>')
         out.append('    <ul class="source-list">')
         for it in items:
