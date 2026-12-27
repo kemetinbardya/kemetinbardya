@@ -1284,6 +1284,10 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ra-ar-720.jpg</image:loc>
+      <image:title>بردية رع</image:title>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -1293,6 +1297,10 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ra-en-720.jpg</image:loc>
+      <image:title>The Papyrus of Ra</image:title>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -1734,6 +1742,10 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ibna.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ibna-ar-720.jpg</image:loc>
+      <image:title>الابنة البعيدة</image:title>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -1743,6 +1755,10 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ibna-en.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ibna-en-720.jpg</image:loc>
+      <image:title>The Distant Daughter</image:title>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
