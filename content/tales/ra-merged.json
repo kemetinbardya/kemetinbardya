@@ -1,0 +1,210 @@
+{
+  "slug": "ra",
+  "order": 3,
+  "kicker_ar": "البردية الثالثة",
+  "kicker_en": "The Third Papyrus",
+  "title_ar": "بردية رع",
+  "title_en": "The Papyrus of Ra",
+  "subtitle_ar": "رع، وعينه، وابنته التي رجعت",
+  "subtitle_en": "Ra, His Eye, and the Daughter Who Returned",
+  "date_ar": "ديسمبر ٢٠٢٦",
+  "date_en": "December 2026",
+  "cover_ar_img": "cover-ra-ar",
+  "cover_en_img": "cover-ra-en",
+  "cover_w": 720,
+  "cover_h": 1080,
+  "summary_ar": "بردية رع: رع وعينه وابنته تفنوت — عين رع التي ذهبت بعيدًا ورجعت. أربعة وعشرون بابًا على ورق بردي، بالعربية.",
+  "seo_title_ar": "بردية رع — تفنوت، عين رع، التي ذهبت بعيدًا ورجعت",
+  "summary_en": "The Papyrus of Ra: Ra, his Eye, and his daughter Tefnut, the Eye of Ra, who went far away and returned — twenty-four chapters on papyrus, in English.",
+  "pair_note_html_ar": ".rsheet{margin:1.6em 0 2em}.rsheet img{display:block;width:100%;height:auto;border:1px solid rgba(43,29,19,.22)}.rsheet figcaption{margin:.6em 0 0;font-size:.92em;line-height:1.7;color:#4a3a28}.rhymn{margin:1.6em 0 2em;padding:0 2px}.rhymn h2{margin:.2em 0 .5em;font-size:1.05rem;color:#2b1d13}.rhymn a{color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:2px}.rhymn p{margin:0 0 .8em;font-size:.98em;line-height:1.95;color:#2b1d13} بارجة رع في الليل — رع برأس كبش، والثعبان في الماء تحته. الترنيمة تفنوت — عين الشمس — اسمعها في مكتبة الترانيم نداء: «تعالَ إلى بيتك، تعالَ إلى بيتك! يا من في أون، تعالَ إلى بيتك… قلبي يحزن عليك، وعيناي تبحثان عنك، أُنادي عليك بالدموع وأنت لا تسمع صوتي». مناحة: «ملوك هذه الأرض وعظماؤها في مناحة عليك… مضى الفرح بمضيّك… يا سيدتي، مصر حزينة عند قدميك، نساؤها ورجالها بوجوه حزينة، كل شيء ذهب معك». رجوع: «أعانقك يا سيدة النساء، ابنتي التي خرجت مني». وفي فيلة: «جذل كله في معبدها، فيلة تفرح لأن حتحور دخلت، جاءت من بوجم». إدفو: «بنت رع، التي بصقها من فمه، في هذا اسمك تفنوت». ",
+  "pair_note_html_en": ".rsheet{margin:1.6em 0 2em}.rsheet img{display:block;width:100%;height:auto;border:1px solid rgba(43,29,19,.22)}.rsheet figcaption{margin:.6em 0 0;font-size:.92em;line-height:1.7;color:#4a3a28}.rhymn{margin:1.6em 0 2em;padding:0 2px}.rhymn h2{margin:.2em 0 .5em;font-size:1.05rem;color:#2b1d13}.rhymn a{color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:2px}.rhymn p{margin:0 0 .8em;font-size:.98em;line-height:1.95;color:#2b1d13} The night barque of Ra — Ra with a ram’s head, the serpent in the water beneath. The Hymn Tefnut — Eye of the Sun — listen in the hymn library The call: “Come to your house, come to your house! You who are in Heliopolis, come to your house. My heart grieves for you, my eyes search for you; I call to you with tears, and you do not hear my voice.” The mourning: “The kings of this land and its great ones mourn for you. Joy departed when you departed. My lady, Egypt weeps at your feet; its women and its men wear sorrowful faces; everything went with you.” The return: “I embrace you, lady of women, my daughter who came forth from me.” At Philae: “All is glad in her temple; Philae rejoices that Hathor has entered, coming from Biga.” At Edfu: “Daughter of Ra, whom he spat from his mouth: in this is your name Tefnut.” ",
+  "seo_title_en": "The Papyrus of Ra — Tefnut, the Eye of Ra, Who Went Far Away and Returned",
+  "blurb_ar": "بردية رع هي حكاية تفنوت، عين رع، التي ذهبت بعيدًا ورجعت. في أول ظهيرة، لم يكن للعالم ظلّ. كانت الشمس فوق الرؤوس تمامًا، ونزل من القرص من لا يقدر أحد أن يرفع إليه عينيه. ثم كبر، وبحث عن اسمه عند طفل، فلم يجده.",
+  "blurb_en": "The Papyrus of Ra is the tale of Tefnut, the Eye of Ra, who went far away and returned. On the first noon the world had no shadow. The sun stood directly overhead, and out of the disk came down one whose eyes no one could raise. Then he grew old, and looked for his name in a child, and did not find it.",
+  "pair_note_ar": "كل بردية تُنشر بنسختين: بالعربية والإنجليزية.",
+  "pair_note_en": "Every papyrus is published in two editions: Arabic and English.",
+  "chapter_word_ar": "الباب",
+  "chapter_word_en": "Chapter",
+  "sources_ar": [
+    "غضب العين وإفناء البشر، وصعود رع على البقرة — كتاب البقرة السماوية.",
+    "عين رع ودموعها، وأسماء الشمس — نصوص الأهرام ونصوص التوابيت وكتاب الموتى.",
+    "ابنة رع البعيدة ورجوعها من الجنوب — أسطورة العين الشمسية في بردية ليدن I 384، ونقوش فيلة.",
+    "تحوت نائبًا عن رع في الحكم — نصوص الأهرام ونصوص التوابيت."
+  ],
+  "sources_en": [
+    "The wrath of the Eye and the destruction of humankind, and Ra's ascent on the cow — the Book of the Heavenly Cow.",
+    "The Eye of Ra and her tears, and the names of the sun — the Pyramid Texts, the Coffin Texts and the Book of the Dead.",
+    "The distant daughter of Ra and her return from the south — the myth of the Solar Eye in Papyrus Leiden I 384, and the Philae texts.",
+    "Thoth as Ra's deputy in judgement — the Pyramid Texts and the Coffin Texts."
+  ],
+  "source_intro_ar": "الأسطورة كما وصلت إلينا من نصوص مصر القديمة، ومنها أُعيد سرد هذه الحكاية:",
+  "source_intro_en": "The myth as it reached us in the texts of ancient Egypt, and from them this tale is retold:",
+  "source_note_ar": "هذا النص إعادة سرد، لا ترجمة حرفية. المشاهد تتبع الرواية الهليوبوليسية وأسطورة العين الشمسية، مع الإشارة إلى بقية التقليد المصري في مواضعها.",
+  "source_note_en": "This text is a retelling, not a literal translation. The scenes follow the Heliopolitan account and the myth of the Solar Eye, with reference to the rest of the Egyptian tradition in its places.",
+  "card_ar": "بردية رع",
+  "card_sub_ar": "رع وعينه وابنته. أربعة وعشرون بابًا.",
+  "card_sub_en": "Ra, his Eye, and his daughter. Twenty-four chapters.",
+  "card_blurb_ar": "في أول ظهيرة لم يكن للعالم ظلّ. ثم نزل من القرص، وكبر، وذهب اسمه.",
+  "card_blurb_en": "On the first noon the world had no shadow. Then he came down from the disk, and grew old, and his name went.",
+  "card_alt_ar": "غلاف بردية رع",
+  "card_cover": "assets/cover-ra-thumb.jpg",
+  "chapter_plates": {
+    "1": [
+      {
+        "src": "assets/plates/ra-plate-05.jpg",
+        "after": 13,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "3": [
+      {
+        "src": "assets/plates/ra-plate-01.jpg",
+        "after": 2,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "6": [
+      {
+        "src": "assets/plates/ra-plate-06.jpg",
+        "after": 16,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "8": [
+      {
+        "src": "assets/plates/ra-plate-03.jpg",
+        "after": 10,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "10": [
+      {
+        "src": "assets/plates/ra-plate-07.jpg",
+        "after": 11,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "11": [
+      {
+        "src": "assets/plates/ra-plate-04.jpg",
+        "after": 24,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "12": [
+      {
+        "src": "assets/plates/ra-plate-11.jpg",
+        "after": 10,
+        "w": 1200,
+        "h": 1800
+      },
+      {
+        "src": "assets/plates/ra-plate-08.jpg",
+        "after": 14,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "18": [
+      {
+        "src": "assets/plates/ra-plate-02.jpg",
+        "after": 6,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "20": [
+      {
+        "src": "assets/plates/ra-plate-09.jpg",
+        "after": 4,
+        "w": 1200,
+        "h": 1800
+      }
+    ],
+    "21": [
+      {
+        "src": "assets/plates/ra-plate-10.jpg",
+        "after": 3,
+        "w": 1200,
+        "h": 1800
+      }
+    ]
+  },
+  "chapter_plate_alts": {
+    "1": [
+      {
+        "ar": "رع ينزل في الحقل وقت الظهيرة",
+        "en": "Ra coming down into the field at noon"
+      }
+    ],
+    "3": [
+      {
+        "ar": "المركب في نهر الليل، والحية تفتح فمها في الماء",
+        "en": "The barque on the river of night, the serpent opening its mouth in the water"
+      }
+    ],
+    "6": [
+      {
+        "ar": "مجلس الآلهة في قاعة إيونو، ونون واقفًا",
+        "en": "The council of the gods in the hall of Iunu, with Nun standing"
+      }
+    ],
+    "8": [
+      {
+        "ar": "اللبؤة تمشي بين القتلى",
+        "en": "The lioness walking among the dead"
+      }
+    ],
+    "10": [
+      {
+        "ar": "اللبؤة تشرب من حقل الجعة الحمراء",
+        "en": "The lioness drinking from the field of red beer"
+      }
+    ],
+    "11": [
+      {
+        "ar": "نوت مقوّسة فوق العالم",
+        "en": "Nut arched over the world"
+      }
+    ],
+    "12": [
+      {
+        "ar": "شو يرفع تفنوت",
+        "en": "Shu lifting Tefnut"
+      },
+      {
+        "ar": "نوت بقرة فوق إيونو، وشو تحتها",
+        "en": "Nut as a cow above Iunu, with Shu beneath her"
+      }
+    ],
+    "18": [
+      {
+        "ar": "تفنوت وحدها في الجنوب",
+        "en": "Tefnut alone in the south"
+      }
+    ],
+    "20": [
+      {
+        "ar": "عودة اللبؤة بين بوابات القرية",
+        "en": "The lioness returning between the village gates"
+      }
+    ],
+    "21": [
+      {
+        "ar": "رع-أتوم وابنته في القاعة الفاضية",
+        "en": "Ra-Atum and his daughter in the empty hall"
+      }
+    ]
+  },
+  "pdf_ar": "assets/books/ra-ar.pdf",
+  "pdf_en": "assets/books/ra-en.pdf",
+  "about_tale": true,
+  "source_head_ar": "المصادر",
+  "source_head_en": "Sources"
+}
