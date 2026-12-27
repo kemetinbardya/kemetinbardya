@@ -137,6 +137,11 @@
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/hymns.html</loc>
     <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-oasis-ar.webp</image:loc>
+      <image:title>مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة بقلم أصفر</image:title>
+      <image:caption>مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة بقلم أصفر</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-rif-nut-v2.webp</image:loc>
       <image:title>بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر</image:title>
       <image:caption>بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر</image:caption>
@@ -155,6 +160,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/hymns-en.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-oasis-en.webp</image:loc>
+      <image:title>The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted in yellow</image:title>
+      <image:caption>The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted in yellow</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-raising-of-nut-en-1200.webp</image:loc>
       <image:title>The whole English sheet, «The Raising of Nut»: the title at the top over a line of hieroglyphs, and the hymn written out in English below it on papyrus, with some lines highlighted in yellow</image:title>
@@ -1441,6 +1451,11 @@
       <image:title>غلاف بردية رع — رع، وعينه، وابنته التي رجعت</image:title>
       <image:caption>غلاف بردية رع — رع، وعينه، وابنته التي رجعت</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/ra-barque.webp</image:loc>
+      <image:title>لوحة على ورق بردي: رع برأس كبش وقرص الشمس فوق رأسه، واقفًا في بارجته يحمل الصولجان، وخادماه يجدّفان، والثعبان أبوفيس في الماء تحته. وتحتها ترنيمة «تفنوت — عين الشمس» ومعناها.</image:title>
+      <image:caption>لوحة على ورق بردي: رع برأس كبش وقرص الشمس فوق رأسه، واقفًا في بارجته يحمل الصولجان، وخادماه يجدّفان، والثعبان أبوفيس في الماء تحته. وتحتها ترنيمة «تفنوت — عين الشمس» ومعناها.</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -1454,6 +1469,11 @@
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ra-en-720.jpg</image:loc>
       <image:title>The Papyrus of Ra — Ra, His Eye, and the Daughter Who Returned (cover)</image:title>
       <image:caption>The Papyrus of Ra — Ra, His Eye, and the Daughter Who Returned (cover)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/ra-barque.webp</image:loc>
+      <image:title>A papyrus painting: Ra with a ram’s head and the sun disk above it, standing in his barque with his staff, two attendants rowing, and the serpent Apophis in the water below. Below it, the hymn Tefnut — Eye of the Sun and its meaning.</image:title>
+      <image:caption>A papyrus painting: Ra with a ram’s head and the sun disk above it, standing in his barque with his staff, two attendants rowing, and the serpent Apophis in the water below. Below it, the hymn Tefnut — Eye of the Sun and its meaning.</image:caption>
     </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
