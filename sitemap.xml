@@ -173,6 +173,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/hymns.html"/>
   </url>
   <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/scene.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-oasis-ar.webp</image:loc>
+      <image:title>مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة. ترنيمة «تفنوت — عين الشمس» ومعناها: «تعالَ إلى بيتك، تعالَ إلى بيتك! يا من في أون، تعالَ إلى بيتك… قلبي يحزن عليك، وعيناي تبحثان عنك، أُنادي عليك بالدموع وأنت لا تسمع صوتي». «ملوك هذه الأرض وعظماؤها في مناحة عليك… مضى الفرح بمضيّك… يا سيدتي، مصر حزينة عند قدميك، نساؤها ورجالها بوجوه حزينة، كل شيء ذهب معك». «أعانقك يا سيدة النساء، ابنتي التي خرجت مني». وفي فيلة: «جذل كله في معبدها، فيلة تفرح لأن حتحور دخلت، جاءت من بوجم». «بنت رع، التي بصقها من فمه، في هذا اسمك تفنوت».</image:title>
+      <image:caption>مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة. ترنيمة «تفنوت — عين الشمس» ومعناها: «تعالَ إلى بيتك، تعالَ إلى بيتك! يا من في أون، تعالَ إلى بيتك… قلبي يحزن عليك، وعيناي تبحثان عنك، أُنادي عليك بالدموع وأنت لا تسمع صوتي». «ملوك هذه الأرض وعظماؤها في مناحة عليك… مضى الفرح بمضيّك… يا سيدتي، مصر حزينة عند قدميك، نساؤها ورجالها بوجوه حزينة، كل شيء ذهب معك». «أعانقك يا سيدة النساء، ابنتي التي خرجت مني». وفي فيلة: «جذل كله في معبدها، فيلة تفرح لأن حتحور دخلت، جاءت من بوجم». «بنت رع، التي بصقها من فمه، في هذا اسمك تفنوت».</image:caption>
+    </image:image>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/scene.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/scene-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/scene.html"/>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/scene-en.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-oasis-en.webp</image:loc>
+      <image:title>The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted. The hymn Tefnut — Eye of the Sun and its meaning: “Come to your house, come to your house! You who are in Heliopolis, come to your house. My heart grieves for you, my eyes search for you; I call to you with tears, and you do not hear my voice.” “The kings of this land and its great ones mourn for you. Joy departed when you departed. My lady, Egypt weeps at your feet; its women and its men wear sorrowful faces; everything went with you.” “I embrace you, lady of women, my daughter who came forth from me.” At Philae: “All is glad in her temple; Philae rejoices that Hathor has entered, coming from Biga.” “Daughter of Ra, whom he spat from his mouth: in this is your name Tefnut.”</image:title>
+      <image:caption>The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted. The hymn Tefnut — Eye of the Sun and its meaning: “Come to your house, come to your house! You who are in Heliopolis, come to your house. My heart grieves for you, my eyes search for you; I call to you with tears, and you do not hear my voice.” “The kings of this land and its great ones mourn for you. Joy departed when you departed. My lady, Egypt weeps at your feet; its women and its men wear sorrowful faces; everything went with you.” “I embrace you, lady of women, my daughter who came forth from me.” At Philae: “All is glad in her temple; Philae rejoices that Hathor has entered, coming from Biga.” “Daughter of Ra, whom he spat from his mouth: in this is your name Tefnut.”</image:caption>
+    </image:image>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/scene.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/scene-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/scene.html"/>
+  </url>
+  <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/nun.html</loc>
     <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ar-720.jpg</image:loc>
