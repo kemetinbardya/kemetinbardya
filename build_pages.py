@@ -323,6 +323,10 @@ def update_sitemap(tales):
                         (("ar", SITE + "hymns.html"), ("en", SITE + "hymns-en.html"))))
     blocks.append(block(SITE + "hymns-en.html", "0.5",
                         (("ar", SITE + "hymns.html"), ("en", SITE + "hymns-en.html"))))
+    blocks.append(block(SITE + "scene.html", "0.6",
+                        (("ar", SITE + "scene.html"), ("en", SITE + "scene-en.html"))))
+    blocks.append(block(SITE + "scene-en.html", "0.6",
+                        (("ar", SITE + "scene.html"), ("en", SITE + "scene-en.html"))))
     for t in tales:
         pair = (("ar", SITE + t["slug"] + ".html"), ("en", SITE + t["slug"] + "-en.html"))
         blocks.append(block(pair[0][1], "0.9", pair))
@@ -390,7 +394,7 @@ def main():
             if re.match(r"^[a-z0-9-]+(-en)?\.html$", name) and name not in known:
                 if name in ("index.html", "about.html", "about-en.html", "firsts.html",
                             "firsts-en.html", "admin.html", "404.html",
-                                "hymns.html", "hymns-en.html",
+                                "hymns.html", "hymns-en.html", "scene.html", "scene-en.html",
                                 "downloads.html", "downloads-en.html",
                                 "index-en.html"):
                     continue
