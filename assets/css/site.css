@@ -347,6 +347,13 @@ body{
   color:#6B5B4A;
 }
 
+.foot .foot-social{
+  display:inline-block;
+  margin-top:8px;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+
 .foot .latin{
   display:block;
   font-family:'Cinzel',Georgia,serif;
