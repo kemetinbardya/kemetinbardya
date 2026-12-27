@@ -14,9 +14,9 @@
   "cover_w": 720,
   "cover_h": 1080,
   "summary_ar": "الابنة البعيدة هي تفنوت، عين رع، التي ذهبت بعيدًا ورجعت. قصة تفنوت — العين التي ذهبت بعيدًا والطريق إليها. سبعة وعشرون بابًا على ورق بردي، بالعربية.",
- "seo_title_ar": "الابنة البعيدة — تفنوت، عين رع، التي ذهبت بعيدًا ورجعت",
+  "seo_title_ar": "الابنة البعيدة — تفنوت، عين رع، التي ذهبت بعيدًا ورجعت",
   "summary_en": "The Distant Daughter is Tefnut, the Eye of Ra, who went far away and returned. The Story of Tefnut — the Eye that went far, and the road back to her. Twenty-seven chapters on papyrus, in English.",
- "seo_title_en": "The Distant Daughter — Tefnut, the Eye of Ra, Who Went Far Away and Returned",
+  "seo_title_en": "The Distant Daughter — Tefnut, the Eye of Ra, Who Went Far Away and Returned",
   "blurb_ar": "الابنة البعيدة هي تفنوت، عين رع، التي ذهبت بعيدًا ورجعت. سألت أباها اسمًا. فقال: أنتِ العين. ولم يقل لها اسمًا غيره. ثم خرجت من الباب الصغير في الليل، ومشت في الطريق الطويل، ولم تنظر خلفها.",
   "blurb_en": "The Distant Daughter is Tefnut, the Eye of Ra, who went far away and returned. She asked her father for a name. He said: You are the Eye. And he gave her no other name. Then she went out by the small door in the night, and walked the long road, and did not look back.",
   "pair_note_ar": "كل بردية تُنشر بنسختين: بالعربية والإنجليزية.",
@@ -52,8 +52,100 @@
   "card_blurb_en": "She asked her father for a name, and he gave her only the Eye. So she went out in the night, and walked the long road.",
   "card_alt_ar": "غلاف الابنة البعيدة — قصة تفنوت",
   "card_cover": "assets/cover-ibna-thumb.jpg",
-  "chapter_plates": {},
-  "chapter_plate_alts": {},
+  "chapter_plates": {
+    "1": [
+      {
+        "src": "assets/plates/ibna-plate-01.jpg",
+        "after": 2,
+        "w": 1200,
+        "h": 1800,
+        "paper": "230,218,196"
+      }
+    ],
+    "2": [
+      {
+        "src": "assets/plates/ibna-plate-02.jpg",
+        "after": 2,
+        "w": 1200,
+        "h": 1800,
+        "paper": "230,218,196"
+      }
+    ],
+    "4": [
+      {
+        "src": "assets/plates/ibna-plate-03.jpg",
+        "after": 14,
+        "w": 1200,
+        "h": 1800,
+        "paper": "230,218,196"
+      }
+    ],
+    "9": [
+      {
+        "src": "assets/plates/ibna-plate-04.jpg",
+        "after": 1,
+        "w": 1200,
+        "h": 1800,
+        "paper": "230,218,196"
+      }
+    ],
+    "15": [
+      {
+        "src": "assets/plates/ibna-plate-05.jpg",
+        "after": 0,
+        "w": 1200,
+        "h": 1800,
+        "paper": "230,218,196"
+      }
+    ],
+    "19": [
+      {
+        "src": "assets/plates/ibna-plate-06.jpg",
+        "after": 6,
+        "w": 1200,
+        "h": 1800,
+        "paper": "230,218,196"
+      }
+    ]
+  },
+  "chapter_plate_alts": {
+    "1": [
+      {
+        "ar": "قاعة المعبد: اثنا عشر عمودًا، والملك على كرسيه والكاتب بجانبه، وأربعة كتبة جلوسًا على الأرض، وحوض حجري فارغ في الوسط",
+        "en": "The temple hall: twelve columns, the king on his throne with a scribe beside him, four scribes seated on the floor, and the empty stone basin in the middle"
+      }
+    ],
+    "2": [
+      {
+        "ar": "اللبؤة راقدة تحت الشجرة، والحجر الأملس تحت رأسها، وعظام ملقاة في المقدمة",
+        "en": "The lioness lying under the tree, the smooth stone under her head, bones lying in the foreground"
+      }
+    ],
+    "4": [
+      {
+        "ar": "صف طويل بالجرار أمام باب المخزن، والكاتب جالس على مائدته يسجل الأسماء",
+        "en": "A long queue carrying jars at the storehouse door, the scribe at his table recording the names"
+      }
+    ],
+    "9": [
+      {
+        "ar": "الكاتب عند مقياس النيل، يقيس الماء ويكتب على لوحه، وفي الخلفية مركب على النهر",
+        "en": "The scribe at the Nilometer, measuring the water and writing on his tablet, with a boat on the river behind him"
+      }
+    ],
+    "15": [
+      {
+        "ar": "الكاهن واللبؤة عند النار في الليل، والسماء مليانة نجوم",
+        "en": "The priest and the lioness at the fire at night, under a sky full of stars"
+      }
+    ],
+    "19": [
+      {
+        "ar": "البنت والكاهن عند النيل وقت الغروب، وفي يدها لوح من خشب، ومركب في الماء",
+        "en": "The girl and the priest at the Nile at sunset, a wooden tablet in her hand, a boat on the water"
+      }
+    ]
+  },
   "pdf_ar": "assets/books/ibna-ar.pdf",
   "pdf_en": "assets/books/ibna-en.pdf",
   "also_known_ar": "قصة تفنوت",
