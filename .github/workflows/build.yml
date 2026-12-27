@@ -8,6 +8,8 @@ on:
       - 'content/reading/**.json'
       - 'build_pages.py'
       - 'build_reading.py'
+      - 'head_common.py'
+      - 'refresh_static.py'
   workflow_dispatch:
 
 permissions:
