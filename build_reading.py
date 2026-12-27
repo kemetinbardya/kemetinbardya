@@ -319,7 +319,10 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     kicker = rec.get("kicker_en" if en else "kicker_ar") or ""
     also = rec.get("also_known_en" if en else "also_known_ar") or ""
     also_other = rec.get("also_known_ar" if en else "also_known_en") or ""
-    if also:
+    seo_title = rec.get("seo_title_en" if en else "seo_title_ar")
+    if seo_title:
+        page_title = f"{seo_title} | KEMET IN BARDYA"
+    elif also:
         page_title = f"{title} — {also} | KEMET IN BARDYA"
     else:
         page_title = f"{title} — {sub} | KEMET IN BARDYA"
