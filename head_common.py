@@ -47,10 +47,13 @@ def breadcrumbs(items):
     }
 
 
-def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker, author=None):
-    """chapters: list of (label, url) in reading order."""
+def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker, author=None,
+                image=None, keywords=None, about=None, date_published=None,
+                translation_of=None):
+    """chapters: list of (label, url) in reading order.
+    image is the book's own cover; share stays the social card (thumbnailUrl)."""
     author = author or AUTHOR
-    return {
+    out = {
         "@context": "https://schema.org",
         "@type": "Book",
         "name": name,
@@ -69,7 +72,22 @@ def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker, author=N
             {"@type": "Chapter", "name": n, "url": absu(u), "position": i + 1}
             for i, (n, u) in enumerate(chapters)
         ],
+        "isAccessibleForFree": True,
     }
+    if image:
+        out["image"] = absu(image)
+        if absu(image) != absu(share):
+            out["thumbnailUrl"] = absu(share)
+    if keywords:
+        out["keywords"] = keywords
+    if about:
+        out["about"] = about
+    if date_published:
+        out["datePublished"] = date_published
+    if translation_of:
+        out["workTranslation"] = {"@type": "Book", "url": absu(translation_of),
+                                  "inLanguage": "en" if lang == "ar" else "ar"}
+    return out
 
 
 def chapter_jsonld(label, pos, canon, lang, book_name, book_url, share, author=None):
@@ -120,7 +138,8 @@ def theme_row(lang="ar"):
 def page_head(lang, title, desc, canon, alt_href=None, alt_lang=None,
               og_type="website", up="", share="assets/share/og-site-ar.jpg",
               jsonld=None, prefetch=None, theme="brown", switch=True,
-              preload_ar=False, extra_ld=None, xdefault=None, author=None):
+              preload_ar=False, extra_ld=None, xdefault=None, author=None,
+              image_alt=None):
     d = "rtl" if lang == "ar" else "ltr"
     ground = "#DCCFB6" if theme == "paper" else "#2b1d13"
     parts = [
@@ -164,14 +183,14 @@ def page_head(lang, title, desc, canon, alt_href=None, alt_lang=None,
         '<meta property="og:image:width" content="1200">',
         '<meta property="og:image:height" content="630">',
         '<meta property="og:image:type" content="image/jpeg">',
-        '<meta property="og:image:alt" content="KEMET IN BARDYA">',
+        f'<meta property="og:image:alt" content="{esc(image_alt or "KEMET IN BARDYA")}">',
         f'<meta property="og:locale" content="{"ar_EG" if lang == "ar" else "en_US"}">',
         f'<meta property="og:locale:alternate" content="{"en_US" if lang == "ar" else "ar_EG"}">',
         '<meta name="twitter:card" content="summary_large_image">',
         f'<meta name="twitter:title" content="{esc(title)}">',
         f'<meta name="twitter:description" content="{esc(desc)}">',
         f'<meta name="twitter:image" content="{og_img}">',
-        '<meta name="twitter:image:alt" content="KEMET IN BARDYA">',
+        f'<meta name="twitter:image:alt" content="{esc(image_alt or "KEMET IN BARDYA")}">',
     ]
     for obj in (jsonld, extra_ld):
         if obj:

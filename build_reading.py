@@ -77,12 +77,13 @@ def load(slug):
 
 def head(lang, title, desc, canon, alt_href, og_type="article", up="",
          share="assets/share/og-site-ar.jpg", jsonld=None, extra_ld=None,
-         prefetch=None, theme="brown", switch=True, xdefault=None, author=None):
+         prefetch=None, theme="brown", switch=True, xdefault=None, author=None,
+         image_alt=None):
     return page_head(lang, title, desc, canon, alt_href=alt_href,
                      alt_lang=("en" if lang == "ar" else "ar"), og_type=og_type, up=up,
                      share=share, jsonld=jsonld, extra_ld=extra_ld, prefetch=prefetch,
                      theme=theme, switch=switch, preload_ar=(lang == "ar"), xdefault=xdefault,
-                     author=author or BOOK_AUTHOR)
+                     author=author or BOOK_AUTHOR, image_alt=image_alt)
 
 
 def remember_js(slug, lang, n):
@@ -121,20 +122,21 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     up = "../"
     ch = chapters[n - 1]
     paras = ch["paragraphs"]
+    also = rec.get("also_known_en" if lang == "en" else "also_known_ar") or ""
     word_ar = rec.get("chapter_word_ar", "الفصل")
     word_en = rec.get("chapter_word_en", "Chapter")
     if lang == "ar":
         label = word_ar + " " + ORD_AR[n - 1]
-        title = f"{label} — {rec['title_ar']} — KEMET IN BARDYA"
-        desc = f"{label} من {rec['title_ar']}: {first_sentence(paras[0])}"
+        title = f"{label} — {rec['title_ar']}" + (f" — {also}" if also else "") + " — KEMET IN BARDYA"
+        desc = f"{label} من {rec['title_ar']}" + (f" — {also}" if also else "") + f": {first_sentence(paras[0])}"
         bar_back = rec["title_ar"]
         prev_lbl, next_lbl, back_lbl = "السابق", "التالي", "الفهرس"
         alt_lbl = "English"
         count = f"{arnum(n)} / {arnum(total)}"
     else:
         label = word_en + " " + ORD_EN[n - 1]
-        title = f"{label} — {rec['title_en']} — KEMET IN BARDYA"
-        desc = f"{label} of {rec['title_en']}: {first_sentence(paras[0])}"
+        title = f"{label} — {rec['title_en']}" + (f" — {also}" if also else "") + " — KEMET IN BARDYA"
+        desc = f"{label} of {rec['title_en']}" + (f" — {also}" if also else "") + f": {first_sentence(paras[0])}"
         bar_back = rec["title_en"]
         prev_lbl, next_lbl, back_lbl = "Previous", "Next", "Contents"
         alt_lbl = "Arabic"
@@ -143,11 +145,11 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     ch_name = ch["title"] or ""
     if ch_name:
         if lang == "ar":
-            title = f"{label} · {ch_name} — {rec['title_ar']} — KEMET IN BARDYA"
-            desc = f"{label} · {ch_name} من {rec['title_ar']}: {first_sentence(paras[0])}"
+            title = f"{label} · {ch_name} — {rec['title_ar']}" + (f" — {also}" if also else "") + " — KEMET IN BARDYA"
+            desc = f"{label} · {ch_name} من {rec['title_ar']}" + (f" — {also}" if also else "") + f": {first_sentence(paras[0])}"
         else:
-            title = f"{label} · {ch_name} — {rec['title_en']} — KEMET IN BARDYA"
-            desc = f"{label} · {ch_name} of {rec['title_en']}: {first_sentence(paras[0])}"
+            title = f"{label} · {ch_name} — {rec['title_en']}" + (f" — {also}" if also else "") + " — KEMET IN BARDYA"
+            desc = f"{label} · {ch_name} of {rec['title_en']}" + (f" — {also}" if also else "") + f": {first_sentence(paras[0])}"
 
     canon = f"{SITE}{slug}{'-en' if lang == 'en' else ''}/{n:02d}.html"
     other_abs = f"{SITE}{slug}-en/{n:02d}.html" if lang == "ar" else f"{SITE}{slug}/{n:02d}.html"
@@ -274,7 +276,14 @@ def signature(lang):
 
 def cover_figure(rec, lang):
     base = rec.get("cover_en_img" if lang == "en" else "cover_ar_img") or "cover-ar"
-    alt = rec.get("title_en" if lang == "en" else "title_ar")
+    title = rec.get("title_en" if lang == "en" else "title_ar")
+    also = rec.get("also_known_en" if lang == "en" else "also_known_ar") or ""
+    sub = rec.get("subtitle_en" if lang == "en" else "subtitle_ar") or ""
+    tail = also or sub
+    if lang == "en":
+        alt = (title + " — " + tail + " (cover)") if tail else title
+    else:
+        alt = ("غلاف " + title + " — " + tail) if tail else ("غلاف " + title)
     w, h = rec.get("cover_w", 720), rec.get("cover_h", 1080)
     return f'''  <figure class="cover"><picture>
     <source type="image/webp" srcset="assets/img/{base}-360.webp 360w, assets/img/{base}-540.webp 540w, assets/img/{base}-720.webp 720w" sizes="(max-width:760px) 94vw, 660px">
@@ -294,12 +303,28 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     title = rec["title_en"] if en else rec["title_ar"]
     sub = rec.get("subtitle_en" if en else "subtitle_ar") or ""
     kicker = rec.get("kicker_en" if en else "kicker_ar") or ""
-    if en:
-        page_title = f"{title} — {sub} | KEMET IN BARDYA"
-        desc = rec.get("summary_en") or f"{title}: {sub}"
+    also = rec.get("also_known_en" if en else "also_known_ar") or ""
+    also_other = rec.get("also_known_ar" if en else "also_known_en") or ""
+    if also:
+        page_title = f"{title} — {also} | KEMET IN BARDYA"
     else:
         page_title = f"{title} — {sub} | KEMET IN BARDYA"
+    if en:
+        desc = rec.get("summary_en") or f"{title}: {sub}"
+    else:
         desc = rec.get("summary_ar") or f"{title}: {sub}"
+    cover = "assets/img/%s-720.jpg" % (rec.get("cover_en_img" if en else "cover_ar_img") or "cover-ar")
+    keywords = [k for k in (title, also, also_other, sub,
+                            "Ancient Egypt" if en else "مصر القديمة",
+                            "mythology" if en else "أساطير") if k]
+    about = None
+    about_name = rec.get("about_en" if en else "about_ar") or ""
+    if about_name:
+        about = [{"@type": "Thing", "name": about_name,
+                  "alternateName": rec.get("about_ar" if en else "about_en") or ""}]
+        same = rec.get("about_same_as")
+        if same:
+            about[0]["sameAs"] = same
     canon = f"{SITE}{slugpage}.html"
     alt = f"{slugpage.replace('-en', '')}{'' if en else '-en'}.html"
     share = f"assets/share/og-{slug}-{lang}.jpg"
@@ -310,9 +335,13 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
         chaps.append(((lab + " · " + nm) if nm else lab, f"{slugpage}/{i:02d}.html"))
     out = [head(lang, page_title, desc, canon, SITE + alt, og_type="book", share=share,
                 xdefault=(canon if not en else SITE + slug + ".html"),
+                image_alt=(title + " — " + also) if also else title,
                 jsonld=book_jsonld(title, rec["title_ar"] if en else rec["title_en"],
                                    canon, SITE + alt, lang, share, chaps, desc,
-                                   author=BOOK_AUTHOR))]
+                                   author=BOOK_AUTHOR, image=cover, keywords=keywords,
+                                   about=about, date_published=rec.get("date_published"),
+                                   translation_of=(SITE + slug + "-en.html" if not en
+                                                   else SITE + slug + ".html")))]
     out.append(f'<body class="warm read" data-lang="{lang}" data-book="{slug}">')
     out.append('<div class="wrap">')
     out.append(theme_row(lang))

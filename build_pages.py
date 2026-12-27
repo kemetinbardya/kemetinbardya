@@ -249,7 +249,7 @@ def _lastmod(path):
         return TODAY
 
 
-PLATE_RE = re.compile(r'<img[^>]+src="([^"]*assets/(?:plates|img)/[^"]+)"[^>]*>')
+PLATE_RE = re.compile(r'<img[^>]+src="([^"]*assets/(?:(?:plates|img)/[^"]+|cover-[^"]+))"[^>]*>')
 # temporary art is not worth telling Google about
 SKIP_IMAGE = ('placeholder',)
 
@@ -291,6 +291,7 @@ def update_sitemap(tales):
             out.append("      <image:loc>%s</image:loc>" % src)
             if alt:
                 out.append("      <image:title>%s</image:title>" % esc(alt))
+                out.append("      <image:caption>%s</image:caption>" % esc(alt))
             out.append("    </image:image>")
         out += ["    <lastmod>%s</lastmod>" % lm,
                "    <changefreq>monthly</changefreq>",
