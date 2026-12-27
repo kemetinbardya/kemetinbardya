@@ -1451,11 +1451,6 @@
       <image:title>غلاف بردية رع — رع، وعينه، وابنته التي رجعت</image:title>
       <image:caption>غلاف بردية رع — رع، وعينه، وابنته التي رجعت</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/ra-barque.webp</image:loc>
-      <image:title>لوحة على ورق بردي: رع برأس كبش وقرص الشمس فوق رأسه، واقفًا في بارجته يحمل الصولجان، وخادماه يجدّفان، والثعبان أبوفيس في الماء تحته. وتحتها ترنيمة «تفنوت — عين الشمس» ومعناها.</image:title>
-      <image:caption>لوحة على ورق بردي: رع برأس كبش وقرص الشمس فوق رأسه، واقفًا في بارجته يحمل الصولجان، وخادماه يجدّفان، والثعبان أبوفيس في الماء تحته. وتحتها ترنيمة «تفنوت — عين الشمس» ومعناها.</image:caption>
-    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -1470,11 +1465,6 @@
       <image:title>The Papyrus of Ra — Ra, His Eye, and the Daughter Who Returned (cover)</image:title>
       <image:caption>The Papyrus of Ra — Ra, His Eye, and the Daughter Who Returned (cover)</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/ra-barque.webp</image:loc>
-      <image:title>A papyrus painting: Ra with a ram’s head and the sun disk above it, standing in his barque with his staff, two attendants rowing, and the serpent Apophis in the water below. Below it, the hymn Tefnut — Eye of the Sun and its meaning.</image:title>
-      <image:caption>A papyrus painting: Ra with a ram’s head and the sun disk above it, standing in his barque with his staff, two attendants rowing, and the serpent Apophis in the water below. Below it, the hymn Tefnut — Eye of the Sun and its meaning.</image:caption>
-    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -1484,6 +1474,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/01.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-05-sheet.webp</image:loc>
+      <image:title>رع ينزل في الحقل وقت الظهيرة</image:title>
+      <image:caption>رع ينزل في الحقل وقت الظهيرة</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1493,6 +1488,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/01.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-05-sheet.webp</image:loc>
+      <image:title>Ra coming down into the field at noon</image:title>
+      <image:caption>Ra coming down into the field at noon</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1520,6 +1520,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/03.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-01-sheet.webp</image:loc>
+      <image:title>المركب في نهر الليل، والحية تفتح فمها في الماء</image:title>
+      <image:caption>المركب في نهر الليل، والحية تفتح فمها في الماء</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1529,6 +1534,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/03.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-01-sheet.webp</image:loc>
+      <image:title>The barque on the river of night, the serpent opening its mouth in the water</image:title>
+      <image:caption>The barque on the river of night, the serpent opening its mouth in the water</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1574,6 +1584,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/06.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-06-sheet.webp</image:loc>
+      <image:title>مجلس الآلهة في قاعة إيونو، ونون واقفًا</image:title>
+      <image:caption>مجلس الآلهة في قاعة إيونو، ونون واقفًا</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1583,6 +1598,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/06.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-06-sheet.webp</image:loc>
+      <image:title>The council of the gods in the hall of Iunu, with Nun standing</image:title>
+      <image:caption>The council of the gods in the hall of Iunu, with Nun standing</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1610,6 +1630,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/08.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-03-sheet.webp</image:loc>
+      <image:title>اللبؤة تمشي بين القتلى</image:title>
+      <image:caption>اللبؤة تمشي بين القتلى</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1619,6 +1644,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/08.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-03-sheet.webp</image:loc>
+      <image:title>The lioness walking among the dead</image:title>
+      <image:caption>The lioness walking among the dead</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1646,6 +1676,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/10.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-07-sheet.webp</image:loc>
+      <image:title>اللبؤة تشرب من حقل الجعة الحمراء</image:title>
+      <image:caption>اللبؤة تشرب من حقل الجعة الحمراء</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1655,6 +1690,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/10.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-07-sheet.webp</image:loc>
+      <image:title>The lioness drinking from the field of red beer</image:title>
+      <image:caption>The lioness drinking from the field of red beer</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1664,6 +1704,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/11.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-04-sheet.webp</image:loc>
+      <image:title>نوت مقوّسة فوق العالم</image:title>
+      <image:caption>نوت مقوّسة فوق العالم</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1673,6 +1718,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/11.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-04-sheet.webp</image:loc>
+      <image:title>Nut arched over the world</image:title>
+      <image:caption>Nut arched over the world</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1682,6 +1732,16 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/12.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-11-sheet.webp</image:loc>
+      <image:title>شو يرفع تفنوت</image:title>
+      <image:caption>شو يرفع تفنوت</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-08-sheet.webp</image:loc>
+      <image:title>نوت بقرة فوق إيونو، وشو تحتها</image:title>
+      <image:caption>نوت بقرة فوق إيونو، وشو تحتها</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1691,6 +1751,16 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/12.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-11-sheet.webp</image:loc>
+      <image:title>Shu lifting Tefnut</image:title>
+      <image:caption>Shu lifting Tefnut</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-08-sheet.webp</image:loc>
+      <image:title>Nut as a cow above Iunu, with Shu beneath her</image:title>
+      <image:caption>Nut as a cow above Iunu, with Shu beneath her</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1790,6 +1860,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/18.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-02-sheet.webp</image:loc>
+      <image:title>تفنوت وحدها في الجنوب</image:title>
+      <image:caption>تفنوت وحدها في الجنوب</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1799,6 +1874,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/18.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-02-sheet.webp</image:loc>
+      <image:title>Tefnut alone in the south</image:title>
+      <image:caption>Tefnut alone in the south</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1826,6 +1906,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/20.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-09-sheet.webp</image:loc>
+      <image:title>عودة اللبؤة بين بوابات القرية</image:title>
+      <image:caption>عودة اللبؤة بين بوابات القرية</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1835,6 +1920,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/20.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-09-sheet.webp</image:loc>
+      <image:title>The lioness returning between the village gates</image:title>
+      <image:caption>The lioness returning between the village gates</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1844,6 +1934,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra/21.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-10-sheet.webp</image:loc>
+      <image:title>رع-أتوم وابنته في القاعة الفاضية</image:title>
+      <image:caption>رع-أتوم وابنته في القاعة الفاضية</image:caption>
+    </image:image>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1853,476 +1948,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/21.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/21.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/21.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/21.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/22.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/22.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/22.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/22.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/22.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/22.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/22.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/22.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/23.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/23.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/23.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/23.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/23.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/23.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/23.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/23.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/24.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/24.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/24.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/24.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/24.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/24.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/24.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/24.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra.html</loc>
     <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ra-ar-720.jpg</image:loc>
-      <image:title>غلاف بردية رع — رع، وعينه، وابنته التي رجعت</image:title>
-      <image:caption>غلاف بردية رع — رع، وعينه، وابنته التي رجعت</image:caption>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/ra-plate-10-sheet.webp</image:loc>
+      <image:title>Ra-Atum and his daughter in the empty hall</image:title>
+      <image:caption>Ra-Atum and his daughter in the empty hall</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/ra-barque.webp</image:loc>
-      <image:title>لوحة على ورق بردي: رع برأس كبش وقرص الشمس فوق رأسه، واقفًا في بارجته يحمل الصولجان، وخادماه يجدّفان، والثعبان أبوفيس في الماء تحته. وتحتها ترنيمة «تفنوت — عين الشمس» ومعناها.</image:title>
-      <image:caption>لوحة على ورق بردي: رع برأس كبش وقرص الشمس فوق رأسه، واقفًا في بارجته يحمل الصولجان، وخادماه يجدّفان، والثعبان أبوفيس في الماء تحته. وتحتها ترنيمة «تفنوت — عين الشمس» ومعناها.</image:caption>
-    </image:image>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en.html</loc>
-    <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ra-en-720.jpg</image:loc>
-      <image:title>The Papyrus of Ra — Ra, His Eye, and the Daughter Who Returned (cover)</image:title>
-      <image:caption>The Papyrus of Ra — Ra, His Eye, and the Daughter Who Returned (cover)</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/ra-barque.webp</image:loc>
-      <image:title>A papyrus painting: Ra with a ram’s head and the sun disk above it, standing in his barque with his staff, two attendants rowing, and the serpent Apophis in the water below. Below it, the hymn Tefnut — Eye of the Sun and its meaning.</image:title>
-      <image:caption>A papyrus painting: Ra with a ram’s head and the sun disk above it, standing in his barque with his staff, two attendants rowing, and the serpent Apophis in the water below. Below it, the hymn Tefnut — Eye of the Sun and its meaning.</image:caption>
-    </image:image>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/01.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/01.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/01.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/01.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/01.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/01.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/01.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/01.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/02.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/02.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/02.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/02.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/02.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/02.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/02.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/02.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/03.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/03.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/03.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/03.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/03.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/03.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/03.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/03.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/04.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/04.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/04.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/04.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/04.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/04.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/04.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/04.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/05.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/05.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/05.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/05.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/05.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/05.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/05.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/05.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/06.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/06.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/06.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/06.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/06.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/06.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/06.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/06.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/07.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/07.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/07.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/07.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/07.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/07.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/07.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/07.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/08.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/08.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/08.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/08.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/08.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/08.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/08.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/08.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/09.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/09.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/09.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/09.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/09.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/09.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/09.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/09.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/10.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/10.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/10.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/10.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/10.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/10.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/10.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/10.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/11.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/11.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/11.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/11.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/11.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/11.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/11.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/11.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/12.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/12.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/12.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/12.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/12.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/12.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/12.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/12.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/13.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/13.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/13.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/13.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/13.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/13.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/13.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/13.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/14.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/14.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/14.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/14.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/14.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/14.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/14.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/14.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/15.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/15.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/15.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/15.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/15.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/15.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/15.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/15.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/16.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/16.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/16.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/16.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/16.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/16.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/16.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/16.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/17.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/17.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/17.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/17.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/17.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/17.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/17.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/17.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/18.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/18.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/18.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/18.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/18.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/18.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/18.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/18.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/19.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/19.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/19.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/19.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/19.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/19.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/19.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/19.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/20.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/20.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/20.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/20.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/20.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/20.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/20.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/20.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra/21.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://kemetinbardya.github.io/kemetinbardya/ra/21.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://kemetinbardya.github.io/kemetinbardya/ra-en/21.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/ra/21.html"/>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/ra-en/21.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
