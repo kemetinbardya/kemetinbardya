@@ -48,5 +48,7 @@
   "chapter_plate_alts": {},
   "pdf_ar": "",
   "pdf_en": "assets/books/ra-en.pdf",
-  "about_tale": true
+  "about_tale": true,
+  "source_head_ar": "المصادر",
+  "source_head_en": "Sources"
 }
