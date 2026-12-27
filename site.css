@@ -1,0 +1,1531 @@
+/* كيميت إن بردية — Kemet in Bardya
+   Papyrus leaves on a dark ground. Mobile first. */
+
+:root{
+  --ground:#DCCFB6;
+  --ground-hi:#141210;
+  --ink:#2B2118;
+  --ink-soft:#5A4A3A;
+  --turq:#17807A;
+  --turq-dim:#1F7A70;
+  --blue:#26558f;
+  --cream:#F1E9D9;
+  --leaf-pad:clamp(26px,7.2vw,44px);
+  --tear-t:url(../tear-top-brown.png);
+  --tear-b:url(../tear-bottom-brown.png);
+  --tear-l:url(../tear-left-brown.png);
+  --tear-r:url(../tear-right-brown.png);
+}
+
+
+/* ---------- every link, on both papers ---------- */
+
+a{color:#17807A}
+a:hover,a:focus-visible{color:#1F7A70}
+
+*{box-sizing:border-box}
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+body{
+  margin:0;
+  background-color:#2b1d13;
+  background-image:url(../ground-brown.webp);
+  background-size:820px auto;
+  background-position:center top;
+  background-repeat:repeat;
+  color:var(--cream);
+  font-family:'Amiri',Georgia,'Times New Roman',serif;
+  -webkit-font-smoothing:antialiased;
+}
+
+.wrap{
+  max-width:760px;
+  margin:0 auto;
+  padding:0 12px 56px;
+}
+
+/* ---------- the bar on the dark ground ---------- */
+
+.bar{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:12px;
+  padding:16px 6px 10px;
+  font-size:15px;
+  line-height:1.6;
+}
+
+.bar a{
+  color:var(--turq);
+  text-decoration:none;
+  border-bottom:1px solid rgba(20,98,94,.32);
+  padding-bottom:1px;
+}
+
+.bar a:hover,.bar a:focus-visible{color:#1F7A70;border-bottom-color:rgba(14,76,73,.6)}
+.bar a:focus-visible{outline:2px solid var(--turq-dim);outline-offset:4px;border-radius:2px}
+
+.bar .bar-en{font-family:'Playfair Display',Georgia,serif;letter-spacing:.04em}
+
+/* ---------- papyrus leaf ---------- */
+
+.leaf{
+  position:relative;
+  margin:20px 0;
+  padding:var(--leaf-pad);
+  color:var(--ink);
+  background-image:url(../paper.jpg);
+  background-size:200% auto;
+  background-position:center top;
+  background-repeat:repeat-y;
+  -webkit-mask-image:url(../torn.png);
+  mask-image:url(../torn.png);
+  -webkit-mask-size:100% 100%;
+  mask-size:100% 100%;
+  -webkit-mask-repeat:no-repeat;
+  mask-repeat:no-repeat;
+  filter:drop-shadow(0 12px 20px rgba(96,76,46,.24));
+}
+
+/* burnt, darkened rim like the book's page edge */
+.leaf::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  box-shadow:
+    inset 0 0 30px rgba(43,33,24,.34),
+    inset 0 0 6px rgba(43,33,24,.42);
+}
+
+.leaf--tight{padding:clamp(20px,5.5vw,32px)}
+
+/* ---------- type on paper ---------- */
+
+.leaf p{
+  margin:0 0 1.15em;
+  font-size:clamp(19px,5.15vw,21.5px);
+  line-height:2.02;
+  text-align:justify;
+  text-justify:inter-word;
+}
+
+.leaf p:last-child{margin-bottom:0}
+
+/* centred blocks must beat the justified paragraph rule */
+.leaf--title p{text-align:center}
+.leaf--title .title-line{margin-bottom:0}
+
+.lede{
+  font-size:clamp(20px,5.5vw,23px);
+  line-height:1.95;
+  text-align:justify;
+  margin:0 0 1em;
+}
+
+.lede:last-child{margin-bottom:0}
+
+/* ---------- title blocks ---------- */
+
+.leaf--title{
+  text-align:center;
+  padding:clamp(34px,9vw,56px) var(--leaf-pad) clamp(30px,8vw,48px);
+}
+
+.glyphs{
+  font-family:'Noto Sans Egyptian Hieroglyphs',serif;
+  font-size:clamp(20px,5.6vw,26px);
+  letter-spacing:.24em;
+  color:#217d78;
+  opacity:.92;
+  margin:0 0 18px;
+  unicode-bidi:isolate;
+}
+
+.site-name{
+  font-size:clamp(33px,10.2vw,52px);
+  font-weight:700;
+  line-height:1.25;
+  margin:0;
+  color:#2B2118;
+}
+
+.rule{
+  width:78px;
+  height:1.5px;
+  margin:20px auto;
+  background:linear-gradient(90deg,rgba(30,74,128,0),#1e4a80 50%,rgba(30,74,128,0));
+}
+
+.title-line{
+  margin:0;
+  font-size:clamp(16px,4.4vw,18px);
+  color:#5A4A3A;
+}
+
+.tale-name{
+  font-size:clamp(30px,8.8vw,42px);
+  font-weight:700;
+  line-height:1.3;
+  margin:0 0 4px;
+  color:#2B2118;
+}
+
+.tale-sub{
+  margin:0;
+  font-size:clamp(17px,4.7vw,20px);
+  color:#5A4A3A;
+}
+
+.tale-meta{
+  margin:14px 0 0;
+  font-size:clamp(14px,3.9vw,16px);
+  color:#5A4A3A;
+}
+
+/* ---------- ornament ---------- */
+
+.orn{
+  margin:26px 0 2px;
+  text-align:center;
+  color:#17807A;
+  font-size:13px;
+  letter-spacing:.9em;
+  opacity:.75;
+  unicode-bidi:isolate;
+}
+
+/* ---------- cover on the ground ---------- */
+
+.cover{
+  margin:8px auto 22px;
+  padding:0;
+  width:min(74%,330px);
+  filter:drop-shadow(0 18px 26px rgba(0,0,0,.65));
+}
+
+.cover img{display:block;width:100%;height:auto;border-radius:2px}
+
+/* ---------- plates ---------- */
+
+.leaf--plate{
+  padding:0;
+  background:none;
+}
+
+.leaf--plate img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+/* ---------- source ---------- */
+
+.leaf--source p{
+  font-size:clamp(16px,4.3vw,18px);
+  line-height:1.95;
+  color:#2B2118;
+}
+
+.source-head{
+  margin:0 0 14px;
+  font-size:clamp(19px,5vw,22px);
+  font-weight:700;
+  color:#2B2118;
+}
+
+.source-list{
+  margin:0 0 1.1em;
+  padding-inline-start:1.1em;
+}
+
+.source-list li{
+  font-size:clamp(16px,4.3vw,18px);
+  line-height:1.95;
+  margin-bottom:.5em;
+  color:#2B2118;
+}
+
+/* ---------- tales list (home) ---------- */
+
+.list-head{
+  margin:34px 6px 6px;
+  font-size:clamp(16px,4.4vw,18px);
+  font-weight:400;
+  color:#17807A;
+  text-align:center;
+}
+
+.tale-card{display:block;text-decoration:none;color:inherit}
+
+.tale-card .row{
+  display:flex;
+  gap:clamp(16px,4.5vw,26px);
+  align-items:flex-start;
+}
+
+.tale-card img{
+  width:clamp(96px,27vw,132px);
+  height:auto;
+  display:block;
+  border-radius:1px;
+  box-shadow:0 8px 16px rgba(20,16,12,.4);
+  flex:0 0 auto;
+}
+
+.tale-card .body{flex:1 1 auto;min-width:0}
+
+.kicker{
+  display:block;
+  font-size:clamp(13px,3.6vw,15px);
+  color:#5A4A3A;
+  margin-bottom:6px;
+}
+
+.tale-card h3{
+  margin:0 0 6px;
+  font-size:clamp(23px,6.4vw,29px);
+  font-weight:700;
+  line-height:1.3;
+  color:#2B2118;
+}
+
+.tale-card .sub{
+  margin:0 0 12px;
+  font-size:clamp(16px,4.3vw,18px);
+  line-height:1.75;
+  color:#4a3a28;
+}
+
+.cta{
+  display:inline-block;
+  font-size:clamp(15px,4vw,17px);
+  color:#2B2118;
+  border-bottom:1px solid rgba(43,33,24,.5);
+  padding-bottom:2px;
+}
+
+.tale-card:hover .cta{border-bottom-color:#2B2118}
+
+
+/* ---------- maker's mark at the foot of a tale ---------- */
+
+.leaf .mark{
+  margin:2.6em 0 0;
+  text-align:center;
+  font-size:clamp(14px,3.9vw,16px);
+  line-height:1.9;
+  color:var(--ink-soft);
+}
+
+.leaf .mark::before{
+  content:"";
+  display:block;
+  width:36px;
+  height:1px;
+  margin:0 auto 14px;
+  background:linear-gradient(90deg,rgba(20,98,94,0),rgba(20,98,94,.9),rgba(20,98,94,0));
+}
+
+.leaf .mark--en{
+  font-family:'Cinzel',Georgia,serif;
+  font-size:clamp(11px,3.1vw,12px);
+  letter-spacing:.34em;
+  color:#2b5f8f;
+  text-indent:.34em;
+}
+
+/* ---------- footer on the ground ---------- */
+
+.foot{
+  margin:34px 0 0;
+  text-align:center;
+  font-size:14px;
+  line-height:2;
+  color:#6B5B4A;
+}
+
+.foot .foot-social{
+  display:inline-block;
+  margin-top:8px;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+
+.foot .latin{
+  display:block;
+  font-family:'Cinzel',Georgia,serif;
+  font-size:11px;
+  letter-spacing:.34em;
+  color:#5b7ea8;
+  margin-top:6px;
+}
+
+.foot a{color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.3)}
+
+/* ---------- english edition ---------- */
+
+.en .leaf p,
+.en .lede{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(18px,4.9vw,20.5px);
+  line-height:1.88;
+  text-align:left;
+}
+
+.en .site-name,
+.en .tale-name{
+  font-family:'Cinzel',Georgia,serif;
+  font-weight:700;
+  letter-spacing:.02em;
+  line-height:1.3;
+}
+
+.en .tale-name{font-size:clamp(24px,6.4vw,34px)}
+
+.en .tale-sub,
+.en .title-line{
+  font-family:'Playfair Display',Georgia,serif;
+  font-style:italic;
+  letter-spacing:.02em;
+}
+
+.en .leaf--source p,
+.en .source-list li{font-size:clamp(15px,4.1vw,17px);line-height:1.8}
+
+.en .leaf--title p{text-align:center}
+
+@media (min-width:520px){
+  .en .leaf p{text-align:justify}
+  .en .leaf--title p{text-align:center}
+}
+
+@media (min-width:600px){
+  .wrap{padding:0 20px 72px}
+  .leaf{margin:26px 0}
+}
+
+/* on wide screens the leaf is at its widest, so show the sheet at close to
+   its native density instead of magnifying the weave */
+@media (min-width:820px){
+  .leaf{background-size:101% auto}
+}
+
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+}
+
+/* ---------- warm variant: deep brown ground instead of near-black ---------- */
+
+html[data-theme="paper"] body{
+  background-color:#DCCFB6;
+  background-image:url(../ground-paper.webp);
+  background-size:820px auto;
+  background-position:center top;
+  background-repeat:repeat;
+  color:#2B2118;
+}
+
+html[data-theme="paper"] body .bar a{color:#17807A;border-bottom-color:rgba(20,98,94,.4)}
+html[data-theme="paper"] body .bar a:hover,html[data-theme="paper"] body .bar a:focus-visible{color:#1F7A70;border-bottom-color:rgba(14,76,73,.7)}
+html[data-theme="paper"] body .list-head{color:#17807A}
+html[data-theme="paper"] body .foot{color:#5A4A3A}
+html[data-theme="paper"] body .foot .latin{color:#7c9cc4}
+html[data-theme="paper"] body .foot a{color:#17807A;border-bottom-color:rgba(20,98,94,.4)}
+html[data-theme="paper"] body .leaf{filter:drop-shadow(0 10px 18px rgba(96,76,46,.22))}
+html[data-theme="paper"] body .cover{filter:drop-shadow(0 14px 22px rgba(96,76,46,.28))}
+
+html[data-theme="paper"]{
+  --cream:#2B2118;
+  --tear-t:url(../tear-top.png);
+  --tear-b:url(../tear-bottom.png);
+  --tear-l:url(../tear-left.png);
+  --tear-r:url(../tear-right.png);
+}
+
+/* text that sits straight on the brown ground */
+body .foot{color:#c0b19a}
+body .foot .latin{color:#7c9cc4}
+body .foot a{color:#17807A;border-bottom-color:rgba(20,98,94,.32)}
+body .foot{border-top:1px solid rgba(42,157,143,.22);padding-top:22px}
+
+/* ---------- blurb under the title ---------- */
+
+.leaf--blurb{padding-top:clamp(24px,6.5vw,36px);padding-bottom:clamp(24px,6.5vw,36px)}
+
+.leaf--blurb .blurb{
+  margin:0 0 18px;
+  font-size:clamp(17px,4.5vw,19px);
+  line-height:1.98;
+  color:#2B2118;
+  text-align:start;
+}
+
+.leaf--blurb .blurb-dl{margin:0;text-align:start}
+
+.leaf--blurb .blurb-dl a{
+  font-size:clamp(15px,4vw,17px);
+  color:#2B2118;
+  text-decoration:none;
+  border-bottom:1px solid rgba(20,98,94,.75);
+  padding-bottom:3px;
+}
+
+.leaf--blurb .blurb-dl a:hover,.leaf--blurb .blurb-dl a:focus-visible{
+  color:#1c4f7a;
+  border-bottom-color:#1c4f7a;
+}
+
+/* ---------- downloads ---------- */
+
+.dl-head{
+  margin:0 0 10px;
+  font-size:clamp(19px,5vw,22px);
+  font-weight:700;
+  color:#2B2118;
+}
+
+.dl-note{
+  margin:0 0 18px;
+  font-size:clamp(16px,4.3vw,18px);
+  line-height:1.95;
+  color:#2B2118;
+}
+
+.dl-list{list-style:none;margin:0;padding:0}
+
+.dl-list li+li{border-top:1px solid rgba(43,33,24,.16)}
+
+.dl-list a{
+  display:block;
+  padding:12px 0;
+  text-decoration:none;
+  color:#2B2118;
+}
+
+.dl-title{display:block;font-size:clamp(18px,4.7vw,20px);font-weight:700;line-height:1.5}
+
+.dl-size{
+  display:block;
+  margin-top:4px;
+  font-size:clamp(13px,3.7vw,15px);
+  color:#5A4A3A;
+}
+
+.dl-list a:hover .dl-title,.dl-list a:focus-visible .dl-title{color:#1c4f7a}
+
+/* ---------- the two editions, side by side ---------- */
+
+.pair-note{
+  margin:0 0 12px;
+  font-size:clamp(15px,4vw,17px);
+  line-height:1.9;
+  color:#5A4A3A;
+  text-align:start;
+}
+
+.pair{
+  display:flex;
+  gap:10px;
+  margin:0;
+  text-align:start;
+}
+
+.pair a{
+  flex:1 1 0;
+  min-width:0;
+  display:block;
+  padding:12px 10px;
+  text-decoration:none;
+  color:#2B2118;
+  border:1px solid rgba(20,98,94,.5);
+  border-radius:2px;
+  transition:border-color .15s ease,background-color .15s ease;
+}
+
+.pair a:hover,.pair a:focus-visible{
+  border-color:#1e4a80;
+  background:rgba(20,98,94,.06);
+}
+
+.pair-label{display:block;font-size:clamp(15px,4vw,17px);font-weight:700;line-height:1.6}
+
+.pair-size{
+  display:block;
+  margin-top:3px;
+  font-size:clamp(12px,3.4vw,13.5px);
+  color:#5A4A3A;
+}
+
+/* ---------- the wordmark, Latin only ---------- */
+
+.site-name--latin{
+  font-family:'Cinzel',Georgia,serif;
+  font-weight:700;
+  letter-spacing:.02em;
+  font-size:clamp(20px,6.1vw,34px);
+  line-height:1.45;
+  white-space:nowrap;
+}
+
+.leaf .lede{
+  text-align:center;
+  text-wrap:balance;
+  font-size:clamp(18px,4.7vw,20px);
+  line-height:1.95;
+}
+
+.wordmark{
+  font-family:'Cinzel',Georgia,serif;
+  letter-spacing:.06em;
+}
+
+.bar a.wordmark{letter-spacing:.06em}
+
+/* the site name inside running text */
+.wm{font-family:'Cinzel',Georgia,serif;font-size:.86em;letter-spacing:.03em;white-space:nowrap;unicode-bidi:isolate;direction:ltr}
+
+/* ================= the eye, above the name ================= */
+
+.logo{
+  display:block;
+  margin:0 auto clamp(12px,3vw,16px);
+  width:clamp(76px,20vw,96px);
+  height:auto;
+}
+
+.logo--sm{
+  width:clamp(54px,15vw,68px);
+  margin-bottom:clamp(10px,2.6vw,14px);
+}
+
+/* ================= turquoise, pushed further =================
+   Faience, not cyan: one strong turquoise for marks and edges,
+   a deeper one for anything that has to be read on papyrus. */
+
+:root{
+  --faience:#17807A;
+  --faience-deep:#12706b;
+  --faience-ink:#0f5c58;
+}
+
+/* the rule under a name: a faience thread with a small bead */
+.rule{
+  width:112px;
+  height:1.6px;
+  background:linear-gradient(90deg,rgba(20,98,94,0),#17807A 50%,rgba(20,98,94,0));
+  position:relative;
+}
+.rule::after{
+  content:"";
+  position:absolute;
+  left:50%;top:50%;
+  width:6px;height:6px;
+  margin:-3px 0 0 -3px;
+  background:#17807A;
+  transform:rotate(45deg);
+  box-shadow:0 0 0 3.5px rgba(246,239,220,.92);
+}
+
+/* a turquoise edge just inside the torn deckle of every leaf */
+.leaf:not(.leaf--plate)::before{
+  content:"";
+  position:absolute;
+  left:16%;right:16%;top:10px;
+  height:1.5px;
+  background:linear-gradient(90deg,rgba(20,98,94,0),rgba(20,98,94,.8) 16%,rgba(20,98,94,.8) 84%,rgba(20,98,94,0));
+  pointer-events:none;
+}
+
+/* ornaments and section marks */
+.orn{color:#17807A;opacity:.95;letter-spacing:.72em}
+.orn::before,.orn::after{color:rgba(20,98,94,.45)}
+
+/* small labels on papyrus */
+.kicker{color:var(--faience-deep)}
+.tale-meta{color:var(--faience-deep)}
+.title-line{color:var(--faience-deep)}
+.pair-note{color:#4a3a28}
+.source-head{color:#2B2118}
+
+/* links on papyrus read turquoise, deep enough to stay legible */
+.cta{color:var(--faience-deep);border-bottom:1.6px solid rgba(20,98,94,.85)}
+.tale-card:hover .cta{color:var(--faience-ink);border-bottom-color:var(--faience-ink)}
+.blurb-dl a{color:var(--faience-deep);border-bottom-color:rgba(20,98,94,.85)}
+.blurb-dl a:hover,.blurb-dl a:focus-visible{color:var(--faience-ink);border-bottom-color:var(--faience-ink)}
+.dl-list a:hover .dl-title,.dl-list a:focus-visible .dl-title{color:var(--faience-ink)}
+.dl-list li+li{border-top:1px solid rgba(20,98,94,.28)}
+.pair a{border:1.5px solid rgba(20,98,94,.7);background:rgba(20,98,94,.045)}
+.pair a:hover,.pair a:focus-visible{border-color:var(--faience);background:rgba(20,98,94,.12)}
+.pair-size{color:#5A4A3A}
+
+/* the heading above the list of tales */
+.list-head{color:var(--faience-deep)}
+.list-head::after{
+  content:"";
+  display:block;
+  width:52px;height:1.4px;
+  margin:9px auto 0;
+  background:linear-gradient(90deg,rgba(20,98,94,0),#17807A,rgba(20,98,94,0));
+}
+
+/* on the dark ground, brighter turquoise */
+html[data-theme="paper"] body .bar a{color:#17807A;border-bottom-color:rgba(20,98,94,.42)}
+html[data-theme="paper"] body .bar a:hover,html[data-theme="paper"] body .bar a:focus-visible{color:#1F7A70}
+html[data-theme="paper"] body .list-head{color:#17807A}
+html[data-theme="paper"] body .foot a{color:#17807A}
+html[data-theme="paper"] body .foot .latin{color:#17807A}
+html[data-theme="paper"] body .foot{border-top:1px solid rgba(20,98,94,.22);padding-top:22px}
+
+/* =================  the house: hero, sections, editions  ================= */
+
+/* one strong hero, no box around it */
+.hero{
+  text-align:center;
+  padding:clamp(30px,8vw,54px) clamp(14px,5vw,28px) clamp(18px,5vw,26px);
+  max-width:640px;
+  margin:0 auto;
+}
+.hero .logo{width:clamp(96px,27vw,132px);margin:0 auto clamp(16px,4vw,22px)}
+.hero .site-name{
+  font-size:clamp(24px,7.3vw,46px);
+  line-height:1.18;
+  letter-spacing:.035em;
+  margin:0;
+  color:#2B2118;
+}
+.cartouche{
+  display:block;
+  width:clamp(176px,47vw,236px);
+  height:auto;
+  margin:clamp(14px,4vw,20px) auto clamp(18px,5vw,26px);
+  color:rgba(236,229,213,.78);
+}
+.hero-line{
+  margin:0 auto;
+  max-width:26ch;
+  font-size:clamp(21px,6.1vw,29px);
+  line-height:1.85;
+  color:#5A4A3A;
+  text-wrap:balance;
+}
+.hero-line--en{
+  margin-top:clamp(10px,3vw,14px);
+  max-width:30ch;
+  font-family:'Playfair Display',Georgia,serif;
+  font-style:italic;
+  font-size:clamp(14.5px,4.1vw,17px);
+  line-height:1.7;
+  letter-spacing:.01em;
+  color:#6B5B4A;
+}
+
+/* sections breathe, and only one paper leaf is ever in view */
+.section{margin:clamp(40px,10vw,68px) 0}
+.section--about{margin-top:clamp(10px,3vw,18px)}
+.section-head{
+  margin:0 0 clamp(18px,4.6vw,26px);
+  font-family:'Cinzel',Georgia,serif;
+  font-size:clamp(12.5px,3.5vw,14px);
+  font-weight:700;
+  letter-spacing:.34em;
+  text-transform:uppercase;
+  text-align:center;
+  color:#17807A;
+}
+.section-head::after{
+  content:"";
+  display:block;
+  width:44px;height:1px;
+  margin:12px auto 0;
+  background:rgba(20,98,94,.55);
+}
+.section-note{
+  margin:-8px auto clamp(20px,5vw,28px);
+  max-width:30ch;
+  text-align:center;
+  font-size:clamp(14px,3.9vw,16px);
+  line-height:1.9;
+  color:#6B5B4A;
+}
+
+/* the tale, on the ground, not in a box */
+.tale-card{
+  display:flex;
+  gap:clamp(16px,4.4vw,26px);
+  align-items:flex-start;
+  text-decoration:none;
+  color:inherit;
+  border-top:1px solid rgba(20,98,94,.28);
+  padding-top:clamp(18px,4.6vw,24px);
+}
+.tale-card img{
+  width:clamp(104px,30vw,150px);
+  height:auto;
+  flex:0 0 auto;
+  box-shadow:0 14px 26px rgba(0,0,0,.45);
+}
+.tale-body{flex:1 1 auto;min-width:0}
+.tale-card .kicker{
+  display:block;
+  margin-bottom:6px;
+  font-size:clamp(12px,3.3vw,13px);
+  letter-spacing:.06em;
+  color:#17807A;
+}
+.tale-card h3{
+  margin:0 0 8px;
+  font-size:clamp(25px,7vw,34px);
+  font-weight:700;
+  line-height:1.25;
+  color:#2B2118;
+}
+.tale-card .tale-sub{
+  margin:0 0 14px;
+  font-size:clamp(15px,4.1vw,17px);
+  line-height:1.8;
+  color:#6B5B4A;
+}
+.tale-card .cta{
+  display:inline-block;
+  font-size:clamp(14px,3.8vw,15.5px);
+  color:#17807A;
+  border-bottom:1px solid rgba(138,212,204,.5);
+  padding-bottom:2px;
+}
+.tale-card:hover .cta{color:#1F7A70;border-bottom-color:#1F7A70}
+
+/* the two editions: side by side on a wide screen, stacked on a phone */
+.editions{display:grid;gap:clamp(30px,7vw,40px)}
+@media (min-width:720px){
+  .editions{grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,44px);align-items:start}
+}
+.edition{
+  border-top:1px solid rgba(20,98,94,.28);
+  padding-top:clamp(18px,4.6vw,24px);
+}
+.edition-cover{
+  display:block;
+  width:min(52%,168px);
+  height:auto;
+  margin:0 auto clamp(14px,4vw,20px);
+  box-shadow:0 16px 30px rgba(0,0,0,.5);
+}
+.edition-kicker{
+  margin:0 0 10px;
+  font-family:'Cinzel',Georgia,serif;
+  font-size:clamp(11.5px,3.2vw,12.5px);
+  letter-spacing:.24em;
+  text-transform:uppercase;
+  color:#17807A;
+  text-align:center;
+}
+.edition-blurb{
+  margin:0 0 clamp(14px,4vw,18px);
+  font-size:clamp(16px,4.4vw,18px);
+  line-height:1.95;
+  color:#5A4A3A;
+}
+.edition[lang="en"] .edition-blurb{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(16.5px,4.5vw,18.5px);
+  line-height:1.78;
+}
+.edition-dl{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  text-decoration:none;
+  border-top:1px solid rgba(20,98,94,.4);
+  padding-top:12px;
+}
+.edition-dl-label{
+  font-size:clamp(15px,4.1vw,16.5px);
+  color:#17807A;
+  border-bottom:1px solid transparent;
+  align-self:flex-start;
+  transition:color .15s ease,border-color .15s ease;
+}
+.edition-dl:hover .edition-dl-label,.edition-dl:focus-visible .edition-dl-label{
+  color:#1F7A70;
+  border-bottom-color:#1F7A70;
+}
+.edition-dl-meta{
+  font-size:clamp(12px,3.3vw,13px);
+  letter-spacing:.05em;
+  color:#6B5B4A;
+}
+
+/* ---------- the reading sheet: real papyrus ---------- */
+.leaf--papyrus{
+  background-image:url(../papyrus-tile.jpg);
+  background-size:450px auto;
+  background-position:center top;
+  background-repeat:repeat;
+  color:#2B2118;
+}
+.leaf--papyrus p,.leaf--papyrus .lede{color:#2B2118}
+.leaf--papyrus .orn{color:#17807A}
+.leaf--papyrus .mark{color:#2B2118}
+.leaf--alt{border-top:0}
+.lang-head{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(12px,3.4vw,14px);
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#17807A;
+  margin:0 0 1.1em;
+  text-align:center;
+}
+
+/* ---------- reading sheets: no torn mask on text, plain papyrus ---------- */
+.leaf--papyrus{
+  -webkit-mask-image:none;
+  mask-image:none;
+  border-radius:3px;
+  padding:clamp(26px,7vw,42px);
+}
+.leaf--papyrus p:first-child{margin-top:0}
+
+/* ---------- the language switch ---------- */
+.lang-switch{display:inline-flex;gap:14px;align-items:center}
+.lang-switch button{
+  background:none;border:0;border-bottom:1px solid transparent;
+  font:inherit;font-size:13px;letter-spacing:.05em;
+  color:#17807A;padding:2px 1px 3px;cursor:pointer;
+}
+.lang-switch button.is-on{color:#1F7A70;border-bottom-color:#1F7A70}
+.lang-switch button:focus-visible{outline:2px solid #1F7A70;outline-offset:3px}
+body[data-lang="ar"] .leaf--lang-en{display:none}
+body[data-lang="en"] .leaf--lang-ar{display:none}
+
+/* ---------- the tale: one continuous papyrus surface ---------- */
+.tale-sheet{
+  background-image:url(../papyrus-tile.jpg);
+  background-size:450px auto;
+  background-position:center top;
+  background-repeat:repeat;
+  color:#2B2118;
+  -webkit-mask-image:none;
+  mask-image:none;
+  overflow:visible;
+  height:auto;
+  max-height:none;
+  border-radius:3px;
+}
+.tale-sheet p,.tale-sheet .lede{color:#2B2118}
+.tale-sheet .plate{margin:1.6em 0;padding:0}
+.tale-sheet .plate img{display:block;width:100%;height:auto;border-radius:2px}
+
+.tale-sheet{filter:none}
+/* the reading sheet is far taller than any filter layer Safari can hold:
+   drop the drop-shadow on it so images are never dropped on a phone */
+html[data-theme="paper"] body .tale-sheet.leaf{filter:none}
+
+
+/* ---------- litany of firsts (about) ---------- */
+
+.leaf--litany{padding-top:clamp(52px,12vw,64px)}
+.litany{
+  list-style:none;
+  margin:0;
+  padding:0;
+  counter-reset:none;
+}
+.litany li{
+  padding:16px 0 18px;
+  border-top:1px solid rgba(20,98,94,.30);
+}
+.litany li:first-child{border-top:0;padding-top:2px}
+.litany li:last-child{padding-bottom:0}
+.litany-line{
+  margin:0 0 .30em;
+  font-size:clamp(19px,5.15vw,21.5px);
+  line-height:1.98;
+  text-align:justify;
+  color:#1f160f;
+}
+.litany-lead{
+  font-weight:700;
+  color:#2B2118;
+}
+.litany-src{
+  margin:0;
+  font-size:clamp(13px,3.7vw,15px);
+  line-height:1.8;
+  color:#2f6f6b;
+  text-align:start;
+}
+.source-list li{overflow-wrap:anywhere}
+.source-list a{overflow-wrap:anywhere;word-break:break-word}
+
+/* ---------- nav: the firsts page ---------- */
+.bar{gap:10px;flex-wrap:wrap}
+.bar a{white-space:nowrap}
+.bar .is-here{color:var(--faience-deep);font-weight:700}
+
+/* three items in the bar, on a phone: keep them on one line */
+@media (max-width:480px){
+  .bar{font-size:12.5px;gap:8px;flex-wrap:nowrap;padding:14px 2px 9px}
+  .bar a{letter-spacing:0}
+  .bar a.wordmark{letter-spacing:.04em}
+}
+
+/* ---------- tall leaves on a phone: no masked or filtered layer ----------
+   iOS drops or truncates a mask/filter layer that grows past its limit, which
+   is what cut the reading page and the litany on her phone. Anything that can
+   grow tall gives up the torn mask and the shadow at phone width; the turquoise
+   hairline and the papyrus texture keep the edge. */
+@media (max-width:560px){
+  .leaf--litany, .leaf--source, .leaf--papyrus, .tale-sheet, .section--tales .leaf,
+  .section--about .leaf{
+    -webkit-mask-image:none !important;
+    mask-image:none !important;
+    filter:none !important;
+  }
+  html[data-theme="paper"] body .leaf--litany, html[data-theme="paper"] body .leaf--source, html[data-theme="paper"] body .leaf--papyrus,
+  html[data-theme="paper"] body .tale-sheet, html[data-theme="paper"] body .section--tales .leaf, html[data-theme="paper"] body .section--about .leaf{
+    filter:none !important;
+  }
+  /* without the mask the corners need a small radius so the sheet still reads as paper */
+  .leaf--litany, .leaf--source, .leaf--papyrus, .tale-sheet{border-radius:3px}
+}
+
+/* the litany and the sources are the two leaves that grow tall: they take no
+   torn mask at all, and their last line always clears the edge */
+.leaf--litany, .leaf--source{
+  -webkit-mask-image:none !important;
+  mask-image:none !important;
+  filter:none !important;
+  padding-bottom:clamp(40px,9.5vw,56px);
+}
+
+/* the reading sheet's last line clears the edge too */
+.tale-sheet{padding-bottom:clamp(34px,8vw,48px)}
+
+/* ============================================================
+   the reading pages: her papyrus sheet, torn silhouette, ink in
+   the weave. One sheet per chapter; nothing white around it.
+   ============================================================ */
+.reading{display:block}
+.sheet{
+  position:relative;
+  margin:24px 0 20px;
+  padding:clamp(38px,9.5vw,62px) clamp(32px,7.2vw,52px) clamp(46px,11vw,70px);
+  background-color:#EFE7D8;
+  background-image:image-set(url(../papyrus-fibre.webp) type("image/webp"),
+                             url(../papyrus-fibre.jpg) type("image/jpeg"));
+  background-size:100% auto;
+  background-position:center top;
+  background-repeat:repeat-y;
+  color:#2B2118;
+}
+/* the tale's own pages are the honey papyrus: the sheet and the plates are one paper there */
+.read .sheet{
+  background-color:#DFA856;
+  background-image:url(../plate-paper.jpg);
+  background-size:560px auto;
+  background-position:center top;
+  background-repeat:repeat;
+}
+/* the torn edge: the ground colour laid back over the sheet's rim, so the
+   sheet has her own uneven silhouette and never a white margin around it */
+.sheet .tear{position:absolute;pointer-events:none;background-repeat:no-repeat;display:block}
+.sheet .tear-t{left:0;right:0;top:-1px;height:26px;background-image:var(--tear-t);background-size:100% 26px}
+.sheet .tear-b{left:0;right:0;bottom:-1px;height:26px;background-image:var(--tear-b);background-size:100% 26px}
+.sheet .tear-l{top:0;bottom:0;left:-1px;width:22px;background-image:var(--tear-l);background-size:22px 100%}
+.sheet .tear-r{top:0;bottom:0;right:-1px;width:22px;background-image:var(--tear-r);background-size:22px 100%}
+.sheet p{
+  margin:0 0 1.05em;
+  font-size:clamp(20px,5.55vw,22px);
+  line-height:2.06;
+  text-align:justify;
+  text-justify:inter-word;
+  color:rgba(43,33,24,.95);
+}
+.sheet p:last-child{margin-bottom:0}
+.sheet a{color:#17807A}
+.sheet a:hover,.sheet a:focus-visible{color:#1F7A70}
+.sheet .logo{display:block;margin:0 auto .6em}
+.sheet .title-line,.sheet .tale-name,.sheet .tale-sub,.sheet .tale-meta{text-align:center}
+.sheet .pair-note{color:rgba(43,33,24,.82);text-align:center}
+.sheet .pair a{color:#17807A;border-bottom-color:rgba(20,98,94,.45)}
+.sheet .pair-label{color:#2B2118}
+.sheet .pair-size{color:rgba(43,33,24,.72)}
+.sheet .blurb{text-align:center;font-size:clamp(20px,5.4vw,22px);line-height:2}
+
+.chapter-title{
+  font-family:'Amiri',Georgia,serif;
+  font-weight:700;
+  font-size:clamp(20px,5.2vw,23px);
+  line-height:1.6;
+  text-align:center;
+  margin:0 0 1.5em;
+  color:rgba(43,33,24,.94);
+}
+.chapter-count{
+  display:block;
+  font-family:'Amiri',Georgia,serif;
+  font-size:clamp(12px,3.4vw,13px);
+  font-weight:400;
+  letter-spacing:.14em;
+  color:rgba(43,33,24,.72);
+  margin-top:.45em;
+}
+.sheet-head{
+  font-family:'Amiri',Georgia,serif;
+  font-weight:700;
+  font-size:clamp(17px,4.6vw,19px);
+  letter-spacing:.06em;
+  margin:0 0 1.1em;
+  color:rgba(42,25,8,.9);
+}
+
+/* the chapter list on the tale's opening page */
+.chapter-list{list-style:none;margin:0;padding:0}
+.chapter-list li{border-top:1px solid rgba(43,33,24,.22)}
+.chapter-list li:first-child{border-top:0}
+.chapter-list a{display:flex;gap:14px;align-items:baseline;padding:14px 0;text-decoration:none}
+.ch-no{font-family:'Amiri',Georgia,serif;font-size:15px;min-width:1.7em;color:#17807A}
+.ch-name{display:block;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(17px,4.7vw,19px);color:#2B2118;line-height:1.6}
+.ch-first{display:block;font-size:clamp(14px,3.9vw,15.5px);line-height:1.8;color:rgba(43,33,24,.74);margin-top:.3em}
+
+/* the plates, as a small gallery on the opening page */
+.plate-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.plate-grid img{display:block;width:100%;height:auto;border-radius:2px}
+
+/* pager, on the dark ground between sheets */
+.pager{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 2px 30px;font-size:15px}
+.pager a{color:var(--turq);text-decoration:none;padding:12px 2px;letter-spacing:.03em}
+.pager a:hover{color:#17807A}
+.pager a:focus-visible{outline:2px solid var(--turq-dim);outline-offset:3px}
+
+/* the language switch is a link now */
+.bar .lang-switch-link{color:#17807A;text-decoration:none;border-bottom:1px solid transparent}
+.bar .lang-switch-link:hover{border-bottom-color:#1F7A70}
+
+/* English sheets read in the Latin serif */
+body[data-lang="en"] .sheet p{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(19px,5vw,21px);line-height:2.05;text-align:left;hyphens:none;color:rgba(43,33,24,.95);letter-spacing:.002em;font-feature-settings:"liga" 1,"kern" 1}
+body[data-lang="en"] .chapter-title,body[data-lang="en"] .sheet-head,body[data-lang="en"] .ch-name{font-family:'Playfair Display',Georgia,serif;font-weight:600;letter-spacing:.005em}
+body[data-lang="en"] .ch-first,body[data-lang="en"] .ch-no{font-family:'Playfair Display',Georgia,serif}
+body[data-lang="en"] .tale-name,body[data-lang="en"] .tale-sub,body[data-lang="en"] .tale-meta,body[data-lang="en"] .title-line{font-family:'Playfair Display',Georgia,serif}
+body[data-lang="en"] .tale-name{font-weight:600;font-size:clamp(27px,7.7vw,37px);letter-spacing:0}
+body[data-lang="en"] .tale-sub,body[data-lang="en"] .tale-meta,body[data-lang="en"] .title-line{font-weight:500}
+body[data-lang="en"] .sheet .tale-sub{font-size:clamp(16px,4.4vw,18px)}
+
+/* the tale card now carries its English edition link */
+.tale-card-wrap{display:block}
+.tale-card-wrap .cta--en{
+  display:inline-block;
+  margin-top:10px;
+  font-size:14px;
+  letter-spacing:.04em;
+  color:var(--turq);
+  text-decoration:none;
+  border-bottom:1px solid rgba(20,98,94,.45);
+}
+.tale-card-wrap .cta--en:hover{color:#17807A}
+
+/* ---------- a plate inside its chapter: part of the sheet, not a picture on it ---------- */
+.sheet{
+  --sheet-pad-x:clamp(32px,7.2vw,52px);
+  padding-left:var(--sheet-pad-x);
+  padding-right:var(--sheet-pad-x);
+}
+.sheet .plate{
+  margin:1.7em calc(-1 * var(--sheet-pad-x)) 1.2em;
+  padding:0;
+}
+.sheet .plate img{
+  display:block;
+  width:100%;
+  height:auto;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  filter:none;
+}
+
+
+/* ---------- brown ground: text that sits on the paper ground ---------- */
+
+html:not([data-theme="paper"]) .bar a:hover,
+html:not([data-theme="paper"]) .bar a:focus-visible{color:#78d3cb;border-bottom-color:rgba(120,211,203,.6)}
+html:not([data-theme="paper"]) .hero .site-name{color:#f4ecdc}
+html:not([data-theme="paper"]) .hero-line{color:#efe6d4}
+html:not([data-theme="paper"]) .hero-line--en{color:#bdb098}
+html:not([data-theme="paper"]) .section-note{color:#b6a992}
+html:not([data-theme="paper"]) .tale-card h3{color:#f4ecdc}
+html:not([data-theme="paper"]) .tale-card .tale-sub{color:#c3b6a0}
+html:not([data-theme="paper"]) .tale-card:hover .cta{color:#b6e6e0;border-bottom-color:#b6e6e0}
+html:not([data-theme="paper"]) .edition-blurb{color:#e2d8c5}
+html:not([data-theme="paper"]) .edition-dl-meta{color:#9a8d78}
+html:not([data-theme="paper"]) .edition-dl:hover .edition-dl-label,
+html:not([data-theme="paper"]) .edition-dl:focus-visible .edition-dl-label{color:#b6e6e0}
+html:not([data-theme="paper"]) .lang-switch button.is-on{color:#f4ecd9}
+
+/* ---------- paper colour switch ---------- */
+
+.theme-row{
+  display:flex;
+  justify-content:flex-end;
+  padding:12px 6px 0;
+}
+.theme-switch{
+  display:inline-flex;
+  border:1px solid rgba(42,157,143,.55);
+  border-radius:999px;
+  overflow:hidden;
+  background:rgba(0,0,0,.06);
+}
+.theme-switch button{
+  font:inherit;
+  font-size:13px;
+  line-height:1;
+  padding:7px 12px;
+  margin:0;
+  border:0;
+  background:transparent;
+  color:#17807A;
+  cursor:pointer;
+  -webkit-appearance:none;
+  appearance:none;
+}
+.theme-switch button[aria-pressed="true"]{background:#17807A;color:#12211f}
+.theme-switch button:focus-visible{outline:2px solid #1F7A70;outline-offset:-3px}
+
+/* ---------- coming back to a tale: where you stopped ---------- */
+.resume{margin:0 0 clamp(16px,4vw,20px);text-align:center}
+.resume[hidden]{display:none}
+.resume a{display:inline-block;font-size:clamp(14px,3.7vw,15.5px);color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:3px;transition:color .15s ease,border-color .15s ease}
+.resume a:hover,.resume a:focus-visible{color:#1F7A70;border-bottom-color:#1F7A70}
+.resume-word{opacity:.72}
+.chapter-list li.is-last .ch-name{color:#1F7A70}
+
+/* the paper theme is a light page: let form controls and scrollbars follow */
+html[data-theme="paper"]{color-scheme:light}
+
+/* ---------- the last page of a tale: one quiet way to pass it on ---------- */
+.share{margin:2px 0 6px;text-align:center}
+.share a{display:inline-block;font-size:clamp(14px,3.7vw,15px);color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.4);padding-bottom:3px;transition:color .15s ease,border-bottom-color .15s ease}
+.share a:hover,.share a:focus-visible{color:#1F7A70;border-bottom-color:#1F7A70}
+
+
+/* ============================================================
+   the library: two books, the same weight on the shelf
+   ============================================================ */
+.library{display:grid;grid-template-columns:1fr;gap:clamp(30px,7vw,44px)}
+@media (min-width:720px){
+  .library{grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,40px);align-items:start}
+}
+.lib-card{display:flex;flex-direction:column;height:100%;border-top:1px solid rgba(20,98,94,.28);padding-top:clamp(16px,4.2vw,22px)}
+.lib-cover{display:flex;align-items:flex-end;justify-content:center;height:clamp(250px,60vw,360px);width:auto;margin:0 auto clamp(14px,3.6vw,18px);box-shadow:0 16px 30px rgba(0,0,0,.5)}
+@media (min-width:720px){.lib-cover{height:clamp(300px,34vw,380px);max-width:100%}}
+.lib-cover img{display:block;width:auto;height:100%;max-width:100%;object-fit:contain}
+.lib-body{display:flex;flex-direction:column;flex:1 1 auto;text-align:center}
+.lib-body .kicker{display:block;margin-bottom:6px;font-size:clamp(12px,3.3vw,13px);letter-spacing:.06em;color:#17807A}
+.lib-body h3{margin:0 0 8px;font-size:clamp(23px,6.2vw,29px);font-weight:700;line-height:1.28;color:#f4ecdc}
+.lib-body h3 a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+.lib-body h3 a:hover,.lib-body h3 a:focus-visible{border-bottom-color:currentColor}
+.lib-sub{margin:0 auto;max-width:27ch;font-size:clamp(15px,4vw,16.5px);line-height:1.85;color:#c3b6a0}
+.lib-links{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin:auto 0 0;padding-top:14px;font-size:clamp(14px,3.8vw,15.5px)}
+.lib-links a{text-decoration:none;border-bottom:1px solid rgba(23,128,122,.45);padding-bottom:2px}
+.lib-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 0}
+.lib-btn{
+  display:inline-block;min-width:104px;padding:10px 20px;border-radius:999px;
+  border:1px solid rgba(23,128,122,.6);color:#17807A;text-decoration:none;
+  font-size:clamp(15px,3.9vw,16px);line-height:1.3;
+}
+.lib-btn--dl{background:rgba(23,128,122,.10)}
+.lib-btn:hover,.lib-btn:focus-visible{border-color:#17807A;background:rgba(23,128,122,.18)}
+html:not([data-theme="paper"]) body .lib-btn{color:#4FC3B6;border-color:rgba(79,195,182,.55)}
+html:not([data-theme="paper"]) body .lib-btn:hover{color:#8fe3d8;border-color:#4FC3B6}
+html[data-theme="paper"] body .lib-btn{color:#0F5F5A;border-color:rgba(15,95,90,.45)}
+html[data-theme="paper"] body .lib-body h3{color:#2B2118}
+html[data-theme="paper"] body .lib-sub{color:#6B5B4A}
+
+/* ---------- one link colour on every page: the colophon's turquoise ---------- */
+html[data-theme] body a,
+html[data-theme] body .bar a,
+html[data-theme] body .foot a,
+html[data-theme] body .sheet a,
+html[data-theme] body .pager a,
+html[data-theme] body .resume a,
+html[data-theme] body .share a,
+html[data-theme] body .bar .lang-switch-link,
+html[data-theme] body .tale-card .cta,
+html[data-theme] body .tale-card-wrap .cta--en,
+html[data-theme] body .lib-links a,
+html[data-theme] body .chapter-list a,
+html[data-theme] body .chapter-list .ch-no{color:#17807A}
+html:not([data-theme="paper"]) body a:hover,
+html:not([data-theme="paper"]) body a:focus-visible,
+html:not([data-theme="paper"]) body .bar a:hover,
+html:not([data-theme="paper"]) body .foot a:hover,
+html:not([data-theme="paper"]) body .sheet a:hover,
+html:not([data-theme="paper"]) body .pager a:hover,
+html:not([data-theme="paper"]) body .resume a:hover,
+html:not([data-theme="paper"]) body .share a:hover,
+html:not([data-theme="paper"]) body .bar .lang-switch-link:hover,
+html:not([data-theme="paper"]) body .tale-card:hover .cta,
+html:not([data-theme="paper"]) body .tale-card-wrap .cta--en:hover,
+html:not([data-theme="paper"]) body .lib-links a:hover{color:#4FC3B6}
+html[data-theme="paper"] body a:hover,
+html[data-theme="paper"] body a:focus-visible,
+html[data-theme="paper"] body .bar a:hover,
+html[data-theme="paper"] body .foot a:hover,
+html[data-theme="paper"] body .sheet a:hover,
+html[data-theme="paper"] body .pager a:hover,
+html[data-theme="paper"] body .resume a:hover,
+html[data-theme="paper"] body .share a:hover,
+html[data-theme="paper"] body .lib-links a:hover{color:#0F5F5A}
+
+/* ---------- a chapter that carries its own name ---------- */
+.chapter-title .ch-title{display:block;margin-top:.3em;font-size:clamp(23px,6vw,27px);letter-spacing:0}
+
+/* ---------- the progress line under the chapter title ---------- */
+.progress{position:relative;height:4px;margin:-.3em auto 2.1em;max-width:240px;background:rgba(43,33,24,.22);border-radius:2px;overflow:hidden}
+.progress span{display:block;height:100%;background:#17807A;border-radius:2px}
+
+/* ---------- verse on the sheet: the eye's lament, his broken song ---------- */
+.sheet p.v{margin:0 0 .55em;text-align:center;text-justify:auto;font-size:clamp(19px,5.2vw,21px);line-height:1.95}
+.sheet p.v:first-of-type{margin-top:1.1em}
+.sheet p.v:last-of-type{margin-bottom:1.1em}
+
+/* ---------- the signature on a book's title leaf ---------- */
+.sheet p.signature{margin:1.7em 0 0;text-align:center}
+.signature{margin:1.7em 0 0;text-align:center}
+.sig-name{display:block;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(17px,4.6vw,19px);color:rgba(43,33,24,.9)}
+.sig-line{display:block;margin-top:.55em;font-size:clamp(15px,4.1vw,16.5px);line-height:1.95;color:rgba(43,33,24,.72)}
+body[data-lang="en"] .sig-name,body[data-lang="en"] .sig-line{font-family:'Playfair Display',Georgia,serif}
+body[data-lang="en"] .sig-line{letter-spacing:.005em}
+
+/* the plate that belongs to the cover sits on the book's own page */
+.cover--plate{margin-top:0}
+
+/* ============================================================
+   the reading page is the book's own page
+   ------------------------------------------------------------
+   Her printed page is one sheet of papyrus: the chapter number
+   small at the top, the tale's name larger and heavier under it,
+   then the text, all of it centred on the sheet. The paper here
+   is taken from a text page of the printed book, and Mirza is
+   the face the book is set in.
+   ============================================================ */
+
+html body[data-book]:has(main.reading){
+  background-color:#EFE3CB;
+  background-image:image-set(url(../book-paper.webp) type("image/webp"),
+                             url(../book-paper.jpg) type("image/jpeg"));
+  background-size:auto;
+  background-position:center top;
+  background-repeat:repeat;
+  color:#2B1A0D;
+}
+
+/* the switch belongs to the site's paper, not to the book's page */
+html body[data-book]:has(main.reading) .theme-row{display:none}
+
+html body[data-book]:has(main.reading) .sheet{
+  background:none;
+  padding:0;
+  margin:clamp(18px,4vw,30px) auto clamp(24px,5vw,40px);
+  max-width:26em;
+  color:#2B1A0D;
+}
+html body[data-book]:has(main.reading) .sheet .tear{display:none}
+
+/* the chapter number, then the tale's name, then the text */
+html body[data-book]:has(main.reading) .chapter-title{
+  font-family:'Mirza','Amiri',Georgia,serif;
+  font-weight:400;
+  font-size:clamp(15px,4.1vw,18px);
+  line-height:2;
+  letter-spacing:.01em;
+  text-align:center;
+  color:rgba(43,26,13,.86);
+  margin:0 0 .1em;
+}
+html body[data-book]:has(main.reading) .chapter-title .ch-title{
+  display:block;
+  font-weight:700;
+  font-size:clamp(31px,8.6vw,43px);
+  line-height:1.7;
+  color:#2B1A0D;
+  margin:.1em 0 1.1em;
+}
+html body[data-book]:has(main.reading) .chapter-count,
+html body[data-book]:has(main.reading) .progress{display:none}
+
+html body[data-book]:has(main.reading) .sheet p{
+  font-family:'Mirza','Amiri',Georgia,serif;
+  font-size:clamp(21px,6vw,25px);
+  line-height:2.2;
+  text-align:center;
+  text-justify:auto;
+  word-spacing:.06em;
+  color:#2B1A0D;
+  margin:0 0 1.35em;
+}
+html body[data-book]:has(main.reading) .sheet p:last-child{margin-bottom:0}
+
+/* a plate is part of the page, so it keeps the page's own width */
+html body[data-book]:has(main.reading) .sheet .plate{margin:2.2em 0 1.4em}
+
+/* the English edition reads in the Latin serif, set to the left */
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title,
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title .ch-title{
+  font-family:'Playfair Display',Georgia,serif;
+}
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title{font-weight:500;letter-spacing:.05em}
+html body[data-book]:has(main.reading)[data-lang="en"] .chapter-title .ch-title{font-weight:600;letter-spacing:0}
+html body[data-book]:has(main.reading)[data-lang="en"] .sheet p{
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:500;
+  font-size:clamp(19px,5vw,21px);
+  line-height:2.05;
+  text-align:left;
+  word-spacing:normal;
+  letter-spacing:.002em;
+  color:rgba(43,26,13,.95);
+}
+
+/* the way on, and the signature under it, sit on the same paper */
+html body[data-book]:has(main.reading) .pager{margin:26px auto 34px;max-width:26em}
+html body[data-book]:has(main.reading) .pager a{color:#17807A}
+html body[data-book]:has(main.reading) .pager a:hover,
+html body[data-book]:has(main.reading) .pager a:focus-visible{color:#0F5F5A}
+html body[data-book]:has(main.reading) .foot{color:#6B5236;border-top:1px solid rgba(107,82,54,.28)}
+html body[data-book]:has(main.reading) .foot a{color:#17807A}
+html body[data-book]:has(main.reading) .foot .latin{color:#17807A}
+html body[data-book]:has(main.reading) .bar a{color:#17807A;border-bottom-color:rgba(23,128,122,.4)}
+html body[data-book]:has(main.reading) .bar a:hover,
+html body[data-book]:has(main.reading) .bar a:focus-visible{color:#0F5F5A;border-bottom-color:rgba(15,95,90,.7)}
+html body[data-book]:has(main.reading) .share a{color:#17807A}
+html body[data-book]:has(main.reading) .share a:hover{color:#0F5F5A}
+
+/* --- library card blurb: the opening line, above the descriptive line --- */
+.lib-blurb{
+  margin:0 auto 12px;
+  max-width:30ch;
+  font-size:clamp(15.5px,4.15vw,17.5px);
+  line-height:1.92;
+  color:#e2d5bd;
+}
+html[data-theme="paper"] body .lib-blurb{color:#4a3a2a}
+/* --- the same opening line at the top of the English book page --- */
+.blurb-open{
+  margin:0 0 14px;
+  font-size:clamp(18px,4.7vw,20px);
+  line-height:1.95;
+  color:#f0e6d2;
+}
+html[data-theme="paper"] body .blurb-open{color:#3a2c1f}
+
+/* thin rule between the chapter number and the tale title, as in the book */
+html body[data-book]:has(main.reading) .ch-rule{
+  display:block;width:min(124px,40%);height:1px;margin:11px auto 13px;
+  background:rgba(43,26,13,.34);position:relative;
+}
+html body[data-book]:has(main.reading) .ch-rule::after{
+  content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;
+  margin:-3px 0 0 -3px;background:rgba(43,26,13,.42);transform:rotate(45deg);
+}
+
+/* the book as a PDF */
+.dl{margin:22px 0 4px;text-align:center}
+.btn-dl{
+  display:inline-block;padding:11px 22px;border:1px solid rgba(20,98,94,.55);
+  border-radius:999px;color:#17807A;text-decoration:none;font-size:15px;
+  line-height:1.4;background:rgba(255,255,255,.28);
+}
+.btn-dl:hover,.btn-dl:focus-visible{border-color:#17807A;background:rgba(23,128,122,.10)}
+.dl-size{opacity:.62;font-size:12.5px;margin-inline-start:.5em}
+
+/* ---------- reading pages, both books: one readable measure ---------- */
+/* About 20px on a 390px screen with a 1.95 leading, and roughly seventy
+   characters to the line on a desktop. A plate keeps the column's own
+   width: it starts and ends with the first and last letter of a line,
+   is centred, and has no frame, no shadow and no crop. */
+main.reading{--read-fs:clamp(20px,5.1vw,22px);--read-lh:1.95;--read-measure:24em}
+
+main.reading .sheet,
+html body[data-book]:has(main.reading) .sheet{
+  font-size:var(--read-fs);
+  max-width:var(--read-measure);
+  margin-left:auto;
+  margin-right:auto;
+}
+main.reading .sheet p,
+html body[data-book]:has(main.reading) .sheet p{
+  font-size:1em;
+  line-height:var(--read-lh);
+  margin:0 0 1.05em;
+}
+main.reading .sheet p:last-child,
+html body[data-book]:has(main.reading) .sheet p:last-child{margin-bottom:0}
+
+/* a plate is as wide as the text, never wider */
+main.reading .sheet .plate{
+  width:100%;
+  margin-left:0;
+  margin-right:0;
+  padding:0;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:none;
+}
+html body[data-book]:has(main.reading) .sheet .plate{
+  width:100%;
+  margin:1.9em 0 1.7em;
+  padding:0;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  background:none;
+  position:static;
+}
+main.reading .sheet .plate img,
+html body[data-book]:has(main.reading) .sheet .plate img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-width:none;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+html body[data-book]:has(main.reading) .sheet .plate::before,
+html body[data-book]:has(main.reading) .sheet .plate::after{content:none;display:none}
+
+/* the signature line now speaks in English */
+.sig-line[lang="en"]{font-family:'Playfair Display',Georgia,serif;direction:ltr;unicode-bidi:isolate}
+
+/* ---------- the hymns page ---------- */
+.hymn-list{list-style:none;margin:1.6em 0 0;padding:0;display:grid;gap:22px}
+.hymn{border-top:1px solid rgba(43,33,24,.18);padding-top:18px}
+.hymn:first-child{border-top:0;padding-top:0}
+.hymn-name{margin:0;font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(20px,5.2vw,24px);color:#2B2118}
+.hymn-meta{margin:.35em 0 .8em;font-size:clamp(15px,4vw,16.5px);color:rgba(43,33,24,.72)}
+.hymn-audio{width:100%;max-width:420px;display:block}
+.hymn-dl{margin:.7em 0 0;font-size:clamp(15px,4vw,16.5px)}
+.hymn-dl a{color:#17807A;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:2px}
+.hymn-empty{font-size:clamp(16px,4.2vw,18px);line-height:1.9;color:rgba(43,33,24,.8)}
+
+/* ---- downloads: cover cards ---- */
+.dl-books{display:grid;gap:30px;margin:28px 0 0}
+.dl-book{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start}
+.dl-book + .dl-book{padding-top:30px;border-top:1px solid rgba(43,33,24,.16)}
+.dl-cover{display:block}
+.dl-cover img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 8px 20px rgba(40,25,10,.26)}
+.dl-ordinal{margin:0 0 .35em !important;font-size:13px !important;letter-spacing:.08em;color:#17807A;text-align:start !important}
+.dl-book-title{font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(20px,5.2vw,24px);line-height:1.5;margin:0 0 .5em}
+.dl-book .dl-list{margin:0}
+.dl-book .dl-list a{padding:10px 0}
+@media (max-width:520px){
+  .dl-book{grid-template-columns:104px 1fr;gap:14px}
+  .dl-ordinal{font-size:12px !important}
+}

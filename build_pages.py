@@ -159,6 +159,7 @@ def tale_page(rec, first):
     foot = """  <footer class="foot">
     <a href="index.html" class="wordmark">KEMET IN BARDYA</a> · %s
     <span class="latin">KEMET IN BARDYA</span>
+    <a class="foot-social" href="https://www.tiktok.com/@kemet.in.bardya" rel="me noopener" target="_blank">TikTok — @kemet.in.bardya</a>
   </footer>
 </div>
 <script>(function(){var b=document.body,btns=document.querySelectorAll("[data-set-lang]");

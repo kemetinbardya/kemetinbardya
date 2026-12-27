@@ -260,6 +260,7 @@ def footer(lang, up="", rec=None):
     who = "كتب بواسطة مروت نخت" if lang == "ar" else "Written by Merut Nakht"
     return f'''  <footer class="foot">
     <a href="{up}index.html" class="wordmark">KEMET IN BARDYA</a> · {who}
+    <a class="foot-social" href="https://www.tiktok.com/@kemet.in.bardya" rel="me noopener" target="_blank">TikTok — @kemet.in.bardya</a>
   </footer>'''
 
 

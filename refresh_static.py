@@ -8,7 +8,7 @@ Run after editing head_common.py:  python3 refresh_static.py
 """
 import os, re, sys
 
-from head_common import (page_head, breadcrumbs, THEME_JS, theme_row, SITE, AUTHOR)
+from head_common import (page_head, breadcrumbs, THEME_JS, theme_row, SITE, AUTHOR, SOCIALS)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -40,6 +40,12 @@ PAGES = {
     "hymns-en.html": dict(lang="en", canon=SITE + "hymns-en.html", alt="hymns.html", alt_lang="ar",
                           share="assets/share/og-site-en.jpg", og_type="website",
                           switch=False, theme="brown", kind="collection"),
+    "scene.html": dict(lang="ar", canon=SITE + "scene.html", alt="scene-en.html", alt_lang="en",
+                       share="assets/share/og-site-ar.jpg", og_type="website",
+                       switch=False, theme="brown", kind="collection"),
+    "scene-en.html": dict(lang="en", canon=SITE + "scene-en.html", alt="scene.html", alt_lang="ar",
+                          share="assets/share/og-site-en.jpg", og_type="website",
+                          switch=False, theme="brown", kind="collection"),
 }
 
 
@@ -49,8 +55,10 @@ def ld_for(kind, title, lang, canon):
             {"@context": "https://schema.org", "@type": "WebSite",
              "name": "KEMET IN BARDYA", "url": SITE,
              "inLanguage": ["ar", "en"],
-             "author": {"@type": "Person", "name": AUTHOR},
-             "publisher": {"@type": "Organization", "name": "KEMET IN BARDYA", "url": SITE}},
+             "author": {"@type": "Person", "name": AUTHOR, "url": SITE + "about-en.html",
+                        "sameAs": SOCIALS},
+             "publisher": {"@type": "Organization", "name": "KEMET IN BARDYA", "url": SITE,
+                           "sameAs": SOCIALS}},
             {"@context": "https://schema.org", "@type": "BookSeries",
              "name": "KEMET IN BARDYA", "url": SITE,
              "inLanguage": ["ar", "en"],
@@ -77,10 +85,13 @@ def ld_for(kind, title, lang, canon):
         return [{"@context": "https://schema.org", "@type": "AboutPage", "name": title,
                  "url": canon, "inLanguage": lang,
                  "isPartOf": {"@type": "WebSite", "name": "KEMET IN BARDYA", "url": SITE},
-                 "about": {"@type": "Person", "name": AUTHOR}}]
+                 "about": {"@type": "Person", "name": AUTHOR, "url": SITE + "about-en.html",
+                           "sameAs": SOCIALS}}]
     return [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
              "url": canon, "inLanguage": lang,
-             "isPartOf": {"@type": "WebSite", "name": "KEMET IN BARDYA", "url": SITE}}]
+             "isPartOf": {"@type": "WebSite", "name": "KEMET IN BARDYA", "url": SITE},
+             "publisher": {"@type": "Organization", "name": "KEMET IN BARDYA", "url": SITE,
+                           "sameAs": SOCIALS}}]
 
 
 def rebuild(name, cfg):

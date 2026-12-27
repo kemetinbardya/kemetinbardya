@@ -11,6 +11,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://kemetinbardya.github.io/kemetinbardya/"
 AUTHOR = "Omnia Hassan"
 BOOK_AUTHOR = "Merut Nakht"
+TIKTOK = "https://www.tiktok.com/@kemet.in.bardya"
+SOCIALS = [TIKTOK]
 VERIFY = "P0jHH57S64cgmowU4u0wP2FPr7b0w88oAkpFJqj-gDs"
 
 
@@ -64,8 +66,9 @@ def book_jsonld(name, alt, canon, other, lang, share, chapters, kicker, author=N
         "bookFormat": "https://schema.org/EBook",
         "genre": "Mythology",
         "author": {"@type": "Person", "name": author,
-                   **({"url": SITE + "about-en.html"} if author == AUTHOR else {})},
-        "publisher": {"@type": "Organization", "name": "KEMET IN BARDYA", "url": SITE},
+                   **({"url": SITE + "about-en.html", "sameAs": SOCIALS} if author == AUTHOR else {})},
+        "publisher": {"@type": "Organization", "name": "KEMET IN BARDYA", "url": SITE,
+                      "sameAs": SOCIALS},
         "isPartOf": {"@type": "BookSeries", "name": "KEMET IN BARDYA", "url": SITE},
         "description": kicker,
         "hasPart": [
@@ -104,7 +107,8 @@ def chapter_jsonld(label, pos, canon, lang, book_name, book_url, share, author=N
             "@type": "Book",
             "name": book_name,
             "url": absu(book_url),
-            "author": {"@type": "Person", "name": author},
+            "author": {"@type": "Person", "name": author,
+                       **({"sameAs": SOCIALS} if author == AUTHOR else {})},
         },
     }
 
