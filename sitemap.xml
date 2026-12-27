@@ -34,14 +34,14 @@
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/index-en.html</loc>
     <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/atum-cover-720.jpg</image:loc>
-      <image:title>Atum, Who Created Himself</image:title>
-      <image:caption>Atum, Who Created Himself</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-en-720.jpg</image:loc>
       <image:title>Nun in the Water</image:title>
       <image:caption>Nun in the Water</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/atum-cover-720.jpg</image:loc>
+      <image:title>Atum, Who Created Himself</image:title>
+      <image:caption>Atum, Who Created Himself</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/cover-ra-thumb.jpg</image:loc>
