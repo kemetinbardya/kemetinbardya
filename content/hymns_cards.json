@@ -75,13 +75,10 @@
           "Edfu: “Daughter of Ra, whom he spat from his mouth, in this is your name Tefnut.”"
         ]
       },
-      "source": {
-        "ar": "المصدر: نصوص جنائزية من الأهرام والمعابد، مجموعة في صفحة المشهد.",
-        "en": "Source: funerary texts from the pyramids and temples, gathered on the scene page."
-      },
+      "source": null,
       "note": {
-        "ar": "الترنيمة على صفحة المشهد مع الصورة كاملة، ومعناها مكتوب هناك سطرًا سطرًا.",
-        "en": "The hymn is on the scene page with the whole picture, and its meaning is written out there line by line."
+        "ar": "الترنيمة كاملة على صفحة المشهد مع الصورة، ومعناها مكتوب هناك سطرًا سطرًا.",
+        "en": "The whole hymn is on the scene page with the picture, and its meaning is written out there line by line."
       }
     },
     {
