@@ -47,101 +47,128 @@
     <a href="scene.html">مشهد الواحة</a>
     <a href="downloads.html">تحميل</a>
   </nav>
+  <style id="hymn-cards">
+.hymn-card{margin:1.9em 0;background:#e9dcc2;border-radius:3px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.18)}
+.hymn-card-art{margin:0;background:#e9dcc2}
+.hymn-card-art img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain;margin:0 auto}
+.hymn-card-art figcaption{padding:10px 16px 0;font-size:.86rem;line-height:1.6;color:#4a3a28}
+.hymn-player{padding:10px 16px 0;background:#e9dcc2}
+.hymn-audio{display:block;width:100%;max-width:100%;margin:0}
+.hymn-card-body{padding:12px 16px 0}
+.hymn-card-title{margin:0 0 8px;font-size:1.1rem;line-height:1.45;color:#2b1d13}
+.hymn-card-read{margin:0;font-size:.97rem;line-height:1.75}
+.hymn-card-read a,.hymn-card-dl a{color:#14625e;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:1px}
+.hymn-card-read a:hover,.hymn-card-dl a:hover{border-bottom-color:#14625e}
+.hymn-words{padding:0 16px 18px}
+.hymn-words-title{margin:16px 0 8px;font-size:1rem;line-height:1.5;color:#2b1d13}
+.hymn-words-meaning{margin:0 0 10px;font-size:.98rem;line-height:1.95;color:#2b1d13}
+.hymn-words-meaning:last-of-type{margin-bottom:0}
+.hymn-words-src,.hymn-words-note{margin:.55em 0 0;font-size:.84rem;line-height:1.7;color:#5a4832}
+.hymn-card-dl{margin:12px 0 0;font-size:.88rem}
+.hymn-card-extra{margin:10px 0 0;font-size:.9rem;line-height:1.7}
+.hymn-card-extra a{color:#14625e;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:1px}
+@media (max-width:520px){.hymn-card-art img{max-height:none}.hymn-audio{height:44px}}
+</style>
   <main class="reading">
   <div class="sheet">
     <h1 class="tale-name">الترانيم</h1>
-    <p class="pair-note">كل ترنيمة بتتعمل على الموقع: اسمها، وحكايتها، وترجمتها بالعربي أو الإنجليزي.</p>
+    <p class="pair-note">كل ترنيمة على الموقع: صورتها على البردية، ومشغّل الصوت تحتها، ولينك الحكاية التي جاءت منها، ومعناها بالعربي.</p>
     <h2 class="sheet-head">الترانيم الجديدة</h2>
     <div class="hymn-card">
       <figure class="hymn-card-art">
-        <a class="hymn-card-art-link" href="assets/img/papyrus-scene-oasis-ar-2400.webp" aria-label="افتح صورة مشهد الواحة بحجمها الكامل">
-          <img src="assets/img/papyrus-scene-oasis-ar.webp" width="1200" height="886" alt="مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة بقلم أصفر" loading="lazy" decoding="async">
-        </a>
+        <a class="hymn-card-art-link" href="assets/img/papyrus-scene-oasis-ar-2400.webp" aria-label="افتح صورة مشهد الواحة بحجمها الكامل"><img src="assets/img/papyrus-scene-oasis-ar.webp" width="1200" height="886" alt="مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة بقلم أصفر" loading="lazy" decoding="async"></a>
         <figcaption>مشهد الواحة — تفنوت تعود إلى أبيها.</figcaption>
       </figure>
       <div class="hymn-card-body">
         <h3 class="hymn-card-title">مشهد الواحة — تفنوت، عين رع</h3>
-        <p class="hymn-card-link"><a href="scene.html">افتح الصفحة: الصورة، وترنيمة «تفنوت — عين الشمس»، ومعناها</a></p>
+        <p class="hymn-card-read"><a href="ibna/14.html">اقرأ الفصل الرابع عشر — «الواحة» — من رواية «الابنة البعيدة»</a></p>
+        <p class="hymn-card-extra"><a href="scene.html">صفحة المشهد: الصورة، وترنيمة «تفنوت — عين الشمس»، ومعناها</a></p>
       </div>
+      <section class="hymn-words">
+        <h3 class="hymn-words-title">معنى الترنيمة بالعربي</h3>
+        <p class="hymn-words-meaning">نداء: «تعالَ إلى بيتك، تعالَ إلى بيتك! يا من في أون، تعالَ إلى بيتك… قلبي يحزن عليك، وعيناي تبحثان عنك، أُنادي عليك بالدموع وأنت لا تسمع صوتي».</p>
+        <p class="hymn-words-meaning">مناحة: «ملوك هذه الأرض وعظماؤها في مناحة عليك… مضى الفرح بمضيّك… يا سيدتي، مصر حزينة عند قدميك، نساؤها ورجالها بوجوه حزينة، كل شيء ذهب معك».</p>
+        <p class="hymn-words-meaning">رجوع: «أعانقك يا سيدة النساء، ابنتي التي خرجت مني». وفي فيلة: «جذل كله في معبدها، فيلة تفرح لأن حتحور دخلت، جاءت من بوجم».</p>
+        <p class="hymn-words-meaning">إدفو: «بنت رع، التي بصقها من فمه، في هذا اسمك تفنوت».</p>
+        <p class="hymn-words-src">المصدر: نصوص جنائزية من الأهرام والمعابد، مجموعة في صفحة المشهد.</p>
+        <p class="hymn-words-note">الترنيمة على صفحة المشهد مع الصورة كاملة، ومعناها مكتوب هناك سطرًا سطرًا.</p>
+      </section>
     </div>
     <div class="hymn-card">
       <figure class="hymn-card-art">
-        <a class="hymn-card-art-link" href="assets/img/papyrus-rif-nut-v2-2400.webp" aria-label="افتح بردية «رفع نوت» بحجمها الكامل">
-          <img src="assets/img/papyrus-rif-nut-v2.webp" width="1200" height="880" alt="بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر" loading="lazy" decoding="async">
-        </a>
+        <a class="hymn-card-art-link" href="assets/img/papyrus-rif-nut-v2-2400.webp" aria-label="افتح بردية «رفع نوت» بحجمها الكامل"><img src="assets/img/papyrus-rif-nut-v2.webp" width="1200" height="880" alt="بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر" loading="lazy" decoding="async"></a>
         <figcaption>بردية «رفع نوت» — نص الترنيمة مكتوبًا على بردية.</figcaption>
       </figure>
+      <div class="hymn-player">
+        <audio class="hymn-audio" controls preload="metadata" playsinline src="assets/audio/gebnut-duet-73s.mp3">
+          <a href="assets/audio/gebnut-duet-73s.mp3">حمّل الترنيمة (MP3)</a>
+        </audio>
+      </div>
       <div class="hymn-card-body">
         <h3 class="hymn-card-title">ترنيمة جب</h3>
-        <button class="hymn-card-play" type="button" aria-pressed="false" data-play="شغّل الترنيمة" data-pause="إيقاف">
-          <span class="hymn-card-icon" aria-hidden="true"></span>
-          <span class="hymn-card-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="hymn-card-label">شغّل الترنيمة</span>
-        </button>
-        <p class="hymn-card-status" role="status" aria-live="polite"></p>
-        <audio preload="none" src="assets/audio/gebnut-duet-73s.mp3"></audio>
-        <p class="hymn-card-link"><a href="assets/audio/gebnut-duet-73s.mp3">لينك الترنيمة — MP3</a></p>
+        <p class="hymn-card-read"><a href="atum/15.html">اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»</a></p>
+        <p class="hymn-card-dl"><a href="assets/audio/gebnut-duet-73s.mp3" download>حمّل الترنيمة (MP3)</a></p>
       </div>
       <section class="hymn-words">
-      <h3 class="hymn-words-title">ترجمة ترنيمة جب ونوت</h3>
-      <p class="hymn-words-meaning">يا سيدةً صارت سماءً، ملأتِ كلَّ مكانٍ بجمالك،<br>الأرضُ كلُّها تحتكِ، أخذتِها،<br>وحضنتِ الأرضَ وكلَّ ما فيها بذراعيكِ.<br>أنا جبُّ، لقّحتُكِ في اسمكِ «سماء»،<br>ووصلتُ بكِ الأرضَ كلَّها في كلِّ مكان.<br>يا عاليةً فوق الأرض، أنتِ فوق أبيكِ شو،<br>وقد أحبّكِ فجعل نفسَه تحتكِ،<br>فكلُّ شيءٍ لكِ،<br>والأرضُ كلُّها تحتكِ، وكلُّ شيءٍ لكِ.</p>
-      <p class="hymn-words-src">المصدر: تعويذة الأهرام ٤٣٢–٤٣٤، هرم بيبي الأول.</p>
-      <p class="hymn-words-note">من سلسلة تعاويذ تسليم الجسد لنوت في الطرف الغربي من حجرة الدفن، هرم بيبي الأول، الأسرة السادسة.</p>
-    </section>
+        <h3 class="hymn-words-title">معنى الترنيمة بالعربي</h3>
+        <p class="hymn-words-meaning">يا سيدةً صارت سماءً، ملأتِ كلَّ مكانٍ بجمالك، والأرضُ كلُّها تحتكِ، أخذتِها، وحضنتِ الأرضَ وكلَّ ما فيها بذراعيكِ.</p>
+        <p class="hymn-words-meaning">أنا جبُّ، لقّحتُكِ في اسمكِ «سماء»، ووصلتُ بكِ الأرضَ كلَّها في كلِّ مكان.</p>
+        <p class="hymn-words-meaning">يا عاليةً فوق الأرض، أنتِ فوق أبيكِ شو، وقد أحبّكِ فجعل نفسَه تحتكِ، فكلُّ شيءٍ لكِ، والأرضُ كلُّها تحتكِ، وكلُّ شيءٍ لكِ.</p>
+        <p class="hymn-words-src">المصدر: تعاويذ الأهرام ٤٣٢–٤٣٤، هرم بيبي الأول.</p>
+        <p class="hymn-words-note">من سلسلة تعاويذ تسليم الجسد لنوت في الطرف الغربي من حجرة الدفن، هرم بيبي الأول، الأسرة السادسة.</p>
+      </section>
     </div>
     <div class="hymn-card">
       <figure class="hymn-card-art">
         <img src="assets/img/shu-plate-v1.jpg" width="670" height="1188" alt="لوحة ترنيمة شو: شو واقف رافعًا نوت فوق رأسه بذراعين مرفوعتين، وجب راقدًا تحت قدميه، ومكتوب فوقهم «قال أتوم: «إلى فوقك»»" loading="lazy" decoding="async">
         <figcaption>من تعويذة أوناس PT 253، العمود W 411–415.</figcaption>
       </figure>
+      <div class="hymn-player">
+        <audio class="hymn-audio" controls preload="metadata" playsinline src="assets/audio/shu-pt253-duet.mp3">
+          <a href="assets/audio/shu-pt253-duet.mp3">حمّل الترنيمة (MP3)</a>
+        </audio>
+      </div>
       <div class="hymn-card-body">
         <h3 class="hymn-card-title">ترنيمة شو</h3>
-        <button class="hymn-card-play" type="button" aria-pressed="false" data-play="شغّل الترنيمة" data-pause="إيقاف">
-          <span class="hymn-card-icon" aria-hidden="true"></span>
-          <span class="hymn-card-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="hymn-card-label">شغّل الترنيمة</span>
-        </button>
-        <p class="hymn-card-status" role="status" aria-live="polite"></p>
-        <audio preload="none" src="assets/audio/shu-pt253-duet.mp3"></audio>
-        <p class="hymn-card-link"><a href="assets/audio/shu-pt253-duet.mp3">لينك الترنيمة — MP3</a></p>
+        <p class="hymn-card-read"><a href="atum/15.html">اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»</a></p>
+        <p class="hymn-card-dl"><a href="assets/audio/shu-pt253-duet.mp3" download>حمّل الترنيمة (MP3)</a></p>
       </div>
       <section class="hymn-words">
-      <h3 class="hymn-words-title">ترجمة ترنيمة شو</h3>
-      <p class="hymn-words-meaning"><b>المعنى:</b> تطهّر في حقل البردي. نوت تأخذ ذراعه. شو يرفعه.</p>
-      <p class="hymn-words-src">المصدر: تعويذة الأهرام ٢٥٣، هرم أوناس، العمود W 411–415.</p>
-      <p class="hymn-words-note">الترجمة الإنجليزية: ترجمة مِرسِر ١٩٥٢، بعد حذف اسم الملك.</p>
-    </section>
+        <h3 class="hymn-words-title">معنى الترنيمة بالعربي</h3>
+        <p class="hymn-words-meaning">طاهرٌ هو، تطهّر في حقل البردي.</p>
+        <p class="hymn-words-meaning">تأخذ نوتُ ذراعه.</p>
+        <p class="hymn-words-meaning">يرفعه شو.</p>
+        <p class="hymn-words-meaning">وببساطة: الملك الميت صار طاهرًا في حقل البردي، وأخذت السماءُ يده، ورفعه الهواءُ إلى أعلى.</p>
+        <p class="hymn-words-src">المصدر: تعويذة الأهرام ٢٥٣، هرم أوناس، العمود W 411–415.</p>
+        <p class="hymn-words-note">المعنى العربي مبني على ترجمة مِرسِر ١٩٥٢، بعد حذف اسم الملك.</p>
+      </section>
     </div>
     <div class="hymn-card">
       <figure class="hymn-card-art">
-        <a class="hymn-card-art-link" href="assets/img/papyrus-rif-nut-v2-2400.webp" aria-label="افتح بردية «رفع نوت» بحجمها الكامل">
-          <img src="assets/img/papyrus-rif-nut-v2.webp" width="1200" height="880" alt="بردية «رفع نوت»: نص الترنيمة كامل على ورق البردي، وفي بعض السطور علامات بقلم أصفر" loading="lazy" decoding="async">
-        </a>
+        <a class="hymn-card-art-link" href="assets/img/papyrus-rif-nut-v2-2400.webp" aria-label="افتح بردية «رفع نوت» بحجمها الكامل"><img src="assets/img/papyrus-rif-nut-v2.webp" width="1200" height="880" alt="بردية «رفع نوت»: نص الترنيمة كامل على ورق البردي، وفي بعض السطور علامات بقلم أصفر" loading="lazy" decoding="async"></a>
         <figcaption>بردية «رفع نوت» — نص الترنيمة مكتوبًا على بردية.</figcaption>
       </figure>
+      <div class="hymn-player">
+        <audio class="hymn-audio" controls preload="metadata" playsinline src="assets/audio/nut-raised-60s.mp3">
+          <a href="assets/audio/nut-raised-60s.mp3">حمّل الترنيمة (MP3)</a>
+        </audio>
+      </div>
       <div class="hymn-card-body">
         <h3 class="hymn-card-title">رفع نوت</h3>
-        <button class="hymn-card-play" type="button" aria-pressed="false" data-play="شغّل الترنيمة" data-pause="إيقاف">
-          <span class="hymn-card-icon" aria-hidden="true"></span>
-          <span class="hymn-card-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span class="hymn-card-label">شغّل الترنيمة</span>
-        </button>
-        <p class="hymn-card-status" role="status" aria-live="polite"></p>
-        <audio preload="none" src="assets/audio/nut-raised-60s.mp3"></audio>
-        <p class="hymn-card-link"><a href="assets/audio/nut-raised-60s.mp3">لينك الترنيمة — MP3</a></p>
+        <p class="hymn-card-read"><a href="atum/15.html">اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»</a></p>
+        <p class="hymn-card-dl"><a href="assets/audio/nut-raised-60s.mp3" download>حمّل الترنيمة (MP3)</a></p>
       </div>
       <section class="hymn-words">
-        <h3 class="hymn-words-title">كلمات ترنيمة رفع نوت</h3>
+        <h3 class="hymn-words-title">معنى الترنيمة بالعربي</h3>
+        <p class="hymn-words-meaning">المعنى في سطر: أتوم يأمر شو أن يرفع ابنته نوت فتصير سماءً، وتفنوت واقفة تحت تنتظر المطر في كفّيها.</p>
         <p class="hymn-words-meaning">فقال أتوم لشو، في يومٍ لم يكن فيه صباح: «العالم يحتاج مكانًا، أنت الهواء، فلا مكان لغيرك ما دامت السماء على الأرض. ارفع ابنتك».<br>قال شو: «وإلى متى؟» ولم يجب أتوم.<br>فوقف شو طويلًا، ولم يقل شيئًا. ثم وضع يديه تحت نوت،<br>ورفعها حتى صارت فوق رأسه، وحتى صار شعرها المضفور يغطي الموضع الذي لم تكن النجوم قد علقت فيه بعد. ثم بسطها بيديه، كما يبسط أحد ثوبًا، فصارت سماء.<br>وكانت ذراعا شو ترتجفان، وما كان أحد يرى.<br>ووقفت تفنوت تحت، ولم تكن تعرف أين تضع يديها.<br>فرفعت يديها إلى الهواء، ثم أنزلتهما.<br>فمدّت يديها مرة أخرى، وفتحت كفّيها تحت السماء، وانتظرت. وكانت تعرف كل رطب في العالم، وكانت هي نفسها رطوبة، وما كانت تعرف كيف ينزل.<br>فقالت، وما كانت تعرف أنها تتكلم: «أنا هنا».<br>فنزل المطر أول مرة، في كفّيها قبل أن ينزل على الحجر.</p>
         <p class="hymn-words-src">المصدر: تعويذة التابوت ٧٦ (CT 76).</p>
         <p class="hymn-words-note">النص مكتوب بالعربية على بردية أمنية، من سرد الفصل الخامس عشر من «أتوم الذي خلق نفسه».</p>
       </section>
     </div>
-    
   </div>
   </main>
 </div>
-  <script src="assets/hymn-card.js?v=2" defer></script>
     <footer class="foot">
     من أمنية
     <span class="latin">KEMET IN BARDYA</span>
