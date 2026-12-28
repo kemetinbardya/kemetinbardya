@@ -46,7 +46,7 @@
           "en": "Open the oasis scene image at full size"
         }
       },
-      "audio": null,
+      "audio": "assets/audio/tefnut-eye-sun-60s.mp3",
       "read": {
         "href": "ibna/14.html",
         "label": {
@@ -77,8 +77,8 @@
       },
       "source": null,
       "note": {
-        "ar": "الترنيمة كاملة على صفحة المشهد مع الصورة، ومعناها مكتوب هناك سطرًا سطرًا.",
-        "en": "The whole hymn is on the scene page with the picture, and its meaning is written out there line by line."
+        "ar": "الترنيمة مسجّلة هنا، ونصّها كامل على صفحة المشهد مع الصورة، ومعناها مكتوب هناك سطرًا سطرًا.",
+        "en": "The hymn is recorded here; its whole text is on the scene page with the picture, and its meaning is written out there line by line."
       }
     },
     {
