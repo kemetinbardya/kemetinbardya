@@ -153,7 +153,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
 
     canon = f"{SITE}{slug}{'-en' if lang == 'en' else ''}/{n:02d}.html"
     other_abs = f"{SITE}{slug}-en/{n:02d}.html" if lang == "ar" else f"{SITE}{slug}/{n:02d}.html"
-    share = f"assets/share/og-{slug}-{lang}.jpg"
+    share = rec.get("share_" + lang) or f"assets/share/og-{slug}-{lang}.jpg"
     book_name = rec["title_en"] if lang == "en" else rec["title_ar"]
     book_url = f"{slug}-en.html" if lang == "en" else f"{slug}.html"
     chapter_label = label + (" · " + ch_name if ch_name else "")
@@ -345,7 +345,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
             about[0]["sameAs"] = same
     canon = f"{SITE}{slugpage}.html"
     alt = f"{slugpage.replace('-en', '')}{'' if en else '-en'}.html"
-    share = f"assets/share/og-{slug}-{lang}.jpg"
+    share = rec.get("share_" + lang) or f"assets/share/og-{slug}-{lang}.jpg"
     chaps = []
     for i in range(1, n + 1):
         nm = (chapters_en if en else chapters_ar)[i - 1]["title"]
