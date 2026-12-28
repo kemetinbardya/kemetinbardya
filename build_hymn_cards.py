@@ -38,14 +38,13 @@ STYLE = """<style id="hymn-cards">
 .hymn-card-body{padding:12px 16px 0}
 .hymn-card-title{margin:0 0 8px;font-size:1.1rem;line-height:1.45;color:#2b1d13}
 .hymn-card-read{margin:0;font-size:.97rem;line-height:1.75}
-.hymn-card-read a,.hymn-card-dl a{color:#14625e;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:1px}
-.hymn-card-read a:hover,.hymn-card-dl a:hover{border-bottom-color:#14625e}
+.hymn-card-read a{color:#14625e;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:1px}
+.hymn-card-read a:hover{border-bottom-color:#14625e}
 .hymn-words{padding:0 16px 18px}
 .hymn-words-title{margin:16px 0 8px;font-size:1rem;line-height:1.5;color:#2b1d13}
 .hymn-words-meaning{margin:0 0 10px;font-size:.98rem;line-height:1.95;color:#2b1d13}
 .hymn-words-meaning:last-of-type{margin-bottom:0}
 .hymn-words-src,.hymn-words-note{margin:.55em 0 0;font-size:.84rem;line-height:1.7;color:#5a4832}
-.hymn-card-dl{margin:12px 0 0;font-size:.88rem}
 .hymn-card-extra{margin:10px 0 0;font-size:.9rem;line-height:1.7}
 .hymn-card-extra a{color:#14625e;text-decoration:none;border-bottom:1px solid rgba(20,98,94,.45);padding-bottom:1px}
 @media (max-width:520px){.hymn-card-art img{max-height:none}.hymn-audio{height:44px}}
@@ -88,10 +87,8 @@ def player_block(card, lang, cfg):
         print("  ! %s: %s is missing, the card gets no player" % (card.get("id"), audio))
         return ""
     return ('      <div class="hymn-player">\n'
-            '        <audio class="hymn-audio" controls preload="metadata" playsinline src="%s">\n'
-            '          <a href="%s">%s</a>\n'
-            '        </audio>\n'
-            '      </div>' % (esc(audio), esc(audio), esc(cfg["download"])))
+            '        <audio class="hymn-audio" controls preload="metadata" playsinline src="%s"></audio>\n'
+            '      </div>' % esc(audio))
 
 
 def card_block(card, lang, cfg):
@@ -110,10 +107,6 @@ def card_block(card, lang, cfg):
     if extra.get("href"):
         body.append('        <p class="hymn-card-extra"><a href="%s">%s</a></p>'
                     % (esc(extra["href"]), esc(pick(extra.get("label"), lang))))
-    audio = card.get("audio")
-    if audio and os.path.exists(os.path.join(HERE, audio)):
-        body.append('        <p class="hymn-card-dl"><a href="%s" download>%s</a></p>'
-                    % (esc(audio), esc(cfg["download"])))
     body.append('      </div>')
     parts.append("\n".join(body))
 
