@@ -277,6 +277,65 @@ def page_images(rel):
     return out
 
 
+SITEMAP_NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9",
+              "i": "http://www.google.com/schemas/sitemap-image/1.1"}
+
+def write_sitemap_children():
+    """Two small files beside sitemap.xml: an image-only sitemap, and an index
+    that names both. Search Console never managed to read the big sitemap, and
+    an index is the normal entry point for a site that carries images."""
+    path = os.path.join(HERE, "sitemap.xml")
+    if not os.path.exists(path):
+        return False
+    root = __import__("xml.etree.ElementTree", fromlist=["ElementTree"]).parse(path).getroot()
+    img = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
+           '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+    for u in root.findall("s:url", SITEMAP_NS):
+        imgs = u.findall("i:image", SITEMAP_NS)
+        if not imgs:
+            continue
+        img.append("  <url>")
+        img.append("    <loc>%s</loc>" % u.findtext("s:loc", namespaces=SITEMAP_NS))
+        for im in imgs:
+            img.append("    <image:image>")
+            img.append("      <image:loc>%s</image:loc>" % im.findtext("i:loc", namespaces=SITEMAP_NS))
+            title = im.findtext("i:title", namespaces=SITEMAP_NS)
+            if title:
+                img.append("      <image:title>%s</image:title>" % esc(title))
+            caption = im.findtext("i:caption", namespaces=SITEMAP_NS)
+            if caption:
+                img.append("      <image:caption>%s</image:caption>" % esc(caption))
+            img.append("    </image:image>")
+        img.append("  </url>")
+    img.append("</urlset>")
+    lm = _lastmod("sitemap.xml")
+    index = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+             "  <sitemap>",
+             "    <loc>%ssitemap-images.xml</loc>" % SITE,
+             "    <lastmod>%s</lastmod>" % lm,
+             "  </sitemap>",
+             "  <sitemap>",
+             "    <loc>%ssitemap.xml</loc>" % SITE,
+             "    <lastmod>%s</lastmod>" % lm,
+             "  </sitemap>",
+             "</sitemapindex>"]
+    changed = False
+    for name, lines in (("sitemap-images.xml", img), ("sitemap-index.xml", index)):
+        target = os.path.join(HERE, name)
+        text = "\n".join(lines) + "\n"
+        old = ""
+        if os.path.exists(target):
+            with open(target, encoding="utf-8") as fh:
+                old = fh.read()
+        if text != old:
+            with open(target, "w", encoding="utf-8") as fh:
+                fh.write(text)
+            changed = True
+    return changed
+
+
 def update_sitemap(tales):
     """Every real page, with its true language pair, and a lastmod that means something."""
     path = os.path.join(HERE, "sitemap.xml")
@@ -404,12 +463,14 @@ def main():
 
     changed_index = update_index(tales)
     changed_map = update_sitemap(tales)
+    changed_children = write_sitemap_children()
 
     print("tales: %d" % len(tales))
     print("  written: %s" % (", ".join(written) or "none"))
     print("  kept:    %s" % (", ".join(kept) or "none"))
     print("  index.html updated: %s" % changed_index)
     print("  sitemap.xml updated: %s" % changed_map)
+    print("  sitemap-images.xml + sitemap-index.xml updated: %s" % changed_children)
     return 0
 
 if __name__ == "__main__":
