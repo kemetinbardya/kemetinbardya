@@ -4,4 +4,5 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
+Sitemap: https://kemetinbardya.github.io/kemetinbardya/sitemap-index.xml
 Sitemap: https://kemetinbardya.github.io/kemetinbardya/sitemap.xml
