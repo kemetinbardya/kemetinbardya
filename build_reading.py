@@ -103,8 +103,9 @@ def _asset_v(path):
         return "1"
 
 
-def sheet_open(cls="sheet"):
-    return (f'<div class="{cls}">'
+def sheet_open(cls="sheet", style=""):
+    attr = f' style="{style}"' if style else ""
+    return (f'<div class="{cls}"{attr}>'
             '<i class="tear tear-t" aria-hidden="true"></i>'
             '<i class="tear tear-b" aria-hidden="true"></i>'
             '<i class="tear tear-l" aria-hidden="true"></i>'
@@ -154,7 +155,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
 
     canon = f"{SITE}{slug}{'-en' if lang == 'en' else ''}/{n:02d}.html"
     other_abs = f"{SITE}{slug}-en/{n:02d}.html" if lang == "ar" else f"{SITE}{slug}/{n:02d}.html"
-    share = f"assets/share/og-{slug}-{lang}.jpg"
+    share = rec.get("share_" + lang) or f"assets/share/og-{slug}-{lang}.jpg"
     book_name = rec["title_en"] if lang == "en" else rec["title_ar"]
     book_url = f"{slug}-en.html" if lang == "en" else f"{slug}.html"
     chapter_label = label + (" · " + ch_name if ch_name else "")
@@ -223,6 +224,8 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
         out.append('    <p class="hymn-dl"><a href="%s">%s</a></p>'
                    % (esc(hymn["href"]), esc(hymn.get("label") or hymn["href"])))
     out.append("  </div>")
+    if n == total:
+        out.extend(endnote(rec, lang))
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:
         out.append(f'    <a class="pager-prev" href="{n-1:02d}.html">{prev_lbl}{"" if lang == "ar" else " ←"}</a>')
@@ -244,6 +247,35 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append(f'<script src="{up}assets/nav-mobile.js?v=3" defer></script>')
     out.append("</body>\n</html>")
     return "\n".join(out)
+
+
+def endnote(rec, lang):
+    """The book's last page, in small text: what is the author's imagination
+    and what the sources are. The note itself lives in the tale record, and a
+    book gets the page only once that note is written."""
+    notes = rec.get("imagination_en" if lang == "en" else "imagination_ar") or []
+    if isinstance(notes, str):
+        notes = [notes]
+    items = rec.get("sources_en" if lang == "en" else "sources_ar") or []
+    if not notes:
+        return []
+    small = "font-size:clamp(13px,3.5vw,14.5px);line-height:1.95"
+    head = "font-size:clamp(13.5px,3.6vw,15px);letter-spacing:.04em"
+    out = [sheet_open("sheet endnote")]
+    if notes:
+        label = "The Author's Imagination" if lang == "en" else "خيال المؤلفة"
+        out.append(f'    <h2 class="sheet-head" style="{head}">{esc(label)}</h2>')
+        for p in notes:
+            out.append(f'    <p style="{small}">{esc(p)}</p>')
+    if items:
+        label = rec.get("source_head_en" if lang == "en" else "source_head_ar") or ("Sources" if lang == "en" else "المصادر")
+        out.append(f'    <h2 class="source-head" style="{head};margin-top:1.4em">{esc(label)}</h2>')
+        out.append('    <ul class="source-list" style="text-align:start">')
+        for it in items:
+            out.append(f'      <li style="{small}">{esc(it)}</li>')
+        out.append("    </ul>")
+    out.append("  </div>")
+    return out
 
 
 def share_block(lang, canon):
@@ -350,7 +382,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
             about[0]["sameAs"] = same
     canon = f"{SITE}{slugpage}.html"
     alt = f"{slugpage.replace('-en', '')}{'' if en else '-en'}.html"
-    share = f"assets/share/og-{slug}-{lang}.jpg"
+    share = rec.get("share_" + lang) or f"assets/share/og-{slug}-{lang}.jpg"
     chaps = []
     for i in range(1, n + 1):
         nm = (chapters_en if en else chapters_ar)[i - 1]["title"]
