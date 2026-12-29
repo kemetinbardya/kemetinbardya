@@ -93,7 +93,8 @@ def player_block(card, lang, cfg):
 
 def card_block(card, lang, cfg):
     title = pick(card.get("title"), lang)
-    parts = ['    <div class="hymn-card">']
+    anchor = (' id="hymn-%s"' % esc(card["id"])) if card.get("id") else ""
+    parts = ['    <div class="hymn-card"%s>' % anchor]
     parts.append(art_block(card, lang))
     parts.append(player_block(card, lang, cfg))
 
