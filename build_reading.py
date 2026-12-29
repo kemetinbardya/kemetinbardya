@@ -102,8 +102,9 @@ def _asset_v(path):
         return "1"
 
 
-def sheet_open(cls="sheet"):
-    return (f'<div class="{cls}">'
+def sheet_open(cls="sheet", style=""):
+    attr = f' style="{style}"' if style else ""
+    return (f'<div class="{cls}"{attr}>'
             '<i class="tear tear-t" aria-hidden="true"></i>'
             '<i class="tear tear-b" aria-hidden="true"></i>'
             '<i class="tear tear-l" aria-hidden="true"></i>'
@@ -218,6 +219,8 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
                 out.append('    <figure class="plate"%s><img src="../%s?v=%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></figure>'
                            % (style, esc(blended), _asset_v(blended), pw, ph, esc(alt)))
     out.append("  </div>")
+    if n == total:
+        out.extend(endnote(rec, lang))
     out.append('  <nav class="pager" aria-label="' + ("تنقّل بين الفصول" if lang == "ar" else "Chapter navigation") + '">')
     if n > 1:
         out.append(f'    <a class="pager-prev" href="{n-1:02d}.html">{prev_lbl}{"" if lang == "ar" else " ←"}</a>')
@@ -239,6 +242,34 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     out.append(f'<script src="{up}assets/nav-mobile.js?v=3" defer></script>')
     out.append("</body>\n</html>")
     return "\n".join(out)
+
+
+def endnote(rec, lang):
+    """The book's last page, in small text: what is the author's imagination
+    and what the sources are. The note itself lives in the tale record."""
+    notes = rec.get("imagination_en" if lang == "en" else "imagination_ar") or []
+    if isinstance(notes, str):
+        notes = [notes]
+    items = rec.get("sources_en" if lang == "en" else "sources_ar") or []
+    if not notes and not items:
+        return []
+    small = "font-size:clamp(13px,3.5vw,14.5px);line-height:1.95"
+    head = "font-size:clamp(13.5px,3.6vw,15px);letter-spacing:.04em"
+    out = [sheet_open("sheet endnote")]
+    if notes:
+        label = "The Author's Imagination" if lang == "en" else "خيال المؤلفة"
+        out.append(f'    <h2 class="sheet-head" style="{head}">{esc(label)}</h2>')
+        for p in notes:
+            out.append(f'    <p style="{small}">{esc(p)}</p>')
+    if items:
+        label = rec.get("source_head_en" if lang == "en" else "source_head_ar") or ("Sources" if lang == "en" else "المصادر")
+        out.append(f'    <h2 class="source-head" style="{head};margin-top:1.4em">{esc(label)}</h2>')
+        out.append('    <ul class="source-list" style="text-align:start">')
+        for it in items:
+            out.append(f'      <li style="{small}">{esc(it)}</li>')
+        out.append("    </ul>")
+    out.append("  </div>")
+    return out
 
 
 def share_block(lang, canon):
