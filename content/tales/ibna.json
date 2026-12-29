@@ -159,5 +159,13 @@
   "about_en": "Tefnut",
   "about_tale": true,
   "source_head_ar": "المصادر",
-  "source_head_en": "Sources"
+  "source_head_en": "Sources",
+  "imagination_ar": [
+    "هذه الحكاية إعادة رواية للأسطورة المصرية، لا ترجمة حرفية لها. ما جاء في النصوص: غضب العين على البشر ونزولها لتقتلهم، والجعة الحمراء التي أوقفت القتل، وصعود رع على البقرة؛ والعين ووجات، اسم العين السليمة؛ وهروب عين الشمس إلى الجنوب ورجوعها بعد الغياب؛ وطقس فتح الفم بالقدوم، ولقب سعنخ؛ ومقياس النيل وعلاماته؛ وأسماء المواضع والألقاب والوحدات. ولم يُغيَّر في الأسطورة حدث، ولم يُنسب إلى النصوص ما ليس فيها.",
+    "وما هو من خيال المؤلفة وحدها: القاعة ذات الأعمدة الاثني عشر، والكتبة الأربعة؛ واللوح الذي فيه موضع فارغ، والخيط الذي يُشد عليه، والنسخ التي خرجت منه، وما قرأه الكهنة منه في الصباح؛ والخاتم ذو الحجر الأزرق؛ وطريق تحوت إلى الجنوب، والشقف التي يعدّها في جرابه، والبئر الثانية، والواحة، والنار، والقرى؛ والاسم الذي لم يُكتب في اللوح، والفراغ في آخره، والمرأة التي رجعت بلا اسم؛ والعجوز الذي يقف تحت السور ومعه عصا؛ والتميمة التي تُباع في الشارع؛ والتمثال الذي قال له تحوت: هذا ليس وجهك."
+  ],
+  "imagination_en": [
+    "This tale is a retelling of the Egyptian myth, not a literal translation of it. What the texts give: the wrath of the Eye against humankind and her descent to kill, the red beer that stopped the slaughter, and Ra's ascent on the cow; the Eye and the wedjat, the name of the sound Eye; the flight of the Solar Eye to the south and her return after absence; the Opening of the Mouth with the pesesh-kef and the title sekhen-ankh; the Nilometer and its marks; and the names of places, titles and measures. No event of the myth was changed, and nothing was attributed to the texts that is not in them.",
+    "What is the author's imagination alone: the hall of twelve pillars and the four scribes; the tablet with a blank place in it, the thread tied round it, the copies that came from it, and what the priests read of it in the morning; the ring with the blue stone; Thoth's road to the south, the sherds he counts in his bag, the second well, the oasis, the fire, and the villages; the name that was never written on the tablet, the gap at its end, and the woman who came back without a name; the old man who stands under the wall with his stick; the amulet of the eye sold in the street; and the statue Thoth covered with a cloth, saying: This is not your face."
+  ]
 }

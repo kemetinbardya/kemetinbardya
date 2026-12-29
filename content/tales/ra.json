@@ -206,5 +206,13 @@
   "pdf_en": "assets/books/ra-en.pdf",
   "about_tale": true,
   "source_head_ar": "المصادر",
-  "source_head_en": "Sources"
+  "source_head_en": "Sources",
+  "imagination_ar": [
+    "هذه الحكاية إعادة سرد للأسطورة المصرية، لا ترجمة حرفية لها. ما جاء في النصوص: غضب العين وإفناء البشر، والجعة الحمراء التي أوقفت القتل، وصعود رع على البقرة، ودموع العين وأسماء الشمس، وذهاب ابنته إلى الجنوب ورجوعها، وتحوت نائبًا عن رع في الحكم. ولم يُغيَّر في الأسطورة حدث، ولم يُنسب إلى النصوص ما ليس فيها.",
+    "وما هو من خيال المؤلفة وحدها: كل حوار في هذه الصفحات، وما يقوله كل واحد في نفسه ولم يقله لأحد؛ والكاهنة حتبت وبيتها وقرابينها؛ والطفل الذي سأل رع عن اسمه في أول ظهيرة، والطفل الذي جلس بجانبه على الحجر؛ والرجل الذي كان يحمل الماء في طريق العودة؛ والأسماء التي نُقشت على الحجر وما كُتب في جانبه؛ والحجر الصغير الذي وجده الكهنة، وعليه نقش ليس من حروفهم؛ والشيخ صاحب الضفيرة الذي قرأه؛ وجلوس رع وابنته في آخر الكتاب في الظلام، بينهما مقدار ذراع لا يقطعه أحد."
+  ],
+  "imagination_en": [
+    "This tale is a retelling of the Egyptian myth, not a literal translation of it. What the texts give: the wrath of the Eye and the destruction of humankind, the red beer that stopped the slaughter, Ra's ascent on the cow, the Eye's tears and the names of the sun, the daughter's going to the south and her return, and Thoth as Ra's deputy in judgement. No event of the myth was changed, and nothing was attributed to the texts that is not in them.",
+    "What is the author's imagination alone: every line of dialogue on these pages, and what each one says in his heart and says to no one; Hetpet the priestess, her house and her offerings; the child who asked Ra for his name on the first noon, and the child who sat beside him on the stone; the man who was carrying water on the road back; the names carved on the stone and what was written at its side; the small stone the priests found, with a sign on it that was not of their letters; the old man with the braid who read it; and Ra and his daughter sitting in the dark at the end of the book, an arm's length between them that neither of them crosses."
+  ]
 }
