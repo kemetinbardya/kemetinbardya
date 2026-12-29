@@ -246,12 +246,13 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
 
 def endnote(rec, lang):
     """The book's last page, in small text: what is the author's imagination
-    and what the sources are. The note itself lives in the tale record."""
+    and what the sources are. The note itself lives in the tale record, and a
+    book gets the page only once that note is written."""
     notes = rec.get("imagination_en" if lang == "en" else "imagination_ar") or []
     if isinstance(notes, str):
         notes = [notes]
     items = rec.get("sources_en" if lang == "en" else "sources_ar") or []
-    if not notes and not items:
+    if not notes:
         return []
     small = "font-size:clamp(13px,3.5vw,14.5px);line-height:1.95"
     head = "font-size:clamp(13.5px,3.6vw,15px);letter-spacing:.04em"
