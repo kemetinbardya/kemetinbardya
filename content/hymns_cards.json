@@ -48,14 +48,14 @@
       },
       "audio": "assets/audio/tefnut-eye-sun-60s.mp3",
       "read": {
-        "href": "ibna/14.html",
+        "href": {"ar": "ibna/14.html", "en": "ibna-en/14.html"},
         "label": {
           "ar": "اقرأ الفصل الرابع عشر — «الواحة» — من رواية «الابنة البعيدة»",
           "en": "Read chapter fourteen, “The Oasis”, from The Distant Daughter"
         }
       },
       "extra": {
-        "href": "scene.html",
+        "href": {"ar": "scene.html", "en": "scene-en.html"},
         "label": {
           "ar": "صفحة المشهد: الصورة، وترنيمة «تفنوت — عين الشمس»، ومعناها",
           "en": "The scene page: the picture, the hymn Tefnut — Eye of the Sun, and its meaning"
@@ -113,7 +113,7 @@
       },
       "audio": "assets/audio/gebnut-duet-73s.mp3",
       "read": {
-        "href": "atum/15.html",
+        "href": {"ar": "atum/15.html", "en": "atum-en/15.html"},
         "label": {
           "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
           "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
@@ -167,7 +167,7 @@
       },
       "audio": "assets/audio/shu-pt253-duet.mp3",
       "read": {
-        "href": "atum/15.html",
+        "href": {"ar": "atum/15.html", "en": "atum-en/15.html"},
         "label": {
           "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
           "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
@@ -229,7 +229,7 @@
       },
       "audio": "assets/audio/nut-raised-60s.mp3",
       "read": {
-        "href": "atum/15.html",
+        "href": {"ar": "atum/15.html", "en": "atum-en/15.html"},
         "label": {
           "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
           "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"

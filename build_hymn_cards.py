@@ -103,11 +103,11 @@ def card_block(card, lang, cfg):
     read = card.get("read") or {}
     if read.get("href"):
         body.append('        <p class="hymn-card-read"><a href="%s">%s</a></p>'
-                    % (esc(read["href"]), esc(pick(read.get("label"), lang))))
+                    % (esc(pick(read.get("href"), lang)), esc(pick(read.get("label"), lang))))
     extra = card.get("extra") or {}
     if extra.get("href"):
         body.append('        <p class="hymn-card-extra"><a href="%s">%s</a></p>'
-                    % (esc(extra["href"]), esc(pick(extra.get("label"), lang))))
+                    % (esc(pick(extra.get("href"), lang)), esc(pick(extra.get("label"), lang))))
     body.append('      </div>')
     parts.append("\n".join(body))
 
