@@ -27,8 +27,8 @@ jobs:
           python-version: '3.12'
       - name: Build tale pages, the list and the sitemap
         run: python3 build_pages.py --prune && python3 build_reading.py --all
-      - name: Build the hymn cards (Arabic page)
-        run: python3 build_hymn_cards.py ar
+      - name: Build the hymn cards (both pages)
+        run: python3 build_hymn_cards.py
       - name: Commit anything that changed
         run: |
           git config user.name "KEMET IN BARDYA"
