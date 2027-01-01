@@ -1,0 +1,184 @@
+{
+ "slug": "eye",
+ "order": 5,
+ "languages": [
+  "ar"
+ ],
+ "kicker_ar": "البردية الخامسة",
+ "kicker_en": "The Fifth Papyrus",
+ "title_ar": "عين الشمس",
+ "title_en": "The Eye of the Sun",
+ "also_known_ar": "أسطورة عين الشمس الديموطيقية",
+ "also_known_en": "The Demotic Myth of the Eye of the Sun",
+ "subtitle_ar": "أسطورة عين الشمس الديموطيقية · الإلهة التي غضبت وذهبت، ومصر التي انتظرتها",
+ "subtitle_en": "The Demotic Myth of the Eye of the Sun",
+ "date_ar": "يناير ٢٠٢٧",
+ "date_en": "January 2027",
+ "date_published": "2027-01-01",
+ "cover_ar_img": "cover-eye-ar",
+ "cover_en_img": "cover-eye-ar",
+ "cover_w": 720,
+ "cover_h": 1080,
+ "share_ar": "assets/share/og-eye-ar.jpg",
+ "share_en": "assets/share/og-eye-ar.jpg",
+ "summary_ar": "عين الشمس: أسطورة عين الشمس الديموطيقية كاملة، أربعة وثلاثون بابًا على ورق بردي، بالعربية. الإلهة التي غضبت على أبيها فخرجت من طيبة إلى الجنوب، ومصر التي بقيت بلا نور تنتظر رجوعها.",
+ "seo_title_ar": "عين الشمس — أسطورة عين الشمس الديموطيقية كاملة، أربعة وثلاثون بابًا",
+ "summary_en": "The Eye of the Sun: the complete Demotic myth of the Solar Eye, thirty-four chapters on papyrus, in Arabic.",
+ "seo_title_en": "The Eye of the Sun — the Demotic Myth, complete",
+ "blurb_ar": "في السنة الرابعة من حكم القيصر، في طيبة، كانت بنت اسمها تا-موت تغني في معبد موت، في الصف الثاني، وكان صوتها خفيفًا. وفي تلك السنة خرجت عين الشمس من بيت أبيها في الليل، ولم تنظر خلفها، وبقيت مصر ثلاث سنين بلا نور. هذه حكايتها كاملة: من البردية التي وصلتنا ناقصة، ومن الطريق الذي قطعته، ومن الرجل الذي مشى وراءها.",
+ "blurb_en": "In the fourth year of Caesar, in Thebes, a girl named Ta-Mut sang in the temple of Mut, in the second row, and her voice was faint. That year the Eye of the Sun went out of her father's house in the night and did not look back, and Egypt stayed three years without light.",
+ "pair_note_ar": "هذه البردية بالعربية وحدها.",
+ "pair_note_en": "This papyrus is in Arabic only.",
+ "chapter_word_ar": "الباب",
+ "chapter_word_en": "Chapter",
+ "sources_ar": [
+  "ترجمة أسطورة عين الشمس على attalus.org، عن بردية ليدن I ٣٨٤ وبردية ليل ٣١، مجموعة من ترجمات شبيغلبرغ (١٩١٧)، ودي سينيفال (١٩٨٨)، وبريشاني (١٩٩٢)، ولوبريينو (١٩٩٥)، وشوفو وأغوت-لابوردير (٢٠١١)، وهوفمان وكواك (٢٠١٨). وترجمة «السمع والبصر» عن تيت (١٩٧٦)، وترجمة «الأسد والفأر» عن ليشتهايم (١٩٨٠). ومقال س. وست عن النسخة اليونانية (١٩٦٩)، ومقال ب. أ. ريختر عن الإلهة الهاربة (٢٠١٠).",
+  "والترنيمة العربية في الفصل الحادي والثلاثين نقل لمعنى الترنيمة الطقسية التي ما زالت تُغنّى في طيبة، كما وردت في البردي، لا ترجمة أدبية منشورة."
+ ],
+ "sources_en": [],
+ "source_intro_ar": "الأسطورة كما وصلت إلينا في البردية، ومنها تُروى هذه الحكاية:",
+ "source_intro_en": "The myth as it reached us in the papyrus, and from it this tale is told:",
+ "source_head_ar": "المصدر",
+ "source_head_en": "Source",
+ "imagination_ar": [
+  "الأسطورة نفسها لم تُغيَّر: كل خطبة، وكل مثل من الأمثلة الأربعة، وكل ترنيمة، وكل تفصيلة في البردي موجودة في الكتاب. ما أضافه الكاتب هو الإطار البشري وحده: تا-موت مغنية معبد موت في طيبة، وأبوها، وبا-نخت الملّاح، والكهنة، والوحدات الموقّعة بحرف الباء والجيم. وهذه من خيال الكاتب، لا من البردي.",
+  "ومن خيال الكاتب أيضًا: سبب غضب العين تفصيلًا، ورحلة الصحراء وأول لقاء، ومشهد شو في القاعة، والوداع بين العين والنسّاس، وردّ الواحد والعشرين ذراعًا، والسطر الأخير المفقود من الترنيمة. كتبها الكاتب ليصل ما انقطع في البردي، وليكون للأسطورة وجه إنساني تقرأه الأجيال، وهي ليست في المصدر."
+ ],
+ "imagination_en": [],
+ "card_ar": "عين الشمس",
+ "card_sub_ar": "أسطورة عين الشمس الديموطيقية: أربعة وثلاثون بابًا.",
+ "card_sub_en": "The Demotic myth of the Eye of the Sun: thirty-four chapters.",
+ "card_blurb_ar": "الإلهة خرجت من بيت أبيها في الليل، ومصر بقيت بلا نور. حكاية العين التي ذهبت ورجعت.",
+ "card_blurb_en": "The goddess went out of her father's house in the night, and Egypt stayed without light.",
+ "card_alt_ar": "غلاف عين الشمس — أسطورة عين الشمس الديموطيقية",
+ "card_cover": "assets/cover-eye-thumb.jpg",
+ "front_plate": "assets/plates/eye-plate-01.jpg",
+ "front_plate_alt_ar": "رع في مركبه، وبيت يحترق في الليل",
+ "about_tale": true,
+ "chapter_plates": {
+  "2": [
+   {
+    "src": "assets/plates/eye-plate-01.jpg",
+    "after": 8,
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "3": [
+   {
+    "src": "assets/plates/eye-plate-02.jpg",
+    "after": 4,
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "18": [
+   {
+    "src": "assets/plates/eye-plate-05.jpg",
+    "after": 107,
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "20": [
+   {
+    "src": "assets/plates/eye-plate-07.jpg",
+    "after": 75,
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "22": [
+   {
+    "src": "assets/plates/eye-plate-06.jpg",
+    "after": 9,
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "31": [
+   {
+    "src": "assets/plates/eye-plate-08.jpg",
+    "after": 2,
+    "w": 1086,
+    "h": 1448
+   },
+   {
+    "src": "assets/plates/eye-plate-10.jpg",
+    "after": 117,
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "32": [
+   {
+    "src": "assets/plates/eye-plate-09.jpg",
+    "after": 3,
+    "w": 1086,
+    "h": 1448
+   },
+   {
+    "src": "assets/plates/eye-plate-04.jpg",
+    "after": 26,
+    "w": 1086,
+    "h": 1448
+   }
+  ],
+  "34": [
+   {
+    "src": "assets/plates/eye-plate-03.jpg",
+    "after": 60,
+    "w": 1086,
+    "h": 1448
+   }
+  ]
+ },
+ "chapter_plate_alts": {
+  "2": [
+   {
+    "ar": "رع في مركبه، وبيت يحترق في الليل"
+   }
+  ],
+  "3": [
+   {
+    "ar": "الآلهة مجتمعون في هليوبوليس"
+   }
+  ],
+  "18": [
+   {
+    "ar": "اللبؤة في الصحراء، والهدهد عند قدميها، وتحوت يكتب"
+   }
+  ],
+  "20": [
+   {
+    "ar": "سوق منف، والقطة والقرد"
+   }
+  ],
+  "22": [
+   {
+    "ar": "اللبؤة والنار"
+   }
+  ],
+  "31": [
+   {
+    "ar": "مدخل المدينة والنساء يحملن السلال"
+   },
+   {
+    "ar": "مركب رع فوق، والفلوكة في النهر"
+   }
+  ],
+  "32": [
+   {
+    "ar": "القطة تمشي في قاعة المعبد"
+   },
+   {
+    "ar": "موكب العيد والنساء بالأكاليل"
+   }
+  ],
+  "34": [
+   {
+    "ar": "الكهنة في المعبد أمام مقصورة الإلهة"
+   }
+  ]
+ }
+}
