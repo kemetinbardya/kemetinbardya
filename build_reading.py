@@ -30,12 +30,16 @@ ORD_AR = ["الأول", "الثاني", "الثالث", "الرابع", "الخ�
           "الخامس عشر", "السادس عشر", "السابع عشر", "الثامن عشر", "التاسع عشر", "العشرون",
           "الحادي والعشرون", "الثاني والعشرون", "الثالث والعشرون", "الرابع والعشرون",
           "الخامس والعشرون", "السادس والعشرون", "السابع والعشرون", "الثامن والعشرون",
-          "التاسع والعشرون", "الثلاثون"]
+          "التاسع والعشرون", "الثلاثون",
+          "الحادي والثلاثون", "الثاني والثلاثون", "الثالث والثلاثون", "الرابع والثلاثون",
+          "الخامس والثلاثون", "السادس والثلاثون", "السابع والثلاثون", "الثامن والثلاثون",
+          "التاسع والثلاثون", "الأربعون"]
 ORD_EN = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",
           "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen",
           "Eighteen", "Nineteen", "Twenty", "Twenty-one", "Twenty-two", "Twenty-three",
           "Twenty-four", "Twenty-five", "Twenty-six", "Twenty-seven", "Twenty-eight",
-          "Twenty-nine", "Thirty"]
+          "Twenty-nine", "Thirty", "Thirty-one", "Thirty-two", "Thirty-three", "Thirty-four",
+        "Thirty-five", "Thirty-six", "Thirty-seven", "Thirty-eight", "Thirty-nine", "Forty"]
 AR_DIGITS = "٠١٢٣٤٥٦٧٨٩"
 
 
@@ -57,11 +61,41 @@ def esc(s):
 
 
 def _chapter(v):
-    """One chapter, whichever shape the content file uses."""
+    """One chapter, whichever shape the content file uses.
+
+    A chapter is a plain list of paragraphs, an object with paragraphs, or an
+    object with blocks: a block is {"t": "p", "x": text}, a section head
+    {"t": "h", "x": title}, or the chapter's glossary {"t": "g", "x": [lines]}.
+    "items" is what the page walks, so a plate can be pinned to any block."""
     if isinstance(v, list):
-        return {"title": None, "paragraphs": v, "verse": False}
+        return {"title": None, "items": [("p", p) for p in v],
+                "paragraphs": list(v), "verse": False}
+    raw = v.get("blocks")
+    if raw:
+        items = []
+        for it in raw:
+            if isinstance(it, str):
+                items.append(("p", it))
+                continue
+            t = it.get("t") or "p"
+            x = it.get("x")
+            if t == "g":
+                lines = [s for s in (x or []) if s]
+                if lines:
+                    items.append(("g", lines))
+            elif t == "h":
+                if x:
+                    items.append(("h", x))
+            else:
+                items.append(("p", x or ""))
+    else:
+        items = [("p", p) for p in (v.get("paragraphs") or [])]
+    glossary = [s for s in (v.get("glossary") or []) if s]
+    if glossary:
+        items.append(("g", glossary))
     return {"title": v.get("title") or None,
-            "paragraphs": v.get("paragraphs") or [],
+            "items": items,
+            "paragraphs": [x for t, x in items if t == "p"],
             "verse": bool(v.get("verse")),
             "hymn": v.get("hymn") or None}
 
@@ -69,8 +103,11 @@ def _chapter(v):
 def load(slug):
     rec = json.load(open(os.path.join(HERE, "content", "tales", slug + ".json"), encoding="utf-8"))
     ar = json.load(open(os.path.join(HERE, "content", "reading", slug + "-ar.json"), encoding="utf-8"))
-    en = json.load(open(os.path.join(HERE, "content", "reading", slug + "-en.json"), encoding="utf-8"))
+    en_path = os.path.join(HERE, "content", "reading", slug + "-en.json")
+    en = json.load(open(en_path, encoding="utf-8")) if os.path.exists(en_path) else None
     akeys = sorted(ar, key=int)
+    if en is None:      # a book published in Arabic only
+        return rec, [_chapter(ar[k]) for k in akeys], None
     ekeys = sorted(en, key=int)
     assert len(akeys) == len(ekeys), "chapter counts differ"
     return rec, [_chapter(ar[k]) for k in akeys], [_chapter(en[k]) for k in ekeys]
@@ -91,6 +128,13 @@ def remember_js(slug, lang, n):
     """Remembers where the reader stopped, so the book page can offer to resume."""
     return ('<script>(function(){try{localStorage.setItem("kemet-last-%s-%s",'
             'JSON.stringify({n:%d}));}catch(e){}})();</script>' % (slug, lang, n))
+
+
+def _blended(src):
+    """The plate as it sits on the paper: the blended sheet if it was made,
+    otherwise the plate itself. A book whose plates have no sheet still works."""
+    sheet = src.rsplit(".", 1)[0] + "-sheet.webp"
+    return sheet if os.path.exists(os.path.join(HERE, sheet)) else src
 
 
 def _asset_v(path):
@@ -159,7 +203,10 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     book_name = rec["title_en"] if lang == "en" else rec["title_ar"]
     book_url = f"{slug}-en.html" if lang == "en" else f"{slug}.html"
     chapter_label = label + (" · " + ch_name if ch_name else "")
-    out = [head(lang, title, desc, canon, other_abs, up=up, share=share,
+    lang_link = (('<a data-lang-link class="lang-switch-link" href="%s" hreflang="%s">%s</a>'
+                  % (other_href, 'en' if lang == 'ar' else 'ar', alt_lbl))
+                 if other_href else '')
+    out = [head(lang, title, desc, canon, (other_abs if other_href else None), up=up, share=share,
                 jsonld=chapter_jsonld(chapter_label, n, canon, lang, book_name, book_url, share,
                                       author=BOOK_AUTHOR),
                 extra_ld=breadcrumbs([("KEMET IN BARDYA", SITE),
@@ -175,7 +222,7 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
     <a href="{up}{slug}{'-en' if lang == 'en' else ''}.html">{esc(bar_back)}</a>
     <a href="{up}{'hymns-en.html' if lang == 'en' else 'hymns.html'}">{'Hymns' if lang == 'en' else 'الترانيم'}</a>
     <a href="{up}{'downloads-en.html' if lang == 'en' else 'downloads.html'}">{'Downloads' if lang == 'en' else 'تحميل'}</a>
-    <a data-lang-link class="lang-switch-link" href="{other_href}" hreflang="{'en' if lang == 'ar' else 'ar'}">{alt_lbl}</a>
+    {lang_link}
   </nav>''')
     out.append('  <main class="reading">')
     out.append(sheet_open())
@@ -194,14 +241,16 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
         raw_alts = [raw_alts]
     raw_alts = raw_alts or []
     plates = []
+    items = ch.get("items") or [("p", p) for p in paras]
+    last = max(0, len(items) - 1)
     for k, item in enumerate(raw_plates):
         pw, ph = 1000, 1500
         if isinstance(item, str):
-            src, after = item, len(paras) - 1
+            src, after = item, last
         else:
             src = item.get("src") or ""
             after = item.get("after")
-            after = len(paras) - 1 if after is None else max(0, min(int(after), len(paras) - 1))
+            after = last if after is None else max(0, min(int(after), last))
             pw = int(item.get("w") or pw)
             ph = int(item.get("h") or ph)
         pp = item.get("paper") if not isinstance(item, str) else None
@@ -211,11 +260,20 @@ def chapter_page(slug, rec, chapters, lang, n, total, other_href):
         plates.append((after, src, a, pw, ph, pp))
     verse = ch.get("verse")
     pcls = ' class="v"' if verse else ''
-    for i, p in enumerate(paras):
-        out.append('    <p%s>%s</p>' % (pcls, esc(p)))
+    for i, (kind, x) in enumerate(items):
+        if kind == "h":
+            out.append('    <h2 class="sec-h">%s</h2>' % esc(x))
+        elif kind == "g":
+            out.append('    <div class="gloss">')
+            out.append('      <p class="gloss-h">%s</p>' % ("Glossary" if lang == "en" else "شرح"))
+            for line in x:
+                out.append('      <p>%s</p>' % esc(line))
+            out.append('    </div>')
+        else:
+            out.append('    <p%s>%s</p>' % (pcls, esc(x)))
         for after, src, alt, pw, ph, pp in plates:
             if after == i and src:
-                blended = src.rsplit(".", 1)[0] + "-sheet.webp"
+                blended = _blended(src)
                 style = ' style="--pp:%s"' % esc(pp) if pp else ""
                 out.append('    <figure class="plate"%s><img src="../%s?v=%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async"></figure>'
                            % (style, esc(blended), _asset_v(blended), pw, ph, esc(alt)))
@@ -381,31 +439,36 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
         if same:
             about[0]["sameAs"] = same
     canon = f"{SITE}{slugpage}.html"
-    alt = f"{slugpage.replace('-en', '')}{'' if en else '-en'}.html"
+    single = not chapters_en
+    alt = None if single else f"{slugpage.replace('-en', '')}{'' if en else '-en'}.html"
+    alt_url = SITE + alt if alt else None
     share = rec.get("share_" + lang) or f"assets/share/og-{slug}-{lang}.jpg"
     chaps = []
     for i in range(1, n + 1):
         nm = (chapters_en if en else chapters_ar)[i - 1]["title"]
         lab = (word_en + " " + ORD_EN[i - 1]) if en else (word_ar + " " + ORD_AR[i - 1])
         chaps.append(((lab + " · " + nm) if nm else lab, f"{slugpage}/{i:02d}.html"))
-    out = [head(lang, page_title, desc, canon, SITE + alt, og_type="book", share=share,
+    out = [head(lang, page_title, desc, canon, alt_url, og_type="book", share=share,
                 xdefault=(canon if not en else SITE + slug + ".html"),
                 image_alt=(title + " — " + also) if also else title,
                 jsonld=book_jsonld(title, rec["title_ar"] if en else rec["title_en"],
-                                   canon, SITE + alt, lang, share, chaps, desc,
+                                   canon, alt_url or canon, lang, share, chaps, desc,
                                    author=BOOK_AUTHOR, image=cover, keywords=keywords,
                                    about=about, date_published=rec.get("date_published"),
-                                   translation_of=(SITE + slug + "-en.html" if not en
-                                                   else SITE + slug + ".html")))]
+                                   translation_of=(None if single else
+                                                   (SITE + slug + "-en.html" if not en
+                                                    else SITE + slug + ".html"))))]
     out.append(f'<body class="warm read" data-lang="{lang}" data-book="{slug}">')
     out.append('<div class="wrap">')
     out.append(theme_row(lang))
+    lang_link = '' if single else ('<a data-lang-link class="lang-switch-link" href="%s" hreflang="%s">%s</a>'
+                                   % (alt, 'en' if not en else 'ar', 'English' if not en else 'Arabic'))
     out.append(f'''  <nav class="bar">
     <a class="wordmark" href="index.html">KEMET IN BARDYA</a>
     <a href="{'firsts-en.html' if en else 'firsts.html'}">The First Time in History</a>
     <a href="{'hymns-en.html' if en else 'hymns.html'}">{'Hymns' if en else 'الترانيم'}</a>
     <a href="{'downloads-en.html' if en else 'downloads.html'}">{'Downloads' if en else 'تحميل'}</a>
-    <a data-lang-link class="lang-switch-link" href="{alt}" hreflang="{'en' if not en else 'ar'}">{'English' if not en else 'Arabic'}</a>
+    {lang_link}
   </nav>''')
     out.append(cover_figure(rec, lang))
     # title leaf, signed
@@ -435,7 +498,7 @@ def opening_page(slug, rec, chapters_ar, chapters_en, lang):
     # the plate that belongs to the cover
     front = rec.get("front_plate")
     if front:
-        blended = front.rsplit(".", 1)[0] + "-sheet.webp"
+        blended = _blended(front)
         out.append('  <figure class="cover cover--plate"><img src="%s" width="1000" height="1500" alt="%s" loading="lazy" decoding="async"></figure>'
                    % (esc(blended), esc(rec.get("front_plate_alt_en" if en else "front_plate_alt_ar") or "")))
     # contents
@@ -555,19 +618,25 @@ def main(slugs):
             print(f"{slug}: no reading source, skipped")
             continue
         rec, ar, en = load(slug)
+        single = en is None
         n = len(ar)
         os.makedirs(os.path.join(HERE, slug), exist_ok=True)
-        os.makedirs(os.path.join(HERE, slug + "-en"), exist_ok=True)
+        if not single:
+            os.makedirs(os.path.join(HERE, slug + "-en"), exist_ok=True)
         for i in range(1, n + 1):
             open(os.path.join(HERE, slug, f"{i:02d}.html"), "w", encoding="utf-8").write(
-                chapter_page(slug, rec, ar, "ar", i, n, f"../{slug}-en/{i:02d}.html"))
+                chapter_page(slug, rec, ar, "ar", i, n,
+                             None if single else f"../{slug}-en/{i:02d}.html"))
+            if single:
+                continue
             open(os.path.join(HERE, slug + "-en", f"{i:02d}.html"), "w", encoding="utf-8").write(
                 chapter_page(slug, rec, en, "en", i, n, f"../{slug}/{i:02d}.html"))
         open(os.path.join(HERE, slug + ".html"), "w", encoding="utf-8").write(
             opening_page(slug, rec, ar, en, "ar"))
-        open(os.path.join(HERE, slug + "-en.html"), "w", encoding="utf-8").write(
-            opening_page(slug, rec, ar, en, "en"))
-        print(f"{slug}: {n} chapters -> {n*2 + 2} pages")
+        if not single:
+            open(os.path.join(HERE, slug + "-en.html"), "w", encoding="utf-8").write(
+                opening_page(slug, rec, ar, en, "en"))
+        print(f"{slug}: {n} chapters -> {n if single else n*2 + 2} pages")
 
 
 if __name__ == "__main__":

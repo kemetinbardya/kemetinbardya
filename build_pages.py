@@ -97,6 +97,7 @@ def extra_leaf(rec, lang):
 
 def tale_page(rec, first):
     ar = first == "ar"
+    single = "en" not in (rec.get("languages") or ["ar", "en"])
     slug = rec["slug"]
     path = slug + (".html" if ar else "-en.html")
     other = slug + ("-en.html" if ar else ".html")
@@ -172,10 +173,10 @@ set(b.getAttribute("data-lang")||"ar");})();</script>
 </html>
 """ % ("بقلم أمنية" if ar else "by Omnia")
 
-    return "\n".join([head, title_leaf(rec, "ar", ar), "", title_leaf(rec, "en", not ar), "",
-                      sheet_ar, "", sheet_en, "",
-                      sources_leaf(rec, "ar"), sources_leaf(rec, "en"),
-                      extra_leaf(rec, "ar"), extra_leaf(rec, "en"),
+    return "\n".join([head, title_leaf(rec, "ar", ar), "", ("" if single else title_leaf(rec, "en", not ar)), "",
+                      sheet_ar, "", ("" if single else sheet_en), "",
+                      sources_leaf(rec, "ar"), ("" if single else sources_leaf(rec, "en")),
+                      extra_leaf(rec, "ar"), ("" if single else extra_leaf(rec, "en")),
                       foot]).replace("\n\n\n", "\n\n")
 
 def _small(cover, w):
@@ -220,11 +221,14 @@ def card(rec):
         <span class="kicker">%s</span>
         <h3><a href="%s.html">%s</a></h3>
         %s<p class="lib-sub">%s</p>
-        <p class="lib-actions"><a class="lib-btn" href="%s.html">اقرأ</a><a class="lib-btn lib-btn--dl" href="%s.html#download">نزّل</a></p>%s
+        <p class="lib-actions"><a class="lib-btn" href="%s.html">اقرأ</a>%s</p>%s
       </div>
     </article>""" % (slug, img, esc(kicker), slug, esc(title),
                      ('<p class="lib-blurb">%s</p>' % esc(blurb)) if blurb else "",
-                     esc(sub), slug, slug, en_link)
+                     esc(sub), slug,
+                     ('<a class="lib-btn lib-btn--dl" href="%s.html#download">نزّل</a>' % slug
+                      if rec.get("pdf_ar") else ""),
+                     en_link)
 
 
 def update_index(tales):
@@ -388,9 +392,12 @@ def update_sitemap(tales):
     blocks.append(block(SITE + "scene-en.html", "0.6",
                         (("ar", SITE + "scene.html"), ("en", SITE + "scene-en.html"))))
     for t in tales:
+        langs = t.get("languages") or ["ar", "en"]
+        single = "en" not in langs
         pair = (("ar", SITE + t["slug"] + ".html"), ("en", SITE + t["slug"] + "-en.html"))
-        blocks.append(block(pair[0][1], "0.9", pair))
-        blocks.append(block(pair[1][1], "0.9", pair))
+        blocks.append(block(pair[0][1], "0.9", None if single else pair))
+        if not single:
+            blocks.append(block(pair[1][1], "0.9", pair))
         # the papyrus reading pages: one per chapter, both languages.
         # The count comes from the reading source, so the sitemap is right even
         # on the run that first creates the chapter pages.
@@ -403,8 +410,9 @@ def update_sitemap(tales):
             for n in nums:
                 ch = (("ar", SITE + t["slug"] + "/" + n + ".html"),
                       ("en", SITE + t["slug"] + "-en/" + n + ".html"))
-                blocks.append(block(ch[0][1], "0.8", ch))
-                blocks.append(block(ch[1][1], "0.8", ch))
+                blocks.append(block(ch[0][1], "0.8", None if single else ch))
+                if not single:
+                    blocks.append(block(ch[1][1], "0.8", ch))
 
     new = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
@@ -434,7 +442,10 @@ def main():
 
     written, kept = [], []
     for rec in tales:
+        langs = rec.get("languages") or ["ar", "en"]
         for first in ("ar", "en"):
+            if first == "en" and "en" not in langs:
+                continue
             name = rec["slug"] + (".html" if first == "ar" else "-en.html")
             path = os.path.join(HERE, name)
             if os.path.exists(path) and not args.all:
