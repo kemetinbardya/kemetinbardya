@@ -2595,6 +2595,16 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-eye-ar-720.jpg</image:loc>
+      <image:title>غلاف عين الشمس — أسطورة عين الشمس الديموطيقية</image:title>
+      <image:caption>غلاف عين الشمس — أسطورة عين الشمس الديموطيقية</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-01.jpg</image:loc>
+      <image:title>رع في مركبه، وبيت يحترق في الليل</image:title>
+      <image:caption>رع في مركبه، وبيت يحترق في الليل</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -2607,12 +2617,22 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/02.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-01.jpg</image:loc>
+      <image:title>رع في مركبه، وبيت يحترق في الليل</image:title>
+      <image:caption>رع في مركبه، وبيت يحترق في الليل</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/03.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-02.jpg</image:loc>
+      <image:title>الآلهة مجتمعون في هليوبوليس</image:title>
+      <image:caption>الآلهة مجتمعون في هليوبوليس</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -2703,6 +2723,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/18.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-05.jpg</image:loc>
+      <image:title>اللبؤة في الصحراء، والهدهد عند قدميها، وتحوت يكتب</image:title>
+      <image:caption>اللبؤة في الصحراء، والهدهد عند قدميها، وتحوت يكتب</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -2715,6 +2740,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/20.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-07.jpg</image:loc>
+      <image:title>سوق منف، والقطة والقرد</image:title>
+      <image:caption>سوق منف، والقطة والقرد</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -2727,6 +2757,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/22.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-06.jpg</image:loc>
+      <image:title>اللبؤة والنار</image:title>
+      <image:caption>اللبؤة والنار</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -2781,12 +2816,32 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/31.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-08.jpg</image:loc>
+      <image:title>مدخل المدينة والنساء يحملن السلال</image:title>
+      <image:caption>مدخل المدينة والنساء يحملن السلال</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-10.jpg</image:loc>
+      <image:title>مركب رع فوق، والفلوكة في النهر</image:title>
+      <image:caption>مركب رع فوق، والفلوكة في النهر</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/32.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-09.jpg</image:loc>
+      <image:title>القطة تمشي في قاعة المعبد</image:title>
+      <image:caption>القطة تمشي في قاعة المعبد</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-04.jpg</image:loc>
+      <image:title>موكب العيد والنساء بالأكاليل</image:title>
+      <image:caption>موكب العيد والنساء بالأكاليل</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -2799,6 +2854,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/eye/34.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/plates/eye-plate-03.jpg</image:loc>
+      <image:title>الكهنة في المعبد أمام مقصورة الإلهة</image:title>
+      <image:caption>الكهنة في المعبد أمام مقصورة الإلهة</image:caption>
+    </image:image>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
