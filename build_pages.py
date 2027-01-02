@@ -392,6 +392,7 @@ def update_sitemap(tales):
     blocks.append(block(SITE + "scene-en.html", "0.6",
                         (("ar", SITE + "scene.html"), ("en", SITE + "scene-en.html"))))
     blocks.append(block(SITE + "scene-courtroom.html", "0.6", None))
+    blocks.append(block(SITE + "hathor.html", "0.6", None))
     for t in tales:
         langs = t.get("languages") or ["ar", "en"]
         single = "en" not in langs
@@ -468,6 +469,7 @@ def main():
                             "firsts-en.html", "admin.html", "404.html",
                                 "hymns.html", "hymns-en.html", "scene.html", "scene-en.html",
                                 "scene-courtroom.html",
+                                "hathor.html",
                                 "downloads.html", "downloads-en.html",
                                 "index-en.html"):
                     continue
