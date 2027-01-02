@@ -36,6 +36,7 @@ STYLE = """<style id="hymn-cards">
 .hymn-card{margin:1.9em 0;background:#e9dcc2;border-radius:3px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.18)}
 .hymn-card-art{margin:0;background:#e9dcc2}
 .hymn-card-art img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain;margin:0 auto}
+.hymn-card-art--tall img{max-height:none}
 .hymn-card-art figcaption{padding:10px 16px 0;font-size:.86rem;line-height:1.6;color:#4a3a28}
 .hymn-player{padding:10px 16px 0;background:#e9dcc2}
 .hymn-audio{display:block;width:100%;max-width:100%;margin:0}
@@ -81,7 +82,8 @@ def art_block(card, lang):
                % (esc(full), esc(pick(art.get("full_label"), lang) or pick(card.get("title"), lang)), img))
     caption = pick(art.get("caption"), lang)
     cap = ('\n        <figcaption>%s</figcaption>' % esc(caption)) if caption else ""
-    return ('      <figure class="hymn-card-art">\n        %s%s\n      </figure>' % (img, cap))
+    cls = "hymn-card-art hymn-card-art--tall" if art.get("tall") else "hymn-card-art"
+    return ('      <figure class="%s">\n        %s%s\n      </figure>' % (cls, img, cap))
 
 
 def player_block(card, lang, cfg):

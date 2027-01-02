@@ -53,6 +53,7 @@
 .hymn-card{margin:1.9em 0;background:#e9dcc2;border-radius:3px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.18)}
 .hymn-card-art{margin:0;background:#e9dcc2}
 .hymn-card-art img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain;margin:0 auto}
+.hymn-card-art--tall img{max-height:none}
 .hymn-card-art figcaption{padding:10px 16px 0;font-size:.86rem;line-height:1.6;color:#4a3a28}
 .hymn-player{padding:10px 16px 0;background:#e9dcc2}
 .hymn-audio{display:block;width:100%;max-width:100%;margin:0}
@@ -155,6 +156,10 @@
       </div>
     </div>
     <div class="hymn-card" id="hymn-hathor">
+      <figure class="hymn-card-art hymn-card-art--tall">
+        <a class="hymn-card-art-link" href="assets/img/papyrus-hathor-poem-ar-2600.webp" aria-label="افتح بردية القصيدة بحجمها الكامل"><img src="assets/img/papyrus-hathor-poem-ar.webp" width="1200" height="4615" alt="بردية قصيدة حتحور لصلاح جاهين: القصيدة كلها مكتوبة على ورق بردي بخط عربي، وفي آخرها سطر الحقوق: القصيدة لصلاح جاهين، والحقوق محفوظة له ولورثته." loading="lazy" decoding="async"></a>
+        <figcaption>قصيدة حتحور لصلاح جاهين كاملة على بردية، وفي آخرها سطر الحقوق.</figcaption>
+      </figure>
       <div class="hymn-player">
         <audio class="hymn-audio" controls preload="metadata" playsinline src="assets/audio/hathor-lady-of-the-west-120s.mp3"></audio>
       </div>
