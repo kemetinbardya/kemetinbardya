@@ -392,11 +392,11 @@ def about_tale(lang):
     and the paintings are new drawings, not antiquities."""
     if lang == "en":
         return ['    <h2 class="sheet-head" id="about-the-tale">About the Tale</h2>',
-                '    <p>The tale is built on the ancient Egyptian myth and on the texts of it that reached us, and we changed no event in it. We were careful with names, titles and rituals, and we kept to what the sources say. What the sources did not say — a line of dialogue, a detail, a gap — we wrote with care, adding nothing to the myth and distorting nothing in it.</p>',
+                '    <p>The tale is built on the ancient Egyptian myth and on the texts of it that reached us, and we changed no event in it. We were careful with names, titles and rituals, and we kept to what the sources say. What the sources did not say — a line of dialogue, a detail, a gap — we wrote with care, without distorting the myth, and we credit it to the author, not to the sources.</p>',
                 '    <p>The paintings on these pages are not antiquities, and not copies of antiquities. They are new drawings made for the tales, inspired by the dress and colours of the Egyptian wall paintings, and not copied from any single piece.</p>',
                 '    <p>The sources are named at the end of the book.</p>']
     return ['    <h2 class="sheet-head" id="hekaya">عن الحكاية</h2>',
-            '    <p>الحكاية مبنية على الأسطورة المصرية القديمة وعلى نصوصها التي وصلتنا، ولم نغيّر فيها حدثًا. تحرّينا الدقة في الأسماء والألقاب والطقوس، والتزمنا بما تقوله المصادر. وما لم تقله المصادر — حوارٌ أو تفصيلٌ أو فراغ — كتبناه بروية، بلا زيادة على الأسطورة ولا تحريف لها.</p>',
+            '    <p>الحكاية مبنية على الأسطورة المصرية القديمة وعلى نصوصها التي وصلتنا، ولم نغيّر فيها حدثًا. تحرّينا الدقة في الأسماء والألقاب والطقوس، والتزمنا بما تقوله المصادر. وما لم تقله المصادر — حوارٌ أو تفصيلٌ أو فراغ — كتبناه بروية، بلا تحريف للأسطورة، ونسبناه إلى الكاتب لا إلى النصوص.</p>',
             '    <p>اللوحات في هذه الصفحات ليست آثارًا، ولا نسخًا لآثار. هي رسوم جديدة صُنعت للحكايات، مستوحاة من اللبس والألوان في الجداريات المصرية، وليست منقولة عن قطعة بعينها.</p>',
             '    <p>المصادر مذكورة في آخر الكتاب.</p>']
 
