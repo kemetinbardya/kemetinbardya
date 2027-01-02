@@ -182,14 +182,19 @@
       <image:caption>مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة بقلم أصفر</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-rif-nut-v2.webp</image:loc>
-      <image:title>بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر</image:title>
-      <image:caption>بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/shu-plate-v1.jpg</image:loc>
       <image:title>لوحة ترنيمة شو: شو واقف رافعًا نوت فوق رأسه بذراعين مرفوعتين، وجب راقدًا تحت قدميه، ومكتوب فوقهم «قال أتوم: «إلى فوقك»»</image:title>
       <image:caption>لوحة ترنيمة شو: شو واقف رافعًا نوت فوق رأسه بذراعين مرفوعتين، وجب راقدًا تحت قدميه، ومكتوب فوقهم «قال أتوم: «إلى فوقك»»</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-rif-nut-v2.webp</image:loc>
+      <image:title>بردية «رفع نوت»: نص الترنيمة كامل على ورق البردي، وفي بعض السطور علامات بقلم أصفر</image:title>
+      <image:caption>بردية «رفع نوت»: نص الترنيمة كامل على ورق البردي، وفي بعض السطور علامات بقلم أصفر</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-courtroom-ar.webp</image:loc>
+      <image:title>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار»</image:title>
+      <image:caption>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار»</image:caption>
     </image:image>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -206,14 +211,14 @@
       <image:caption>The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted in yellow</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-raising-of-nut-en-1200.webp</image:loc>
-      <image:title>The English sheet, “The Raising of Nut”: the title at the top over a line of hieroglyphs, and the hymn written out in English below it on papyrus, with some lines highlighted in yellow</image:title>
-      <image:caption>The English sheet, “The Raising of Nut”: the title at the top over a line of hieroglyphs, and the hymn written out in English below it on papyrus, with some lines highlighted in yellow</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/shu-plate-v1.jpg</image:loc>
       <image:title>The plate for Shu’s hymn: Shu standing and lifting Nut above his head with both arms raised, Geb lying beneath his feet, and the words “Atum said: Upon you” written above them</image:title>
       <image:caption>The plate for Shu’s hymn: Shu standing and lifting Nut above his head with both arms raised, Geb lying beneath his feet, and the words “Atum said: Upon you” written above them</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-raising-of-nut-en-1200.webp</image:loc>
+      <image:title>The English sheet, “The Raising of Nut”: the hymn written out in English on papyrus, with some lines highlighted in yellow</image:title>
+      <image:caption>The English sheet, “The Raising of Nut”: the hymn written out in English on papyrus, with some lines highlighted in yellow</image:caption>
     </image:image>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -257,12 +262,6 @@
       <image:title>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار». وتحت الصورة ترنيمة إيزيس ونفتيس شغالة في مكانها.</image:title>
       <image:caption>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار». وتحت الصورة ترنيمة إيزيس ونفتيس شغالة في مكانها.</image:caption>
     </image:image>
-    <lastmod>2027-01-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://kemetinbardya.github.io/kemetinbardya/hathor.html</loc>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2917,6 +2916,11 @@
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/shifa.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-shifa-ar-720.jpg</image:loc>
+      <image:title>غلاف عين الشمس التي تُشفى — عن إيبت، وماء العين، وبيت ست · زمن الأرباب، قبل أن يصعد رع إلى السماء</image:title>
+      <image:caption>غلاف عين الشمس التي تُشفى — عن إيبت، وماء العين، وبيت ست · زمن الأرباب، قبل أن يصعد رع إلى السماء</image:caption>
+    </image:image>
     <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
