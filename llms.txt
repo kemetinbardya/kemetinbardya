@@ -1,15 +1,15 @@
 # كيميت في البردية — KEMET IN BARDYA
 
-> موقع عربي وإنجليزي لحكايات وأساطير مصر القديمة، مكتوبة بالعربية الفصحى على ورق بردي رقمي: «الابنة البعيدة» (قصة تفنوت، عين رع، التي ذهبت بعيدًا ورجعت)، «بردية رع»، «نون في الماء»، «أتوم الذي خلق نفسه». المؤلفة: مروت نخت. الحكايات مبنية على المصادر المصرية القديمة (بردية برلين ٣٠٠٨، بردية ليدن I ٣٨٤، نصوص فيلة وإدفو، كتاب الموتى، نصوص الأهرام)، ومذكورة مصادرها في آخر كل كتاب.
+> موقع عربي وإنجليزي لحكايات وأساطير مصر القديمة، مكتوبة بالعربية الفصحى على ورق بردي رقمي: «نون في الماء» (عن نون، الإله الذي كان الماء الأول)، «أتوم الذي خلق نفسه» (عن أتوم)، «بردية رع» (عن رع وابنته تفنوت)، «الابنة البعيدة» (عن تفنوت، عين رع، التي ذهبت بعيدًا ورجعت)، و«عين شمس الديموطيقية» (عن موت، عين الشمس، في طيبة تحت حكم الرومان، وتظهر فيها سخمت وباستت وحتحور). المؤلفة: مروت نخت. الحكايات مبنية على المصادر المصرية القديمة (بردية برلين ٣٠٠٨، بردية ليدن I ٣٨٤، نصوص فيلة وإدفو، كتاب الموتى، نصوص الأهرام)، ومذكورة مصادرها في آخر كل كتاب.
 
-An Arabic/English site of tales and myths of ancient Egypt, written in literary Arabic on digital papyrus. The Distant Daughter is Tefnut, the Eye of Ra, who went far away and returned. Author: Merut Nakht.
+An Arabic/English site of tales and myths of ancient Egypt, written in literary Arabic on digital papyrus. Nun in the Water is the tale of Nun, the god who was the first water; Atum, Who Created Himself is the tale of Atum; the Papyrus of Ra and The Distant Daughter are the tale of Ra and his daughter Tefnut, the Eye of Ra, who went far away and returned; The Demotic Eye of the Sun is the tale of Mut, the Eye of the Sun, in Thebes under Roman rule, with Sekhmet, Bastet and Hathor in it. Author: Merut Nakht.
 
 ## الكتب — Books
-- [الابنة البعيدة — تفنوت، عين رع، التي ذهبت بعيدًا ورجعت](https://kemetinbardya.github.io/kemetinbardya/ibna.html): ٢٧ بابًا على ورق بردي، ومعها نسخة إنجليزية وملف PDF. The Distant Daughter is Tefnut, the Eye of Ra.
-- [The Distant Daughter — Tefnut, the Eye of Ra](https://kemetinbardya.github.io/kemetinbardya/ibna-en.html): 27 chapters, English edition and PDF.
-- [بردية رع — تفنوت، عين رع](https://kemetinbardya.github.io/kemetinbardya/ra.html): ٢٤ بابًا. [English](https://kemetinbardya.github.io/kemetinbardya/ra-en.html)
-- [نون في الماء](https://kemetinbardya.github.io/kemetinbardya/nun.html): ١٦ بابًا. [English](https://kemetinbardya.github.io/kemetinbardya/nun-en.html)
-- [أتوم الذي خلق نفسه](https://kemetinbardya.github.io/kemetinbardya/atum.html): ٢٥ بابًا. [English](https://kemetinbardya.github.io/kemetinbardya/atum-en.html)
+- [نون في الماء — حكاية نون](https://kemetinbardya.github.io/kemetinbardya/nun.html): عن نون، الإله الذي كان الماء الأول قبل كل شيء. ١٦ فصلًا على ورق بردي، ومعها نسخة إنجليزية وملف PDF. [English](https://kemetinbardya.github.io/kemetinbardya/nun-en.html)
+- [أتوم الذي خلق نفسه](https://kemetinbardya.github.io/kemetinbardya/atum.html): عن أتوم، الإله الذي خلق نفسه من الماء الأول. ٢٥ بابًا. [English](https://kemetinbardya.github.io/kemetinbardya/atum-en.html)
+- [بردية رع — رع وتفنوت](https://kemetinbardya.github.io/kemetinbardya/ra.html): عن رع وابنته تفنوت، عينه التي ذهبت بعيدًا ورجعت. ٢٤ بابًا. [English](https://kemetinbardya.github.io/kemetinbardya/ra-en.html)
+- [الابنة البعيدة — تفنوت، عين رع](https://kemetinbardya.github.io/kemetinbardya/ibna.html): عن تفنوت، عين رع، التي ذهبت بعيدًا ورجعت. ٢٧ بابًا على ورق بردي، ومعها نسخة إنجليزية وملف PDF. [English](https://kemetinbardya.github.io/kemetinbardya/ibna-en.html)
+- [عين شمس الديموطيقية](https://kemetinbardya.github.io/kemetinbardya/eye.html): عن موت، عين الشمس، في طيبة تحت حكم الرومان، وتظهر فيها سخمت وباستت وحتحور. ٣٤ بابًا على ورق بردي، بالعربية وحدها.
 
 ## صفحات — Pages
 - [مشهد الواحة — الابنة البعيدة هي تفنوت، عين رع](https://kemetinbardya.github.io/kemetinbardya/scene.html) · [The Oasis Scene](https://kemetinbardya.github.io/kemetinbardya/scene-en.html)
@@ -18,5 +18,5 @@ An Arabic/English site of tales and myths of ancient Egypt, written in literary 
 - [تحميل الكتب PDF](https://kemetinbardya.github.io/kemetinbardya/downloads.html) · [Downloads](https://kemetinbardya.github.io/kemetinbardya/downloads-en.html)
 
 ## كلمات مفتاحية — Keywords
-تفنوت، عين رع، عين الشمس، أسطورة عين الشمس، الابنة البعيدة، بردية رع، أتوم، نون، أساطير مصر القديمة، حكايات مصرية قديمة، مروت نخت، كيميت في البردية.
-Tefnut, Eye of Ra, Solar Eye, ancient Egyptian mythology, The Distant Daughter, Papyrus of Ra, Atum, Nun, Kemet in Bardya, Merut Nakht.
+تفنوت، عين رع، عين الشمس، عين شمس الديموطيقية، أسطورة عين الشمس، الابنة البعيدة، بردية رع، أتوم، نون، موت، سخمت، باستت، حتحور، أساطير مصر القديمة، حكايات مصرية قديمة، مروت نخت، كيميت في البردية.
+Tefnut, Eye of Ra, Solar Eye, Mut, Sekhmet, Bastet, Hathor, ancient Egyptian mythology, The Distant Daughter, The Demotic Eye of the Sun, Papyrus of Ra, Atum, Nun, Kemet in Bardya, Merut Nakht.
