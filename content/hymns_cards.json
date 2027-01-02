@@ -1,263 +1,284 @@
 {
-  "ar": {
-    "file": "hymns.html",
-    "title": "الترانيم",
-    "lead": "كل ترنيمة على الموقع: صورتها على البردية، ومشغّل الصوت تحتها، ولينك الحكاية التي جاءت منها، ومعناها بالعربي.",
-    "heading": "الترانيم الجديدة",
-    "meaning_title": "معنى الترنيمة بالعربي",
-    "download": "حمّل الترنيمة (MP3)"
-  },
-  "en": {
-    "file": "hymns-en.html",
-    "title": "Hymns",
-    "lead": "Every hymn on the site: its picture on papyrus, the player right under it, the link to the story it comes from, and its meaning.",
-    "heading": "New hymns",
-    "meaning_title": "The hymn in translation",
-    "download": "Download the MP3"
-  },
-  "cards": [
-    {
-      "id": "oasis",
-      "title": {
-        "ar": "مشهد الواحة — تفنوت، عين رع",
-        "en": "The Oasis Scene — Tefnut, the Eye of Ra"
-      },
-      "art": {
-        "src": {
-          "ar": "assets/img/papyrus-scene-oasis-ar.webp",
-          "en": "assets/img/papyrus-scene-oasis-en.webp"
-        },
-        "full": {
-          "ar": "assets/img/papyrus-scene-oasis-ar-2400.webp",
-          "en": "assets/img/papyrus-scene-oasis-en-2400.webp"
-        },
-        "width": 1200,
-        "height": 886,
-        "alt": {
-          "ar": "مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة بقلم أصفر",
-          "en": "The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted in yellow"
-        },
-        "caption": {
-          "ar": "مشهد الواحة — تفنوت تعود إلى أبيها.",
-          "en": "The oasis scene — Tefnut comes back to her father."
-        },
-        "full_label": {
-          "ar": "افتح صورة مشهد الواحة بحجمها الكامل",
-          "en": "Open the oasis scene image at full size"
-        }
-      },
-      "audio": "assets/audio/tefnut-eye-sun-60s.mp3",
-      "read": {
-        "href": {
-          "ar": "ibna/14.html",
-          "en": "ibna-en/14.html"
-        },
-        "label": {
-          "ar": "اقرأ الفصل الرابع عشر — «الواحة» — من رواية «الابنة البعيدة»",
-          "en": "Read chapter fourteen, “The Oasis”, from The Distant Daughter"
-        }
-      },
-      "extra": {
-        "href": {
-          "ar": "scene.html",
-          "en": "scene-en.html"
-        },
-        "label": {
-          "ar": "صفحة المشهد: الصورة، وترنيمة «تفنوت — عين الشمس»، ومعناها",
-          "en": "The scene page: the picture, the hymn Tefnut — Eye of the Sun, and its meaning"
-        }
-      },
-      "meaning": {
-        "ar": [
-          "نداء: «تعالَ إلى بيتك، تعالَ إلى بيتك! يا من في أون، تعالَ إلى بيتك… قلبي يحزن عليك، وعيناي تبحثان عنك، أُنادي عليك بالدموع وأنت لا تسمع صوتي».",
-          "مناحة: «ملوك هذه الأرض وعظماؤها في مناحة عليك… مضى الفرح بمضيّك… يا سيدتي، مصر حزينة عند قدميك، نساؤها ورجالها بوجوه حزينة، كل شيء ذهب معك».",
-          "رجوع: «أعانقك يا سيدة النساء، ابنتي التي خرجت مني». وفي فيلة: «جذل كله في معبدها، فيلة تفرح لأن حتحور دخلت، جاءت من بوجم».",
-          "إدفو: «بنت رع، التي بصقها من فمه، في هذا اسمك تفنوت»."
-        ],
-        "en": [
-          "The call: “Come to your house, come to your house! You who are in Heliopolis, come to your house… my heart grieves for you, my eyes search for you, I call you with tears and you do not hear my voice.”",
-          "The lament: “The kings and great ones of this land are in mourning for you… joy has gone with you… my lady, Egypt is sad at your feet, its women and men with sad faces, everything has gone with you.”",
-          "The return: “I embrace you, lady of women, my daughter who came out of me.” And at Philae: “All gladness in her temple, Philae rejoices because Hathor has entered, she has come from Bugem.”",
-          "Edfu: “Daughter of Ra, whom he spat from his mouth, in this is your name Tefnut.”"
-        ]
-      },
-      "source": null,
-      "note": {
-        "ar": "الترنيمة مسجّلة هنا، ونصّها كامل على صفحة المشهد مع الصورة، ومعناها مكتوب هناك سطرًا سطرًا.",
-        "en": "The hymn is recorded here; its whole text is on the scene page with the picture, and its meaning is written out there line by line."
-      }
+ "ar": {
+  "file": "hymns.html",
+  "title": "الترانيم",
+  "lead": "كل ترنيمة على الموقع: صورتها على البردية، ومشغّل الصوت تحتها، ولينك الحكاية التي جاءت منها، ومعناها بالعربي.",
+  "heading": "الترانيم الجديدة",
+  "meaning_title": "معنى الترنيمة بالعربي",
+  "download": "حمّل الترنيمة (MP3)"
+ },
+ "en": {
+  "file": "hymns-en.html",
+  "title": "Hymns",
+  "lead": "Every hymn on the site: its picture on papyrus, the player right under it, the link to the story it comes from, and its meaning.",
+  "heading": "New hymns",
+  "meaning_title": "The hymn in translation",
+  "download": "Download the MP3"
+ },
+ "cards": [
+  {
+   "id": "oasis",
+   "title": {
+    "ar": "مشهد الواحة — تفنوت، عين رع",
+    "en": "The Oasis Scene — Tefnut, the Eye of Ra"
+   },
+   "art": {
+    "src": {
+     "ar": "assets/img/papyrus-scene-oasis-ar.webp",
+     "en": "assets/img/papyrus-scene-oasis-en.webp"
     },
-    {
-      "id": "shu",
-      "title": {
-        "ar": "ترنيمة شو",
-        "en": "Shu’s hymn"
-      },
-      "art": {
-        "src": {
-          "ar": "assets/img/shu-plate-v1.jpg",
-          "en": "assets/img/shu-plate-v1.jpg"
-        },
-        "full": null,
-        "width": 670,
-        "height": 1188,
-        "alt": {
-          "ar": "لوحة ترنيمة شو: شو واقف رافعًا نوت فوق رأسه بذراعين مرفوعتين، وجب راقدًا تحت قدميه، ومكتوب فوقهم «قال أتوم: «إلى فوقك»»",
-          "en": "The plate for Shu’s hymn: Shu standing and lifting Nut above his head with both arms raised, Geb lying beneath his feet, and the words “Atum said: Upon you” written above them"
-        },
-        "caption": {
-          "ar": "من تعويذة أوناس PT 253، العمود W 411–415.",
-          "en": "From Unas, PT 253, columns W 411–415."
-        },
-        "full_label": null
-      },
-      "audio": "assets/audio/shu-pt253-duet.mp3",
-      "read": {
-        "href": {
-          "ar": "atum/15.html",
-          "en": "atum-en/15.html"
-        },
-        "label": {
-          "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
-          "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
-        }
-      },
-      "extra": null,
-      "meaning": {
-        "ar": [
-          "طاهرٌ هو، تطهّر في حقل البردي.",
-          "تأخذ نوتُ ذراعه.",
-          "يرفعه شو.",
-          "وببساطة: الملك الميت صار طاهرًا في حقل البردي، وأخذت السماءُ يده، ورفعه الهواءُ إلى أعلى."
-        ],
-        "en": [
-          "He is pure, who was purified in the Marsh of Reeds.",
-          "Nut takes his arm.",
-          "Shu lifts him up.",
-          "Put plainly: the dead king is made pure in the Marsh of Reeds, the sky takes his hand, and the air lifts him up."
-        ]
-      },
-      "source": {
-        "ar": "المصدر: تعويذة الأهرام ٢٥٣، هرم أوناس، العمود W 411–415.",
-        "en": "Source: Pyramid Text 253, pyramid of Unas, columns W 411–415."
-      },
-      "note": {
-        "ar": "المعنى العربي مبني على ترجمة مِرسِر ١٩٥٢، بعد حذف اسم الملك.",
-        "en": "The English is Mercer’s 1952 translation, with the king’s name removed."
-      }
+    "full": {
+     "ar": "assets/img/papyrus-scene-oasis-ar-2400.webp",
+     "en": "assets/img/papyrus-scene-oasis-en-2400.webp"
     },
-    {
-      "id": "nut",
-      "title": {
-        "ar": "رفع نوت",
-        "en": "The Raising of Nut"
-      },
-      "art": {
-        "src": {
-          "ar": "assets/img/papyrus-rif-nut-v2.webp",
-          "en": "assets/img/papyrus-raising-of-nut-en-1200.webp"
-        },
-        "full": {
-          "ar": "assets/img/papyrus-rif-nut-v2-2400.webp",
-          "en": "assets/img/papyrus-raising-of-nut-en-2400.webp"
-        },
-        "width": 1200,
-        "height": 880,
-        "alt": {
-          "ar": "بردية «رفع نوت»: نص الترنيمة كامل على ورق البردي، وفي بعض السطور علامات بقلم أصفر",
-          "en": "The English sheet, “The Raising of Nut”: the hymn written out in English on papyrus, with some lines highlighted in yellow"
-        },
-        "caption": {
-          "ar": "بردية «رفع نوت» — نص الترنيمة مكتوبًا على بردية.",
-          "en": "The English sheet, “The Raising of Nut” — the words of the hymn written on papyrus."
-        },
-        "full_label": {
-          "ar": "افتح بردية «رفع نوت» بحجمها الكامل",
-          "en": "Open the English sheet, “The Raising of Nut”, at full size"
-        }
-      },
-      "audio": "assets/audio/nut-raised-60s.mp3",
-      "read": {
-        "href": {
-          "ar": "atum/15.html",
-          "en": "atum-en/15.html"
-        },
-        "label": {
-          "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
-          "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
-        }
-      },
-      "extra": null,
-      "meaning": {
-        "ar": [
-          "المعنى في سطر: أتوم يأمر شو أن يرفع ابنته نوت فتصير سماءً، وتفنوت واقفة تحت تنتظر المطر في كفّيها.",
-          "فقال أتوم لشو، في يومٍ لم يكن فيه صباح: «العالم يحتاج مكانًا، أنت الهواء، فلا مكان لغيرك ما دامت السماء على الأرض. ارفع ابنتك».<br>قال شو: «وإلى متى؟» ولم يجب أتوم.<br>فوقف شو طويلًا، ولم يقل شيئًا. ثم وضع يديه تحت نوت،<br>ورفعها حتى صارت فوق رأسه، وحتى صار شعرها المضفور يغطي الموضع الذي لم تكن النجوم قد علقت فيه بعد. ثم بسطها بيديه، كما يبسط أحد ثوبًا، فصارت سماء.<br>وكانت ذراعا شو ترتجفان، وما كان أحد يرى.<br>ووقفت تفنوت تحت، ولم تكن تعرف أين تضع يديها.<br>فرفعت يديها إلى الهواء، ثم أنزلتهما.<br>فمدّت يديها مرة أخرى، وفتحت كفّيها تحت السماء، وانتظرت. وكانت تعرف كل رطب في العالم، وكانت هي نفسها رطوبة، وما كانت تعرف كيف ينزل.<br>فقالت، وما كانت تعرف أنها تتكلم: «أنا هنا».<br>فنزل المطر أول مرة، في كفّيها قبل أن ينزل على الحجر."
-        ],
-        "en": [
-          "In one line: Atum tells Shu to raise his daughter Nut so that she becomes the sky, while Tefnut stands below, waiting for the rain in her palms.",
-          "Atum says to Shu, on a day that has no morning: “The world needs a place. You are the air, and there is no place for anyone but you while the sky is on the earth. Raise your daughter.”<br>Shu says: “Until when?” And Atum does not answer.<br>So Shu stands a long while, and says nothing. Then he puts his hands under Nut,<br>and he raises her until she is above his head, and until her braided hair covers the place where the stars have not yet been hung. Then he spreads her with his hands, the way one spreads a cloth, and she becomes sky.<br>And Shu’s arms are trembling, and no one sees.<br>And Tefnut stands below, and she does not know where to put her hands.<br>So she raises her hands to the air, then lowers them.<br>So she stretches out her hands once more, and opens her palms under the sky, and waits. And she knows every moist thing in the world, and she is herself moisture, and she does not know how it is brought down.<br>Then she says, not knowing that she speaks: “I am here.”<br>And the rain falls for the first time, into her palms before it falls on the stone."
-        ]
-      },
-      "source": {
-        "ar": "المصدر: تعويذة التابوت ٧٦ (CT 76).",
-        "en": "Source: Coffin Text 76 (CT 76)."
-      },
-      "note": {
-        "ar": "النص مكتوب بالعربية على بردية أمنية، من سرد الفصل الخامس عشر من «أتوم الذي خلق نفسه».",
-        "en": "The words on the sheet are Omnia’s own writing, from chapter fifteen of “Atum who made himself”."
-      }
+    "width": 1200,
+    "height": 886,
+    "alt": {
+     "ar": "مشهد الواحة من «الابنة البعيدة» على ورق بردي: تفنوت في صورة لبؤة أمام أبيها، وبعض السطور مظللة بقلم أصفر",
+     "en": "The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted in yellow"
     },
-    {
-      "id": "courtroom",
-      "langs": [
-        "ar"
-      ],
-      "title": {
-        "ar": "مشهد المحاكمة — ترنيمة إيزيس ونفتيس",
-        "en": "The Courtroom Scene — the hymn of Isis and Nephthys"
-      },
-      "art": {
-        "src": {
-          "ar": "assets/img/papyrus-scene-courtroom-ar.webp",
-          "en": "assets/img/papyrus-scene-courtroom-ar.webp"
-        },
-        "full": {
-          "ar": "assets/img/papyrus-scene-courtroom-ar-2400.webp",
-          "en": "assets/img/papyrus-scene-courtroom-ar-2400.webp"
-        },
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "ar": "كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار»",
-          "en": "The courtroom scene card on papyrus: the whole scene written out, with two lines highlighted in yellow"
-        },
-        "caption": {
-          "ar": "مشهد المحاكمة — الملك يحاول أن ينجّي المتهم، والكاهن يقرأ التهمة ناقصة.",
-          "en": "The courtroom scene — the king tries to save the accused, the priest reads the charge short."
-        },
-        "full_label": {
-          "ar": "افتح كارت مشهد المحاكمة بحجمه الكامل",
-          "en": "Open the courtroom scene card at full size"
-        }
-      },
-      "audio": "assets/audio/hymn-reference-isis-nephthys-col7_1min_v1-weak-female_APPROVED-d022f338.mp3",
-      "player_note": {
-        "ar": "ترنيمة إيزيس من رواية «الاسم الذي في فمي» — تغنّيها مريت.",
-        "en": "ترنيمة إيزيس من رواية «الاسم الذي في فمي» — تغنّيها مريت."
-      },
-      "read": null,
-      "extra": {
-        "href": {
-          "ar": "scene-courtroom.html",
-          "en": "scene-courtroom.html"
-        },
-        "label": {
-          "ar": "صفحة المشهد: الصورة، وترنيمة إيزيس ونفتيس شغالة في مكانها",
-          "en": "The scene page: the picture, with the hymn of Isis and Nephthys playing in place"
-        }
-      },
-      "source": null,
-      "note": null
+    "caption": {
+     "ar": "مشهد الواحة — تفنوت تعود إلى أبيها.",
+     "en": "The oasis scene — Tefnut comes back to her father."
+    },
+    "full_label": {
+     "ar": "افتح صورة مشهد الواحة بحجمها الكامل",
+     "en": "Open the oasis scene image at full size"
     }
-  ]
+   },
+   "audio": "assets/audio/tefnut-eye-sun-60s.mp3",
+   "read": {
+    "href": {
+     "ar": "ibna/14.html",
+     "en": "ibna-en/14.html"
+    },
+    "label": {
+     "ar": "اقرأ الفصل الرابع عشر — «الواحة» — من رواية «الابنة البعيدة»",
+     "en": "Read chapter fourteen, “The Oasis”, from The Distant Daughter"
+    }
+   },
+   "extra": {
+    "href": {
+     "ar": "scene.html",
+     "en": "scene-en.html"
+    },
+    "label": {
+     "ar": "صفحة المشهد: الصورة، وترنيمة «تفنوت — عين الشمس»، ومعناها",
+     "en": "The scene page: the picture, the hymn Tefnut — Eye of the Sun, and its meaning"
+    }
+   },
+   "meaning": {
+    "ar": [
+     "نداء: «تعالَ إلى بيتك، تعالَ إلى بيتك! يا من في أون، تعالَ إلى بيتك… قلبي يحزن عليك، وعيناي تبحثان عنك، أُنادي عليك بالدموع وأنت لا تسمع صوتي».",
+     "مناحة: «ملوك هذه الأرض وعظماؤها في مناحة عليك… مضى الفرح بمضيّك… يا سيدتي، مصر حزينة عند قدميك، نساؤها ورجالها بوجوه حزينة، كل شيء ذهب معك».",
+     "رجوع: «أعانقك يا سيدة النساء، ابنتي التي خرجت مني». وفي فيلة: «جذل كله في معبدها، فيلة تفرح لأن حتحور دخلت، جاءت من بوجم».",
+     "إدفو: «بنت رع، التي بصقها من فمه، في هذا اسمك تفنوت»."
+    ],
+    "en": [
+     "The call: “Come to your house, come to your house! You who are in Heliopolis, come to your house… my heart grieves for you, my eyes search for you, I call you with tears and you do not hear my voice.”",
+     "The lament: “The kings and great ones of this land are in mourning for you… joy has gone with you… my lady, Egypt is sad at your feet, its women and men with sad faces, everything has gone with you.”",
+     "The return: “I embrace you, lady of women, my daughter who came out of me.” And at Philae: “All gladness in her temple, Philae rejoices because Hathor has entered, she has come from Bugem.”",
+     "Edfu: “Daughter of Ra, whom he spat from his mouth, in this is your name Tefnut.”"
+    ]
+   },
+   "source": null,
+   "note": {
+    "ar": "الترنيمة مسجّلة هنا، ونصّها كامل على صفحة المشهد مع الصورة، ومعناها مكتوب هناك سطرًا سطرًا.",
+    "en": "The hymn is recorded here; its whole text is on the scene page with the picture, and its meaning is written out there line by line."
+   }
+  },
+  {
+   "id": "shu",
+   "title": {
+    "ar": "ترنيمة شو",
+    "en": "Shu’s hymn"
+   },
+   "art": {
+    "src": {
+     "ar": "assets/img/shu-plate-v1.jpg",
+     "en": "assets/img/shu-plate-v1.jpg"
+    },
+    "full": null,
+    "width": 670,
+    "height": 1188,
+    "alt": {
+     "ar": "لوحة ترنيمة شو: شو واقف رافعًا نوت فوق رأسه بذراعين مرفوعتين، وجب راقدًا تحت قدميه، ومكتوب فوقهم «قال أتوم: «إلى فوقك»»",
+     "en": "The plate for Shu’s hymn: Shu standing and lifting Nut above his head with both arms raised, Geb lying beneath his feet, and the words “Atum said: Upon you” written above them"
+    },
+    "caption": {
+     "ar": "من تعويذة أوناس PT 253، العمود W 411–415.",
+     "en": "From Unas, PT 253, columns W 411–415."
+    },
+    "full_label": null
+   },
+   "audio": "assets/audio/shu-pt253-duet.mp3",
+   "read": {
+    "href": {
+     "ar": "atum/15.html",
+     "en": "atum-en/15.html"
+    },
+    "label": {
+     "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
+     "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
+    }
+   },
+   "extra": null,
+   "meaning": {
+    "ar": [
+     "طاهرٌ هو، تطهّر في حقل البردي.",
+     "تأخذ نوتُ ذراعه.",
+     "يرفعه شو.",
+     "وببساطة: الملك الميت صار طاهرًا في حقل البردي، وأخذت السماءُ يده، ورفعه الهواءُ إلى أعلى."
+    ],
+    "en": [
+     "He is pure, who was purified in the Marsh of Reeds.",
+     "Nut takes his arm.",
+     "Shu lifts him up.",
+     "Put plainly: the dead king is made pure in the Marsh of Reeds, the sky takes his hand, and the air lifts him up."
+    ]
+   },
+   "source": {
+    "ar": "المصدر: تعويذة الأهرام ٢٥٣، هرم أوناس، العمود W 411–415.",
+    "en": "Source: Pyramid Text 253, pyramid of Unas, columns W 411–415."
+   },
+   "note": {
+    "ar": "المعنى العربي مبني على ترجمة مِرسِر ١٩٥٢، بعد حذف اسم الملك.",
+    "en": "The English is Mercer’s 1952 translation, with the king’s name removed."
+   }
+  },
+  {
+   "id": "nut",
+   "title": {
+    "ar": "رفع نوت",
+    "en": "The Raising of Nut"
+   },
+   "art": {
+    "src": {
+     "ar": "assets/img/papyrus-rif-nut-v2.webp",
+     "en": "assets/img/papyrus-raising-of-nut-en-1200.webp"
+    },
+    "full": {
+     "ar": "assets/img/papyrus-rif-nut-v2-2400.webp",
+     "en": "assets/img/papyrus-raising-of-nut-en-2400.webp"
+    },
+    "width": 1200,
+    "height": 880,
+    "alt": {
+     "ar": "بردية «رفع نوت»: نص الترنيمة كامل على ورق البردي، وفي بعض السطور علامات بقلم أصفر",
+     "en": "The English sheet, “The Raising of Nut”: the hymn written out in English on papyrus, with some lines highlighted in yellow"
+    },
+    "caption": {
+     "ar": "بردية «رفع نوت» — نص الترنيمة مكتوبًا على بردية.",
+     "en": "The English sheet, “The Raising of Nut” — the words of the hymn written on papyrus."
+    },
+    "full_label": {
+     "ar": "افتح بردية «رفع نوت» بحجمها الكامل",
+     "en": "Open the English sheet, “The Raising of Nut”, at full size"
+    }
+   },
+   "audio": "assets/audio/nut-raised-60s.mp3",
+   "read": {
+    "href": {
+     "ar": "atum/15.html",
+     "en": "atum-en/15.html"
+    },
+    "label": {
+     "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
+     "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
+    }
+   },
+   "extra": null,
+   "meaning": {
+    "ar": [
+     "المعنى في سطر: أتوم يأمر شو أن يرفع ابنته نوت فتصير سماءً، وتفنوت واقفة تحت تنتظر المطر في كفّيها.",
+     "فقال أتوم لشو، في يومٍ لم يكن فيه صباح: «العالم يحتاج مكانًا، أنت الهواء، فلا مكان لغيرك ما دامت السماء على الأرض. ارفع ابنتك».<br>قال شو: «وإلى متى؟» ولم يجب أتوم.<br>فوقف شو طويلًا، ولم يقل شيئًا. ثم وضع يديه تحت نوت،<br>ورفعها حتى صارت فوق رأسه، وحتى صار شعرها المضفور يغطي الموضع الذي لم تكن النجوم قد علقت فيه بعد. ثم بسطها بيديه، كما يبسط أحد ثوبًا، فصارت سماء.<br>وكانت ذراعا شو ترتجفان، وما كان أحد يرى.<br>ووقفت تفنوت تحت، ولم تكن تعرف أين تضع يديها.<br>فرفعت يديها إلى الهواء، ثم أنزلتهما.<br>فمدّت يديها مرة أخرى، وفتحت كفّيها تحت السماء، وانتظرت. وكانت تعرف كل رطب في العالم، وكانت هي نفسها رطوبة، وما كانت تعرف كيف ينزل.<br>فقالت، وما كانت تعرف أنها تتكلم: «أنا هنا».<br>فنزل المطر أول مرة، في كفّيها قبل أن ينزل على الحجر."
+    ],
+    "en": [
+     "In one line: Atum tells Shu to raise his daughter Nut so that she becomes the sky, while Tefnut stands below, waiting for the rain in her palms.",
+     "Atum says to Shu, on a day that has no morning: “The world needs a place. You are the air, and there is no place for anyone but you while the sky is on the earth. Raise your daughter.”<br>Shu says: “Until when?” And Atum does not answer.<br>So Shu stands a long while, and says nothing. Then he puts his hands under Nut,<br>and he raises her until she is above his head, and until her braided hair covers the place where the stars have not yet been hung. Then he spreads her with his hands, the way one spreads a cloth, and she becomes sky.<br>And Shu’s arms are trembling, and no one sees.<br>And Tefnut stands below, and she does not know where to put her hands.<br>So she raises her hands to the air, then lowers them.<br>So she stretches out her hands once more, and opens her palms under the sky, and waits. And she knows every moist thing in the world, and she is herself moisture, and she does not know how it is brought down.<br>Then she says, not knowing that she speaks: “I am here.”<br>And the rain falls for the first time, into her palms before it falls on the stone."
+    ]
+   },
+   "source": {
+    "ar": "المصدر: تعويذة التابوت ٧٦ (CT 76).",
+    "en": "Source: Coffin Text 76 (CT 76)."
+   },
+   "note": {
+    "ar": "النص مكتوب بالعربية على بردية أمنية، من سرد الفصل الخامس عشر من «أتوم الذي خلق نفسه».",
+    "en": "The words on the sheet are Omnia’s own writing, from chapter fifteen of “Atum who made himself”."
+   }
+  },
+  {
+   "id": "courtroom",
+   "langs": [
+    "ar"
+   ],
+   "title": {
+    "ar": "مشهد المحاكمة — ترنيمة إيزيس ونفتيس",
+    "en": "The Courtroom Scene — the hymn of Isis and Nephthys"
+   },
+   "art": {
+    "src": {
+     "ar": "assets/img/papyrus-scene-courtroom-ar.webp",
+     "en": "assets/img/papyrus-scene-courtroom-ar.webp"
+    },
+    "full": {
+     "ar": "assets/img/papyrus-scene-courtroom-ar-2400.webp",
+     "en": "assets/img/papyrus-scene-courtroom-ar-2400.webp"
+    },
+    "width": 1200,
+    "height": 1200,
+    "alt": {
+     "ar": "كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار»",
+     "en": "The courtroom scene card on papyrus: the whole scene written out, with two lines highlighted in yellow"
+    },
+    "caption": {
+     "ar": "مشهد المحاكمة — الملك يحاول أن ينجّي المتهم، والكاهن يقرأ التهمة ناقصة.",
+     "en": "The courtroom scene — the king tries to save the accused, the priest reads the charge short."
+    },
+    "full_label": {
+     "ar": "افتح كارت مشهد المحاكمة بحجمه الكامل",
+     "en": "Open the courtroom scene card at full size"
+    }
+   },
+   "audio": "assets/audio/hymn-reference-isis-nephthys-col7_1min_v1-weak-female_APPROVED-d022f338.mp3",
+   "player_note": {
+    "ar": "ترنيمة إيزيس من رواية «الاسم الذي في فمي» — تغنّيها مريت.",
+    "en": "ترنيمة إيزيس من رواية «الاسم الذي في فمي» — تغنّيها مريت."
+   },
+   "read": null,
+   "extra": {
+    "href": {
+     "ar": "scene-courtroom.html",
+     "en": "scene-courtroom.html"
+    },
+    "label": {
+     "ar": "صفحة المشهد: الصورة، وترنيمة إيزيس ونفتيس شغالة في مكانها",
+     "en": "The scene page: the picture, with the hymn of Isis and Nephthys playing in place"
+    }
+   },
+   "source": null,
+   "note": null
+  },
+  {
+   "id": "hathor",
+   "langs": [
+    "ar"
+   ],
+   "title": {
+    "ar": "حتحور — سيدة الغرب"
+   },
+   "audio": "assets/audio/hathor-lady-of-the-west-120s.mp3",
+   "read": {
+    "href": "hathor.html",
+    "label": "صفحة حتحور: قصيدة صلاح جاهين كاملة على بردية، والترنيمة شغالة في مكانها، ومعناها"
+   },
+   "meaning": {
+    "ar": [
+     "«يا حتحور سيدة الغرب، اللي في المركب الكبير، سيدة الأرض المقدسة، عين رع اللي في جبهته، جميلة الوجه في مركب الملايين سنة، مكان الرضا للصادقين»."
+    ]
+   },
+   "source": "كتاب الموتى، الباب ١٨٦ — بردية أني",
+   "note": "الترنيمة من التراث المصري القديم، والقصيدة لصلاح جاهين."
+  }
+ ]
 }
