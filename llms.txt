@@ -15,6 +15,7 @@ An Arabic/English site of tales and myths of ancient Egypt, written in literary 
 ## صفحات — Pages
 - [مشهد الواحة — الابنة البعيدة هي تفنوت، عين رع](https://kemetinbardya.github.io/kemetinbardya/scene.html) · [The Oasis Scene](https://kemetinbardya.github.io/kemetinbardya/scene-en.html)
 - [مشهد المحاكمة](https://kemetinbardya.github.io/kemetinbardya/scene-courtroom.html) — كارت مشهد المحاكمة، وتحته ترنيمة إيزيس ونفتيس شغالة في مكانها.
+- [حتحور — قصيدة صلاح جاهين وترنيمة حتحور](https://kemetinbardya.github.io/kemetinbardya/hathor.html) — قصيدة «حتحور» لصلاح جاهين كاملة على بردية، وتحتها ترنيمة حتحور المصرية القديمة شغالة في مكانها، ومعناها بالعربي ومصدرها.
 - [الترانيم](https://kemetinbardya.github.io/kemetinbardya/hymns.html) — ترانيم مصرية قديمة بصوت وترجمة. [Hymns](https://kemetinbardya.github.io/kemetinbardya/hymns-en.html)
 - [عن الموقع](https://kemetinbardya.github.io/kemetinbardya/about.html) · [About](https://kemetinbardya.github.io/kemetinbardya/about-en.html)
 - [تحميل الكتب PDF](https://kemetinbardya.github.io/kemetinbardya/downloads.html) · [Downloads](https://kemetinbardya.github.io/kemetinbardya/downloads-en.html)

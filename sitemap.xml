@@ -262,6 +262,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/hathor.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/nun.html</loc>
     <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-ar-720.jpg</image:loc>
