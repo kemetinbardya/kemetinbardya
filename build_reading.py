@@ -585,10 +585,11 @@ def downloads_sheet(rec, en):
     if not rows:
         return []
     out = [sheet_open()]
+    both = len(rows) > 1
     out.append('    <h2 class="sheet-head" id="download">%s</h2>' % ('Download' if en else 'نزّل'))
     out.append('    <p class="dl-note">%s</p>' % (
-        'The whole book as a PDF, in both editions.' if en
-        else 'الكتاب كامل PDF، بالنسختين.'))
+        ('The whole book as a PDF, in both editions.' if both else 'The whole book as a PDF.')
+        if en else ('الكتاب كامل PDF، بالنسختين.' if both else 'الكتاب كامل PDF، بنسخة واحدة.')))
     out.append('    <ul class="dl-list">')
     out.extend(rows)
     out.append('    </ul>')
