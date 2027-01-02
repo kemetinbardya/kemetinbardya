@@ -14,6 +14,10 @@ on:
       - 'refresh_static.py'
   workflow_dispatch:
 
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -36,7 +40,16 @@ jobs:
           git add -A
           if git diff --cached --quiet; then
             echo "nothing to commit"
-          else
-            git commit -m "Build pages from content/tales"
-            git push
+            exit 0
           fi
+          git commit -m "Build pages from content/tales"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push; then
+              echo "pushed on attempt $i"
+              exit 0
+            fi
+            echo "attempt $i failed, retrying"
+            sleep 5
+          done
+          echo "push failed after retries" >&2
+          exit 1
