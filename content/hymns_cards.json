@@ -252,7 +252,7 @@
      "en": "scene-courtroom.html"
     },
     "label": {
-     "ar": "صفحة المشهد: الصورة، وترنيمة إيزيس ونفتيس شغالة في مكانها",
+     "ar": "صفحة المشهد: الصورة، وترنيمة إيزيس ونفتيس",
      "en": "The scene page: the picture, with the hymn of Isis and Nephthys playing in place"
     }
    },
@@ -270,7 +270,7 @@
    "audio": "assets/audio/hathor-lady-of-the-west-120s.mp3",
    "read": {
     "href": "hathor.html",
-    "label": "صفحة حتحور: قصيدة صلاح جاهين كاملة على بردية، والترنيمة شغالة في مكانها، ومعناها"
+    "label": "صفحة حتحور: قصيدة صلاح جاهين كاملة على بردية، والترنيمة، ومعناها"
    },
    "meaning": {
     "ar": [
