@@ -241,6 +241,10 @@
         }
       },
       "audio": "assets/audio/hymn-reference-isis-nephthys-col7_1min_v1-weak-female_APPROVED-d022f338.mp3",
+      "player_note": {
+        "ar": "ترنيمة إيزيس من رواية «الاسم الذي في فمي» — تغنّيها مريت.",
+        "en": "ترنيمة إيزيس من رواية «الاسم الذي في فمي» — تغنّيها مريت."
+      },
       "read": null,
       "extra": {
         "href": {
