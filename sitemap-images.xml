@@ -84,6 +84,11 @@
       <image:title>غلاف عين شمس الديموطيقية — حكاية موت، عين الشمس</image:title>
       <image:caption>غلاف عين شمس الديموطيقية — حكاية موت، عين الشمس</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/cover-shifa-ar-360.jpg</image:loc>
+      <image:title>غلاف عين الشمس التي تُشفى — إيبت تحمل طاسة الماء</image:title>
+      <image:caption>غلاف عين الشمس التي تُشفى — إيبت تحمل طاسة الماء</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/downloads-en.html</loc>
@@ -158,6 +163,14 @@
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-oasis-en.webp</image:loc>
       <image:title>The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted. The hymn Tefnut — Eye of the Sun and its meaning: “Come to your house, come to your house! You who are in Heliopolis, come to your house. My heart grieves for you, my eyes search for you; I call to you with tears, and you do not hear my voice.” “The kings of this land and its great ones mourn for you. Joy departed when you departed. My lady, Egypt weeps at your feet; its women and its men wear sorrowful faces; everything went with you.” “I embrace you, lady of women, my daughter who came forth from me.” At Philae: “All is glad in her temple; Philae rejoices that Hathor has entered, coming from Biga.” “Daughter of Ra, whom he spat from his mouth: in this is your name Tefnut.”</image:title>
       <image:caption>The oasis scene from The Distant Daughter on papyrus: Tefnut as a lioness before her father, some lines highlighted. The hymn Tefnut — Eye of the Sun and its meaning: “Come to your house, come to your house! You who are in Heliopolis, come to your house. My heart grieves for you, my eyes search for you; I call to you with tears, and you do not hear my voice.” “The kings of this land and its great ones mourn for you. Joy departed when you departed. My lady, Egypt weeps at your feet; its women and its men wear sorrowful faces; everything went with you.” “I embrace you, lady of women, my daughter who came forth from me.” At Philae: “All is glad in her temple; Philae rejoices that Hathor has entered, coming from Biga.” “Daughter of Ra, whom he spat from his mouth: in this is your name Tefnut.”</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/scene-courtroom.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-courtroom-ar.webp</image:loc>
+      <image:title>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار». وتحت الصورة ترنيمة إيزيس ونفتيس ومعناها بالعربي.</image:title>
+      <image:caption>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار». وتحت الصورة ترنيمة إيزيس ونفتيس ومعناها بالعربي.</image:caption>
     </image:image>
   </url>
   <url>
