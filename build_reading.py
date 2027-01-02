@@ -646,3 +646,5 @@ if __name__ == "__main__":
         inject_lang.main()
     except Exception as exc:  # never fail a build over the language router
         print("lang injection skipped:", exc)
+
+# build trigger
