@@ -48,14 +48,20 @@
       },
       "audio": "assets/audio/tefnut-eye-sun-60s.mp3",
       "read": {
-        "href": {"ar": "ibna/14.html", "en": "ibna-en/14.html"},
+        "href": {
+          "ar": "ibna/14.html",
+          "en": "ibna-en/14.html"
+        },
         "label": {
           "ar": "اقرأ الفصل الرابع عشر — «الواحة» — من رواية «الابنة البعيدة»",
           "en": "Read chapter fourteen, “The Oasis”, from The Distant Daughter"
         }
       },
       "extra": {
-        "href": {"ar": "scene.html", "en": "scene-en.html"},
+        "href": {
+          "ar": "scene.html",
+          "en": "scene-en.html"
+        },
         "label": {
           "ar": "صفحة المشهد: الصورة، وترنيمة «تفنوت — عين الشمس»، ومعناها",
           "en": "The scene page: the picture, the hymn Tefnut — Eye of the Sun, and its meaning"
@@ -79,66 +85,6 @@
       "note": {
         "ar": "الترنيمة مسجّلة هنا، ونصّها كامل على صفحة المشهد مع الصورة، ومعناها مكتوب هناك سطرًا سطرًا.",
         "en": "The hymn is recorded here; its whole text is on the scene page with the picture, and its meaning is written out there line by line."
-      }
-    },
-    {
-      "id": "geb",
-      "title": {
-        "ar": "ترنيمة جب",
-        "en": "Geb’s hymn"
-      },
-      "art": {
-        "src": {
-          "ar": "assets/img/papyrus-rif-nut-v2.webp",
-          "en": "assets/img/papyrus-raising-of-nut-en-1200.webp"
-        },
-        "full": {
-          "ar": "assets/img/papyrus-rif-nut-v2-2400.webp",
-          "en": "assets/img/papyrus-raising-of-nut-en-2400.webp"
-        },
-        "width": 1200,
-        "height": 880,
-        "alt": {
-          "ar": "بردية «رفع نوت»: عنوان بالخط العربي في أعلى الصفحة، وفوقه سطر بالهيروغليفية، وتحته نص الترنيمة كاملًا على ورق البردي، وبعض السطور مظللة بقلم أصفر",
-          "en": "The English sheet, “The Raising of Nut”: the title at the top over a line of hieroglyphs, and the hymn written out in English below it on papyrus, with some lines highlighted in yellow"
-        },
-        "caption": {
-          "ar": "بردية «رفع نوت» — نص الترنيمة مكتوبًا على بردية.",
-          "en": "The English sheet, “The Raising of Nut” — the words of the hymn written on papyrus."
-        },
-        "full_label": {
-          "ar": "افتح بردية «رفع نوت» بحجمها الكامل",
-          "en": "Open the English sheet, “The Raising of Nut”, at full size"
-        }
-      },
-      "audio": "assets/audio/gebnut-duet-73s.mp3",
-      "read": {
-        "href": {"ar": "atum/15.html", "en": "atum-en/15.html"},
-        "label": {
-          "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
-          "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
-        }
-      },
-      "extra": null,
-      "meaning": {
-        "ar": [
-          "يا سيدةً صارت سماءً، ملأتِ كلَّ مكانٍ بجمالك، والأرضُ كلُّها تحتكِ، أخذتِها، وحضنتِ الأرضَ وكلَّ ما فيها بذراعيكِ.",
-          "أنا جبُّ، لقّحتُكِ في اسمكِ «سماء»، ووصلتُ بكِ الأرضَ كلَّها في كلِّ مكان.",
-          "يا عاليةً فوق الأرض، أنتِ فوق أبيكِ شو، وقد أحبّكِ فجعل نفسَه تحتكِ، فكلُّ شيءٍ لكِ، والأرضُ كلُّها تحتكِ، وكلُّ شيءٍ لكِ."
-        ],
-        "en": [
-          "O great lady who became the sky, you have filled every place with your beauty. The whole earth lies under you; you have taken possession of it. You encompass the earth and all that is in it in your arms.",
-          "I am Geb: I have fertilized you in your name of “Sky”, and I have united the whole earth to you in every place.",
-          "O high one over the earth, you are above your father Shu; he loved you and set himself under you, and all things are yours. The whole earth is under you, and all things are yours."
-        ]
-      },
-      "source": {
-        "ar": "المصدر: تعاويذ الأهرام ٤٣٢–٤٣٤، هرم بيبي الأول.",
-        "en": "Source: Pyramid Texts 432–434, pyramid of Pepi I."
-      },
-      "note": {
-        "ar": "من سلسلة تعاويذ تسليم الجسد لنوت في الطرف الغربي من حجرة الدفن، هرم بيبي الأول، الأسرة السادسة.",
-        "en": "From the series of spells that hand the body over to Nut at the western side of the burial chamber, pyramid of Pepi I, Sixth Dynasty."
       }
     },
     {
@@ -167,7 +113,10 @@
       },
       "audio": "assets/audio/shu-pt253-duet.mp3",
       "read": {
-        "href": {"ar": "atum/15.html", "en": "atum-en/15.html"},
+        "href": {
+          "ar": "atum/15.html",
+          "en": "atum-en/15.html"
+        },
         "label": {
           "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
           "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
@@ -229,7 +178,10 @@
       },
       "audio": "assets/audio/nut-raised-60s.mp3",
       "read": {
-        "href": {"ar": "atum/15.html", "en": "atum-en/15.html"},
+        "href": {
+          "ar": "atum/15.html",
+          "en": "atum-en/15.html"
+        },
         "label": {
           "ar": "اقرأ الفصل الخامس عشر — «الفصل» — من رواية «أتوم الذي خلق نفسه»",
           "en": "Read chapter fifteen, “The Separation”, from Atum, Who Created Himself"
@@ -254,6 +206,54 @@
         "ar": "النص مكتوب بالعربية على بردية أمنية، من سرد الفصل الخامس عشر من «أتوم الذي خلق نفسه».",
         "en": "The words on the sheet are Omnia’s own writing, from chapter fifteen of “Atum who made himself”."
       }
+    },
+    {
+      "id": "courtroom",
+      "langs": [
+        "ar"
+      ],
+      "title": {
+        "ar": "مشهد المحاكمة — ترنيمة إيزيس ونفتيس",
+        "en": "The Courtroom Scene — the hymn of Isis and Nephthys"
+      },
+      "art": {
+        "src": {
+          "ar": "assets/img/papyrus-scene-courtroom-ar.webp",
+          "en": "assets/img/papyrus-scene-courtroom-ar.webp"
+        },
+        "full": {
+          "ar": "assets/img/papyrus-scene-courtroom-ar-2400.webp",
+          "en": "assets/img/papyrus-scene-courtroom-ar-2400.webp"
+        },
+        "width": 1200,
+        "height": 1200,
+        "alt": {
+          "ar": "كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار»",
+          "en": "The courtroom scene card on papyrus: the whole scene written out, with two lines highlighted in yellow"
+        },
+        "caption": {
+          "ar": "مشهد المحاكمة — الملك يحاول أن ينجّي المتهم، والكاهن يقرأ التهمة ناقصة.",
+          "en": "The courtroom scene — the king tries to save the accused, the priest reads the charge short."
+        },
+        "full_label": {
+          "ar": "افتح كارت مشهد المحاكمة بحجمه الكامل",
+          "en": "Open the courtroom scene card at full size"
+        }
+      },
+      "audio": "assets/audio/hymn-reference-isis-nephthys-col7_1min_v1-weak-female_APPROVED-d022f338.mp3",
+      "read": null,
+      "extra": {
+        "href": {
+          "ar": "scene-courtroom.html",
+          "en": "scene-courtroom.html"
+        },
+        "label": {
+          "ar": "صفحة المشهد: الصورة، وترنيمة إيزيس ونفتيس شغالة في مكانها",
+          "en": "The scene page: the picture, with the hymn of Isis and Nephthys playing in place"
+        }
+      },
+      "source": null,
+      "note": null
     }
   ]
 }
