@@ -39,6 +39,7 @@ STYLE = """<style id="hymn-cards">
 .hymn-card-art figcaption{padding:10px 16px 0;font-size:.86rem;line-height:1.6;color:#4a3a28}
 .hymn-player{padding:10px 16px 0;background:#e9dcc2}
 .hymn-audio{display:block;width:100%;max-width:100%;margin:0}
+.hymn-player-note{margin:8px 0 0;font-size:.92rem;line-height:1.8;color:#4a3a28}
 .hymn-card-body{padding:12px 16px 0}
 .hymn-card-title{margin:0 0 8px;font-size:1.1rem;line-height:1.45;color:#2b1d13}
 .hymn-card-read{margin:0;font-size:.97rem;line-height:1.75}
@@ -90,9 +91,11 @@ def player_block(card, lang, cfg):
     if not os.path.exists(os.path.join(HERE, audio)):
         print("  ! %s: %s is missing, the card gets no player" % (card.get("id"), audio))
         return ""
+    note = pick(card.get("player_note"), lang)
+    note_html = ('\n        <p class="hymn-player-note">%s</p>' % esc(note)) if note else ""
     return ('      <div class="hymn-player">\n'
-            '        <audio class="hymn-audio" controls preload="metadata" playsinline src="%s"></audio>\n'
-            '      </div>' % esc(audio))
+            '        <audio class="hymn-audio" controls preload="metadata" playsinline src="%s"></audio>%s\n'
+            '      </div>' % (esc(audio), note_html))
 
 
 def card_block(card, lang, cfg):
