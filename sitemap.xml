@@ -232,6 +232,17 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kemetinbardya.github.io/kemetinbardya/scene.html"/>
   </url>
   <url>
+    <loc>https://kemetinbardya.github.io/kemetinbardya/scene-courtroom.html</loc>
+    <image:image>
+      <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-courtroom-ar.webp</image:loc>
+      <image:title>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار». وتحت الصورة ترنيمة إيزيس ونفتيس ومعناها بالعربي.</image:title>
+      <image:caption>كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وفيه سطران مظللان بقلم أصفر — «وقلت في اللوح ما قلت. اكتبوه أيضًا» و«إن كانت الآلهة تأخذ الولد من حجر أمه، فلتحترق في بحيرة النار». وتحت الصورة ترنيمة إيزيس ونفتيس ومعناها بالعربي.</image:caption>
+    </image:image>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://kemetinbardya.github.io/kemetinbardya/scene-en.html</loc>
     <image:image>
       <image:loc>https://kemetinbardya.github.io/kemetinbardya/assets/img/papyrus-scene-oasis-en.webp</image:loc>

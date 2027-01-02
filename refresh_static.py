@@ -46,6 +46,18 @@ PAGES = {
     "scene-en.html": dict(lang="en", canon=SITE + "scene-en.html", alt="scene.html", alt_lang="ar",
                           share="assets/share/og-site-en.jpg", og_type="website",
                           switch=False, theme="brown", kind="collection"),
+    "scene-courtroom.html": dict(lang="ar", canon=SITE + "scene-courtroom.html", alt=None, alt_lang=None,
+                                 share="assets/share/og-site-ar.jpg", og_type="website",
+                                 switch=False, theme="brown", kind="collection",
+                                 image_alt="مشهد المحاكمة على ورق بردي",
+                                 extra_ld=[{"@context": "https://schema.org", "@type": "ImageObject",
+                                            "contentUrl": SITE + "assets/img/papyrus-scene-courtroom-ar-2400.webp",
+                                            "url": SITE + "assets/img/papyrus-scene-courtroom-ar-2400.webp",
+                                            "name": "كارت مشهد المحاكمة",
+                                            "caption": "مشهد المحاكمة — نص المشهد على ورق بردي",
+                                            "description": "كارت مشهد المحاكمة على ورق بردي: نص المشهد كامل، وسطران مظللان بقلم أصفر، وتحت الصورة ترنيمة إيزيس ونفتيس ومعناها بالعربي.",
+                                            "inLanguage": "ar", "width": 2400, "height": 2400,
+                                            "encodingFormat": "image/webp"}]),
 }
 
 
@@ -106,7 +118,8 @@ def rebuild(name, cfg):
     head = page_head(cfg["lang"], title, desc, cfg["canon"], alt_href=cfg["alt"],
                      alt_lang=cfg["alt_lang"], og_type=cfg["og_type"], up="",
                      share=cfg["share"], jsonld=ld_for(cfg["kind"], title, cfg["lang"], cfg["canon"]),
-                     theme=cfg["theme"], switch=cfg["switch"], preload_ar=(cfg["lang"] == "ar"))
+                     theme=cfg["theme"], switch=cfg["switch"], preload_ar=(cfg["lang"] == "ar"),
+                     extra_ld=cfg.get("extra_ld"), image_alt=cfg.get("image_alt"))
     end = s.index("</head>") + len("</head>")
     new = head + s[end:]
     # the switch: present exactly when the page has one

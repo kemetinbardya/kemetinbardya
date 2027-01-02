@@ -391,6 +391,7 @@ def update_sitemap(tales):
                         (("ar", SITE + "scene.html"), ("en", SITE + "scene-en.html"))))
     blocks.append(block(SITE + "scene-en.html", "0.6",
                         (("ar", SITE + "scene.html"), ("en", SITE + "scene-en.html"))))
+    blocks.append(block(SITE + "scene-courtroom.html", "0.6", None))
     for t in tales:
         langs = t.get("languages") or ["ar", "en"]
         single = "en" not in langs
@@ -466,6 +467,7 @@ def main():
                 if name in ("index.html", "about.html", "about-en.html", "firsts.html",
                             "firsts-en.html", "admin.html", "404.html",
                                 "hymns.html", "hymns-en.html", "scene.html", "scene-en.html",
+                                "scene-courtroom.html",
                                 "downloads.html", "downloads-en.html",
                                 "index-en.html"):
                     continue
