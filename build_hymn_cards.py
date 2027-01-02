@@ -12,6 +12,10 @@ Every card is built the same way, in this order:
 Nothing here is transliterated: the meaning is written out in the page's own
 language, never the sound of the ancient words.
 
+A card may carry `"langs": ["ar"]` when only one edition has it (for example a
+sheet that exists in Arabic only); such a card is built on that page alone and
+skipped on the other. Without `langs`, every card goes on both pages.
+
 Edit content/hymns_cards.json, then run:
     python3 build_hymn_cards.py          # both pages
     python3 build_hymn_cards.py ar       # the Arabic page only
@@ -184,7 +188,8 @@ def main():
     for lang in ("ar", "en"):
         if wanted not in (lang, "all"):
             continue
-        rebuild(lang, data[lang], cards)
+        shown = [c for c in cards if not c.get("langs") or lang in c["langs"]]
+        rebuild(lang, data[lang], shown)
 
 
 if __name__ == "__main__":
